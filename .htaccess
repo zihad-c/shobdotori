@@ -1,0 +1,11 @@
+AddType application/manifest+json .webmanifest
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE application/json application/javascript text/javascript text/css text/html
+</IfModule>
+<Files "sw.js">
+<IfModule mod_headers.c>
+Header set Cache-Control "no-cache"
+</IfModule>
+</Files>
+
+RedirectMatch 404 "/\.git"

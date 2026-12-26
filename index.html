@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>শব্দতরী: অফলাইন ডিকশনারি</title>
+<meta name="claude:search" content="Bangla and English two-way dictionary app named Shobdotori. A person searches in English, Bangla or romanised Bangla, opens a word to see meanings, pronunciation, source labels and check links, browses Bangladeshi culture words by category, saves words and adds missing ones. Teal, pink and yellow rickshaw-art look with a sailing boat header.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08646b">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#062a2e);--ink:light-dark(#0c2a2d,#eaf6f4);--soft:light-dark(#4a6466,#a3c3c3);--line:light-dark(#d5e5e4,#1c4c51);--card:light-dark(#e9f5f3,#0d3a3f);--teal:#08646b;--teal2:light-dark(#08646b,#7fd8d3);--pink:light-dark(#c9134f,#ff86ab);--pinkbg:#d11a58;--yel:#ffc928;--body:"Hind Siliguri",system-ui,sans-serif;--head:"Anek Bangla","Hind Siliguri",system-ui,sans-serif;--show:"Galada","Anek Bangla",cursive}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:150px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip;padding-bottom:84px}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:inherit;touch-action:manipulation}
+a{color:var(--teal2)}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px;box-shadow:0 0 0 2px var(--teal)}
+svg{display:block}h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}
+[hidden]{display:none!important}
+.wrap{max-width:760px;margin:0 auto;padding-inline:16px}
+h2{font:400 28px/1.2 var(--show)}
+.sec{padding-top:28px}.sech{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
+.txt{color:var(--teal2);font-weight:600;min-height:44px;padding-inline:4px}
+.small{font-size:14.5px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--teal);position:relative;overflow:hidden}
+.hero svg{width:100%;height:clamp(230px,62vw,330px)}
+.hero .t{position:absolute;inset:18px 0 auto}
+.hero h1{font:400 46px/1.05 var(--show);color:#fff}
+.hero p{color:#d5f1ee;font-size:16px;max-width:7.6em;margin-top:6px;line-height:1.45}
+.sway{transform-origin:50% 90%;transform-box:fill-box;animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(2deg) translateY(2px)}}
+body:not(.home) .hero{display:none}
+.bar{position:sticky;top:0;z-index:5;background:var(--pinkbg);padding-block:12px 14px}
+.dir{display:grid;grid-template-columns:1fr 1fr;background:#9c0f40;border-radius:12px;padding:4px;margin-bottom:10px}
+.dir button{min-height:44px;border-radius:9px;color:#fff;font:600 16px/1.2 var(--head);text-align:center}
+.dir button[aria-pressed=true]{background:var(--yel);color:#3b0a1c}
+.q{display:flex;align-items:center;background:#fff;color:#0c2a2d;border-radius:12px;padding-left:14px}
+.q svg{flex:none;color:#08646b}
+.q input{flex:1;border:0;background:none;outline:0;font:500 19px/1.3 var(--head);padding:13px 10px;color:#0c2a2d}
+.q input:focus-visible{outline:0;box-shadow:none}
+.q input::placeholder{color:#5c7476;opacity:1}
+.q input::-webkit-search-cancel-button{display:none}
+.q:focus-within{box-shadow:0 0 0 3px var(--yel)}
+.q button{width:48px;height:48px;display:grid;place-items:center;flex:none}
+body.nobar .bar{display:none}
+</style>
+<header class="hero" aria-label="শব্দতরী">
+<svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMax meet" style="overflow:visible" aria-hidden="true">
+<circle cx="318" cy="92" r="58" fill="#ffc928"/>
+<g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M214 40q7-8 13 0q7-8 13 0"/><path d="M243 60q5-6 10 0q5-6 10 0"/><path d="M196 66q4-5 8 0q4-5 8 0"/></g>
+<path id="hill" d="M0 158q34-22 70-12t64-6 60 8 74-8 66 8 66 10V240H0Z" fill="#0f7f62"/><use href="#hill" x="-400"/><use href="#hill" x="400"/><use href="#hill" x="-800"/><use href="#hill" x="800"/>
+<g stroke="#0a5a45" stroke-width="3" stroke-linecap="round"><path d="M372 146V108"/></g>
+<g fill="#17a077"><path d="M372 110q-20-12-26 4q16-8 26-2q-8-20 6-26q-4 14-2 26q12-14 24-4q-14-2-26 4Z"/></g>
+<rect x="-1400" y="164" width="3200" height="76" fill="#12a0a6"/>
+<path d="M0 178h70M110 172h60M330 176h70M20 224h50M300 226h80" stroke="#7fe0dc" stroke-width="3" stroke-linecap="round"/>
+<path d="M290 180h56M284 190h68M296 200h44" stroke="#ffc928" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(30 4)"><g class="sway">
+<path d="M212 196V52" stroke="#5a2410" stroke-width="5" stroke-linecap="round"/>
+<path d="M206 64Q150 104 146 172Q176 164 206 170Z" fill="#d11a58"/><path d="M206 98Q178 100 161 122L152 146Q178 136 206 139Z" fill="#ffc928"/>
+<path d="M218 58Q276 96 286 172Q250 162 218 170Z" fill="#fff"/><path d="M218 58Q246 76 263 104Q240 100 218 104Z" fill="#ef6a1f"/>
+<text x="188" y="131" font-family="Galada" font-size="34" fill="#9c0f40" text-anchor="middle">অ</text>
+<text x="244" y="150" font-family="Anek Bangla" font-weight="800" font-size="42" fill="#08646b" text-anchor="middle">A</text>
+<path d="M212 50l24 7-24 8Z" fill="#d11a58"/>
+<path d="M112 176Q142 200 212 200T312 172Q300 224 252 226H172Q126 222 112 176Z" fill="#7a2f12"/>
+<path d="M119 189Q150 209 212 209T306 187" fill="none" stroke="#ffc928" stroke-width="5"/>
+<g fill="#d11a58" stroke="#fff" stroke-width="1.5"><circle cx="160" cy="216" r="4.5"/><circle cx="186" cy="218" r="4.5"/><circle cx="212" cy="218" r="4.5"/><circle cx="238" cy="218" r="4.5"/><circle cx="263" cy="216" r="4.5"/></g>
+</g></g>
+<path id="wave" d="M0 226q25-9 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0V240H0Z" fill="#0b7d86"/><use href="#wave" x="-400"/><use href="#wave" x="400"/><use href="#wave" x="-800"/><use href="#wave" x="800"/>
+</svg>
+<div class="t"><div class="wrap"><h1>শব্দতরী</h1><p>ইংলিশ ও বাংলা ডিকশনারি, নেট ছাড়াই চলে</p></div></div>
+</header>
+<div class="bar"><div class="wrap">
+<div class="dir" role="group" aria-label="কোন দিকে অনুবাদ"><button id="d-en" aria-pressed="true">English → বাংলা</button><button id="d-bn" aria-pressed="false">বাংলা → English</button></div>
+<label class="q"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M16 16l5 5"/></svg>
+<input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="শব্দ খুঁজুন"><button id="clr" type="button" aria-label="মুছুন" hidden><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button></label>
+</div></div>
+<style>
+main{min-height:50vh}
+.load{padding:28px 0}.load i{display:block;height:8px;border-radius:4px;background:var(--card);overflow:hidden;margin-top:10px}.load b{display:block;height:100%;width:4%;background:var(--pinkbg)}
+.row{display:block;width:100%;padding:13px 0;border-bottom:1px solid var(--line)}
+.row b{font:600 20px/1.3 var(--head)}.row span{display:block;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row em{font-style:normal;font-size:13.5px;background:var(--yel);color:#3b0a1c;border-radius:6px;padding:1px 8px;margin-left:8px;vertical-align:2px}
+.row mark{background:none;color:var(--pink)}
+.day{display:block;width:100%;background:var(--yel);color:#3b0a1c;border-radius:18px;padding:18px 20px}
+.day b{display:block;font:400 38px/1.25 var(--show)}.day strong{font:600 19px/1.35 var(--head);display:block}.day span{display:block;margin-top:6px}
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cats button{min-height:88px;border-radius:14px;padding:12px 14px;color:#fff;font:600 18px/1.25 var(--head);display:flex;flex-direction:column;justify-content:space-between}
+.cats small{font:400 14.5px var(--body)}
+@media(min-width:620px){.cats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chips button,.seg button{min-height:44px;padding:8px 14px;border-radius:22px;background:var(--card);font:500 16.5px/1.3 var(--head)}
+.seg{display:flex;gap:8px;overflow-x:auto;padding-block:4px 10px;scrollbar-width:none}.seg button{flex:none}.seg button[aria-pressed=true]{background:var(--teal);color:#fff}
+.empty{background:var(--card);border-radius:16px;padding:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:12px;background:var(--pinkbg);color:#fff;font:600 17px/1.2 var(--head);text-align:center}
+.btn.alt{background:var(--card);color:var(--ink)}.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+form{display:grid;gap:14px}label.f{display:grid;gap:4px;font-weight:600}
+.f input,.f textarea{width:100%;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:12px;font:400 17px/1.4 var(--body)}
+.f input:focus,.f textarea:focus{border-color:var(--pink);outline:0}
+.item{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}.item>div{flex:1}.item b{font:600 19px/1.3 var(--head)}
+.item button{min-width:44px;min-height:44px;display:grid;place-items:center;color:var(--pink)}
+#out{width:100%;margin-top:12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);padding:12px;font-size:16px}
+nav{position:fixed;inset:auto 0 0;background:var(--teal);z-index:6;padding-bottom:env(safe-area-inset-bottom)}
+nav div{max-width:760px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr)}
+nav button{min-height:64px;display:grid;place-items:center;align-content:center;gap:3px;color:#c9ebe8;font:500 14px/1.2 var(--head);text-align:center}
+nav button[aria-current=page]{color:var(--yel)}
+#toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;z-index:9;max-width:90vw;width:max-content}
+</style>
+<main class="wrap" id="main"><div class="load" id="load"><p id="loadt">শব্দভাণ্ডার খোলা হচ্ছে…</p><i><b id="loadb"></b></i></div><div id="view"></div></main>
+<style>
+#sheet{position:fixed;inset:0;background:var(--bg);z-index:8;overflow-y:auto;overscroll-behavior:contain;padding-bottom:40px}
+.top{background:var(--teal);color:#fff;padding-bottom:22px}
+.tb{display:flex;justify-content:space-between;padding-top:8px;margin-inline:-10px}.tb button{width:48px;height:48px;display:grid;place-items:center}
+.tb button[aria-pressed=true]{color:var(--yel)}
+.top h1{font:700 40px/1.2 var(--head);overflow-wrap:anywhere;margin-top:4px}
+.top p{color:#d5f1ee}.top .sp{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.top .sp button{min-height:44px;padding:6px 16px;border-radius:22px;background:#fff;color:#08646b;font:600 16px/1.2 var(--head);display:flex;gap:8px;align-items:center}
+.pos{color:var(--pink);font:600 16px var(--head)}
+.ms li{padding:12px 0;border-bottom:1px solid var(--line)}
+.ms .bn{font:600 23px/1.4 var(--head)}.ms .bn button{font:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:6px;text-decoration-thickness:2px}
+.chk{background:var(--card);border-radius:18px;padding:18px;margin-top:30px}
+.lvl{display:flex;gap:12px;align-items:center;font:600 18px/1.35 var(--head);margin:10px 0 4px}
+.lvl i{flex:none;display:flex;gap:4px}.lvl i u{width:12px;height:22px;border-radius:4px;background:var(--line)}.lvl i u.on{background:var(--pinkbg)}
+.chk h3{font:600 17px/1.3 var(--head);margin-top:18px}
+.lk{display:grid;gap:8px;margin-top:8px}.lk a{display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:8px 14px;background:var(--bg);border-radius:12px;text-decoration:none;color:var(--ink);font-weight:600}
+.lk a::after{content:"↗";color:var(--pink)}
+.def{margin-top:8px}.def i{color:var(--soft)}
+.chk .btn.alt{background:var(--bg)}.btn[aria-pressed=true]{background:var(--teal);color:#fff}
+.chk form{margin-top:14px}
+</style>
+<div id="sheet" role="dialog" aria-modal="true" aria-label="শব্দের বিস্তারিত" tabindex="-1" hidden></div>
+<nav aria-label="প্রধান মেনু"><div id="nav"></div></nav>
+<div id="toast" role="status" hidden></div>
+<script>window.PWA=1</script>
+<script src="app.js"></script>
+</body>
+</html>
