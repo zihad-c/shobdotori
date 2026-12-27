@@ -8,7 +8,7 @@
 - `source/app/`: অ্যাপের আসল ফাইল। বদলানোর পর `source/` থেকে `python3 site.py` চালালে মূল ফোল্ডারে কপি হয় আর `sw.js` নিজে থেকে নতুন হয়।
 - `source/data.py`: উৎসের ডেটা থেকে ডিকশনারির `data/en.json`, `bn.json`, `desi.json` বানায়।
 - `audio/`: ভাষা শেখার অডিও, প্রতি অধ্যায়ে এক ফাইল।
-- `source/fr/`, `source/de*.txt`, `ar.txt`, `ja.txt`: ভাষার পাঠ। `source/fr/build.py` আর `source/lang.py` এগুলো থেকে `data/{fr,de,ar,ja}.json` ও অডিও বানায় (Piper ও Kokoro মডেল লাগে)। পুরোনো অডিও বদলালে `site.py`-তে `shobdotori-audio-1`-এর সংখ্যা বাড়াতে হবে।
+- `source/fr/`, `source/{de,ar,ja}*.txt`: ভাষার পাঠ। `source/fr/build.py` আর `source/lang.py` এগুলো থেকে `data/{fr,de,ar,ja}.json` ও অডিও বানায় (Piper ও Kokoro মডেল লাগে)। লেখা না বদলালে আগের অডিও থাকে, সব নতুন করে বানাতে আগে `data/<ভাষা>.json` মুছতে হবে। জাপানিজের উচ্চারণ ঠিক করা আছে `ja_readings.txt` (দেখানো কানা) আর `ja_say.txt` (কণ্ঠ) ফাইলে। পুরোনো অডিও বদলালে `site.py`-তে `shobdotori-audio-2`-এর সংখ্যা বাড়াতে হবে।
 
 ## উৎস ও লাইসেন্স
 - বাংলা অর্থ: English Wiktionary ও Langle (`@langle/en-bn`), CC BY-SA 4.0। কিছু অর্থ এআই-লেখা।

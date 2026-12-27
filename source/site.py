@@ -10,7 +10,7 @@ APP=['index.html','app.js','learn.js','fonts.css','manifest.webmanifest','icon-1
 hs=lambda fs:hashlib.sha1(b''.join(rd(f) for f in fs)).hexdigest()[:10]
 open(R+'sw.js','w').write('''// APP changes with every release. DICT (the 16 MB word lists) is downloaded again only when the lists change.
 // AUDIO is filled as lessons are played; raise its number only if recordings are replaced.
-const APP = 'shobdotori-%s', DICT = 'shobdotori-dict-%s', AUDIO = 'shobdotori-audio-1';
+const APP = 'shobdotori-%s', DICT = 'shobdotori-dict-%s', AUDIO = 'shobdotori-audio-2';
 const APP_FILES = %s;
 const DICT_FILES = %s;
 const FIRST = 'shobdotori-4a16108a9a'; // first release kept the same word lists in its only cache

@@ -12,7 +12,11 @@ def base(f):
       elif l[0]=='C': fr[-1]['C'].append(l[2:].split('|'))
       elif l[0]=='P': fr[-1]['P']=l[2:].split('|')
   return fr
-def bnfix(s): return s.replace('ফ্রেঞ্চ',NAME).replace('ফরাসি','বিদেশি')
+# French grammar names in the shared Bangla text -> what this language uses
+TERM=[(' (passé composé)',''),(' (imparfait)',''),(' (futur simple)',''),('futur simple দিয়ে','ভবিষ্যৎ কাল দিয়ে'),('subjonctif দিয়ে ',''),('Il faut que দিয়ে',{'de':'Du solltest বা Es ist wichtig, dass দিয়ে','ar':'يَجِبُ أَنْ বা يَنْبَغِي أَنْ দিয়ে','ja':'た ほうが いい বা べきです দিয়ে'}[L]),('conditionnel দিয়ে ',{'de':'Konjunktiv II দিয়ে ','ar':'لَوْ দিয়ে ','ja':'たら, ば দিয়ে '}[L])]
+def bnfix(s):
+    for a,b in TERM: s=s.replace(a,b)
+    return s.replace('ফ্রেঞ্চ',NAME).replace('ফরাসি','বিদেশি')
 # ---- pronunciation helpers ----
 if L=='de':
     from piper import PiperVoice; from piper.config import SynthesisConfig
@@ -48,7 +52,7 @@ if L=='ar':
     I={'a':'আ','i':'ই','u':'উ','A':'আ','I':'ঈ','U':'ঊ'}; K={'a':'া','i':'ি','u':'ু','A':'া','I':'ী','U':'ূ'}
     kana=lambda s:None
     def aw(w):
-        w=unicodedata.normalize('NFC',w); w=re.sub('([\u064b-\u0650])\u0651','\u0651\\1',w); w=w.strip('،.؟!'); 
+        w=unicodedata.normalize('NFC',w); w=re.sub('^(وَ|بِ|فَ)?الِا',lambda m:(m[1] or '')+'اَلْإِ',w); w=re.sub('([\u064b-\u0650])\u0651','\u0651\\1',w); w=w.strip('،.؟!'); 
         w=re.sub('^(وَ|بِ|لِ|فَ)?(ا[\u064e]?)لْ?(?=.\u0651)',lambda m:(m[1] or '')+'\u0671',w); w=re.sub('^(وَ|بِ|فَ)?ا\u064e?لْ',lambda m:(m[1] or '')+'\u0671'+'لْ',w)
         o='';pv='';i=0; last=''
         def vow(v):
@@ -109,7 +113,45 @@ if L=='ja':
     KO=Kokoro(T+'kokoro.onnx',T+'voices.bin'); G2=ja.JAG2P(); KK=pykakasi.kakasi()
     FX={'国籍':'こくせき','理学療法士':'りがくりょうほうし','ベンガル語':'ベンガルご','ご飯':'ごはん','以上':'いじょう','お金':'おかね','名前':'なまえ','月曜日':'げつようび','火曜日':'かようび','金曜日':'きんようび','土曜日':'どようび','地下鉄':'ちかてつ','小さい':'ちいさい','母':'はは','父':'ちち','何ですか':'なんですか','何？':'なに？','何歳':'なんさい','何時':'なんじ','四時':'よじ','七時':'しちじ','九時':'くじ','一人':'ひとり','二人':'ふたり','三人':'さんにん','二十歳':'はたち','二つ目':'ふたつめ','二つ':'ふたつ','十分':'じゅっぷん','五分':'ごふん','私':'わたし','方ですか':'かたですか','今日':'きょう','明日':'あした','家族':'かぞく','家賃':'やちん','家':'いえ','日曜日':'にちようび','日本':'にほん','市場':'いちば','一か月':'いっかげつ','一つ':'ひとつ','一緒':'いっしょ','一日':'いちにち','一番':'いちばん','お腹':'おなか','四番線':'よんばんせん','二番線':'にばんせん','四番':'よんばん','五番':'ごばん','空きました':'すきました','空いて':'あいて','渇き':'かわき','今週末':'こんしゅうまつ','行って':'いって','大阪行き':'おおさかゆき','夜':'よる','朝':'あさ','昼':'ひる','上手':'じょうず','中':'なか','上':'うえ','下':'した','前':'まえ','日':'ひ','一キロ':'いちキロ','町':'まち','国':'くに','六万円':'ろくまんえん','三千円':'さんぜんえん','二千円':'にせんえん','十時':'じゅうじ','八時半':'はちじはん','十一時':'じゅういちじ','三十二歳':'さんじゅうにさい','五歳':'ごさい','三十歳':'さんじゅっさい','姉':'あね','兄':'あに','田中':'たなか','居間':'いま','今':'いま','一':'いち','二':'に','三':'さん','四':'よん','五':'ご','六':'ろく','七':'なな','八':'はち','九':'きゅう','十':'じゅう','二十':'にじゅう','三十':'さんじゅう','百':'ひゃく','時間':'じかん','週':'しゅう','お店':'おみせ','店':'みせ','人':'ひと','男の人':'おとこのひと','女の人':'おんなのひと','バングラデシュ人':'バングラデシュじん','日本人':'にほんじん','三時半':'さんじはん','四時半':'よじはん','五時半':'ごじはん','六時':'ろくじ','一時':'いちじ','五時':'ごじ','お会計':'おかいけい','時々':'ときどき','どうぞ':'どうぞ'}
     KS=sorted(FX,key=len,reverse=True)
+    import pyopenjtalk
+    # units after the first ten: Open JTalk reads the whole sentence, FX2 corrects it (surface with no spaces -> reading)
+    FX2=dict(x.split('=') for x in open('ja_readings.txt').read().split()); K2=sorted(FX2,key=len,reverse=True); NEW=[False]
+    hira=lambda t:''.join(chr(ord(c)-0x60) if 'ァ'<=c<='ヶ' else c for c in t)
+    def kana2(s):
+        t='';sp=set()
+        for c in s:
+            if c==' ': sp.add(len(t))
+            else: t+=c
+        cuts=[];i=0
+        while i<len(t):
+            for k in K2:
+                if t.startswith(k,i): cuts.append((i,k)); i+=len(k); break
+            else: i+=1
+        o='';pos=0;toks=[(x['string'],x['read']) for x in pyopenjtalk.run_frontend(t)]
+        if ''.join(a for a,_ in toks)!=''.join(chr(ord(c)+0xFEE0) if '!'<=c<='~' else c for c in t): toks=[]; print('align',t)
+        cut=dict(cuts); own=set(j for i,k in cuts for j in range(i,i+len(k)))
+        for a,rd in toks:
+            rng=range(pos,pos+len(a)); 
+            if any(j in own for j in rng):
+                for j in rng:
+                    if j in sp: o+=' '
+                    if j in cut: o+=FX2[cut[j]]
+                    elif j not in own: o+=t[j] if not re.search('[\u4e00-\u9fff]',t[j]) else '<'+t[j]+'>'
+            else:
+                if pos in sp: o+=' '
+                if re.search('[\u4e00-\u9fff々]',a): o+=hira(rd.replace('’',''))
+                else:
+                    o+=t[pos]
+                    for j in rng[1:]: o+=(' ' if j in sp else '')+t[j]
+            pos+=len(a)
+        return o
+    # words the sentence voice reads wrongly, given to it in kana
+    SAY=sorted([x.split('=') for x in open('ja_say.txt').read().split()],key=lambda x:-len(x[0]))
+    def say(t):
+        for a,b in SAY: t=t.replace(a,b)
+        return t
     def kana(s):
+        if NEW[0]: return kana2(s)
         for k in KS: s=s.replace(k,'\x01'+''.join(chr(0xE000+ord(c)-0x3000) for c in FX[k])+'\x02')
         parts=re.split('\x01(.*?)\x02',s); o=''
         for i,p in enumerate(parts): o+=''.join(chr(0x3000+ord(c)-0xE000) for c in p) if i%2 else ''.join(x['hira'] if re.search('[\u4e00-\u9fff々]',x['orig']) else x['orig'] for x in KK.convert(p))
@@ -120,7 +162,7 @@ if L=='ja':
     BC={'k':'ক','g':'গ','s':'স','sh':'শ','z':'জ','j':'জ','t':'ত','ch':'চ','ts':'ৎস','d':'দ','n':'ন','h':'হ','f':'ফ','b':'ব','p':'প','m':'ম','y':'ইয়','r':'র','w':'ওয়','':''}
     BV={'a':('আ','া'),'i':('ই','ি'),'u':('উ','ু'),'e':('এ','ে'),'o':('ও','ো')}
     def pron(s):
-        s=kana(s); s=''.join(chr(ord(c)-0x60) if 'ァ'<=c<='ヶ' else c for c in s); s=re.sub('[。、！・]',' ',s); s=re.sub('(?<=[^ ])は(?= |$|？)','わ',s).replace('はわ','はは') if s.strip()!='はは' else s; s=re.sub(' +',' ',s).strip(); s=re.sub('(?<=こんにち|こんばん)は','わ',s); s=re.sub('[。、？！・]','',s)
+        s=kana(s); s=''.join(chr(ord(c)-0x60) if 'ァ'<=c<='ヶ' else c for c in s); s=re.sub('[。、！・]',' ',s); s=re.sub('(?<=[^ ])は(?= |$|？)','わ',s).replace('はわ','はは') if s.strip()!='はは' else s; s=re.sub('(?<=[^ ])へ(?= |$)','え',s); s=re.sub(' +',' ',s).strip(); s=re.sub('(?<=こんにち|こんばん)は','わ',s); s=re.sub('[。、？！・]','',s)
         o='';i=0;v=''
         while i<len(s):
             c=s[i]; n=s[i+1:i+2]
@@ -141,7 +183,7 @@ if L=='ja':
                 else: o+=BC[cn]+BV[vw][1]
                 v=vw
             i+=1
-        return re.sub('(দে|মা)সু(?= |$|কা)',r'\1স',o)
+        return re.sub('(দে|মা)সু(?= |$|কা|ইয়ো|গা|নে|কেদো)',r'\1স',o).replace('র্য','র\u200c্য')
     import pyopenjtalk
     kt0=lambda t:''.join(chr(ord(c)+0x60) if 'ぁ'<=c<='ゖ' else c for c in t)
     nl=lambda t:re.sub('[^ァ-ヶー]','',kt0(t)).replace('オウ','オー').replace('ョウ','ョー').replace('ュウ','ュー')
@@ -151,7 +193,7 @@ if L=='ja':
             t=s.replace(' ',''); k=kana(t)
             if ku(pyopenjtalk.g2p(t,kana=True).replace('’',''))!=ku(k): print('kana reading',t,pyopenjtalk.g2p(t,kana=True),k); t=k
             a,sr=pyopenjtalk.tts(t,speed=.85); return np.asarray(a,dtype=np.float64),sr
-        p=G2(s.replace(' ','')); p=p if isinstance(p,str) else p[0]
+        p=G2(say(s.replace(' ',''))); p=p if isinstance(p,str) else p[0]
         a,sr=KO.create(p,voice='jf_alpha' if who==0 else 'jm_kumo',speed=.92/sl,is_phonemes=True); return np.asarray(a)*32767,sr
 def cut(a):
     k=np.where(np.abs(a)>np.abs(a).max()*.012)[0]; return a[max(0,k[0]-900):k[-1]+2200]
@@ -169,7 +211,8 @@ units=[];tests={};SWU=set()
 sp=lambda s:[x.split('=',1) for x in s.split(' / ')]
 ft=json.load(open('../data/fr.json'))['tests']
 SWP={'A1':(3,7),'A2':(2,3,6),'B1':(2,)}
-for lv,fn,bf in [('A1',L,'a1')]+([('A2','de2','a2'),('B1','de3','b1')] if L=='de' else []):
+for lv,fn,bf in [('A1',L,'a1')]+[('A2',L+'2','a2'),('B1',L+'3','b1')]:
+    if not os.path.exists(fn+'.txt'): continue
     fr=base(bf);n0=len(units);mode='';test=dict(r=[list(x) for x in ft[lv]['r']],l=[list(x) for x in ft[lv]['l']],W=bnfix(ft[lv]['W']),O=bnfix(ft[lv]['O']))
     for l in open(fn+'.txt'):
         l=l.rstrip('\n')
@@ -178,7 +221,8 @@ for lv,fn,bf in [('A1',L,'a1')]+([('A2','de2','a2'),('B1','de3','b1')] if L=='de
             k=len(units)-n0; h=l[1:].split('|'); own=len(h)>1
             b=dict(bn=h[1],goal=h[2],W=[],S=[],D=[],C=[],P=['','','','']) if own else fr[k]
             if not own and k+1 in SWP[lv]: SWU.add(len(units))
-            units.append(dict(lv=lv,fr=h[0],bn=b['bn'],goal=b['goal'],W=[],G=[],S=[],Q=[],D=[],C=[list(x) for x in b['C']],P=b['P'][:2]+['',b['P'][3]])); u=units[-1]; continue
+            if L=='ja': NEW[0]=len(units)>=10
+            units.append(dict(lv=lv,fr=h[0],bn=b['bn'],goal=bnfix(b['goal']),W=[],G=[],S=[],Q=[],D=[],C=[list(x) for x in b['C']],P=b['P'][:2]+['',b['P'][3]])); u=units[-1]; continue
         if l[0]=='#': mode='T'; continue
         if mode=='T':
             k=l.split('|')
@@ -217,14 +261,22 @@ if L=='ja':
     kt=lambda c:chr(ord(c)+0x60)
     out['letters']=[dict(name='হিরাগানা',rows=[[[c,bk(c)+' ('+R[c]+')',c] for c in r] for r in H]),dict(name='কাতাকানা',rows=[[[kt(c),bk(c)+' ('+R[c]+')',c] for c in r] for r in H])]
 if AUD:
+    # units whose text is unchanged keep their recording; delete data/<lang>.json to rebuild everything
+    try: OLD=json.load(open(f'../data/{L}.json'))
+    except FileNotFoundError: OLD=dict(units=[],tests={})
+    OT=OLD['tests']; txt=lambda u:[w[0] for w in u['W']]+[x[0] for x in u['S']]+[d[0]+d[1] for d in u['D']]+[u['P'][2]]
     for i,u in enumerate(units):
+        if L=='ja': NEW[0]=i>=10
         it=[(w[0],2 if L=='ja' else 1,1.15) for w in u['W']]+[(s[0],(j%2) if L!='ar' else 1,1.08) for j,s in enumerate(u['S'])]
         fl=i in SWU
         it+=[(d[1],(d[0]!='A')!=fl and 1 or 0,1.05) for d in u['D']]+[(u['P'][2],1 if L=='ar' else 0,1.05)]
-        u['A']=sprite(f'{L}{i+1:02}',it)
-    for lv,t in tests.items(): t['A']=sprite('de'+lv.lower() if L=='de' else f'{L}t',[(t['L'],1,1.05)])
+        if i<len(OLD['units']) and txt(OLD['units'][i])==txt(u) and os.path.exists(f'../audio/{L}{i+1:02}.mp3'): u['A']=OLD['units'][i]['A']; continue
+        u['A']=sprite(f'{L}{i+1:02}',it); print('unit',i+1,flush=True)
+    if L=='ja': NEW[0]=False
+    for lv,t in tests.items(): t['A']=sprite(L+lv.lower(),[(t['L'],1,1.05)]) if OT.get(lv,{}).get('L')!=t['L'] or not os.path.exists(f'../audio/{L}{lv.lower()}.mp3') else OT[lv]['A']
     if 'letters' in out:
         its=[c[2] for r in out['letters'][0]['rows'] for c in r]
-        if L=='ja': its=[kt(c) for c in its]  # katakana, so that は and へ are not read as particles; out['letters'][0]['A']=sprite(L+'abc',[(x,1 if L=='ar' else 2,1.2) for x in its])
+        if L=='ja': its=[kt(c) for c in its]  # katakana, so that は and へ are not read as particles
+        out['letters'][0]['A']=sprite(L+'abc',[(x,1 if L=='ar' else 2,1.2) for x in its])
 json.dump(out,open(('../data/' if AUD else T)+L+'.json','w'),ensure_ascii=False,separators=(',',':'))
 if L=='de': print('unk',UNK)

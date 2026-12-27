@@ -1,6 +1,6 @@
 // APP changes with every release. DICT (the 16 MB word lists) is downloaded again only when the lists change.
 // AUDIO is filled as lessons are played; raise its number only if recordings are replaced.
-const APP = 'shobdotori-e290ac3bb7', DICT = 'shobdotori-dict-4629bb7654', AUDIO = 'shobdotori-audio-1';
+const APP = 'shobdotori-a93957b23b', DICT = 'shobdotori-dict-4629bb7654', AUDIO = 'shobdotori-audio-2';
 const APP_FILES = ['./', 'index.html', 'app.js', 'learn.js', 'fonts.css', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'data/fr.json', 'data/de.json', 'data/ar.json', 'data/ja.json'];
 const DICT_FILES = ['data/en.json', 'data/bn.json', 'data/desi.json'];
 const FIRST = 'shobdotori-4a16108a9a'; // first release kept the same word lists in its only cache
