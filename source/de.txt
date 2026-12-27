@@ -1,0 +1,158 @@
+@Guten Tag!
+W Guten Tag / Guten Abend / Hallo, Tschüss / Auf Wiedersehen / Danke / Bitte / Entschuldigung / Ja / Nein / Herr / Frau / der Freund / die Freundin / der Nachname=পদবি / der Vorname / Freut mich
+G du না Sie?|জার্মানে "তুমি/তুই" হলো du, "আপনি" হলো Sie (সবসময় বড় হাতের S)।;;অচেনা, বড় বা অফিসের মানুষকে Sie বলুন।;;"তোমরা" হলো ihr।
+G নাম বলা|Ich heiße ... = আমার নাম;;Du heißt ... = তোমার নাম;;Er / Sie heißt ... = তার নাম;;Sie heißen ... = আপনার নাম;;Mein Name ist ... = আমার নাম হলো
+S Guten Tag, ich heiße Karim. / Wie heißen Sie? / Wie heißt du? / Wie geht es Ihnen? / Es geht mir gut, danke. / Und Ihnen? / Freut mich, Frau Martin.=পরিচিত হয়ে খুশি হলাম, মিসেস মার্টিন। / Auf Wiedersehen, bis morgen!
+Q Ich ___ Marie.|heiße|heißt|heißen
+Q Wie ___ Sie?|heißen|heißt|heiße
+Q অফিসের বসকে বলবেন: Wie geht es ___?|Ihnen|dir|mir
+Q Er ___ Paul.|heißt|heiße|heißen
+D Guten Tag! Wie heißen Sie?=শুভ দিন! আপনার নাম কী? / Guten Tag! Ich heiße Karim Ahmed.=শুভ দিন! আমার নাম করিম আহমেদ। / Freut mich. Ich bin Klara Martin.=পরিচিত হয়ে খুশি হলাম। আমি ক্লারা মার্টিন। / Wie geht es Ihnen? / Sehr gut, danke. Und Ihnen? / Es geht mir gut, danke.
+C 1|পুরুষটির পদবি কী?|আহমেদ|মার্টিন|ক্লারা
+C 2|তারা একে অন্যকে কীভাবে সম্বোধন করছে?|Sie দিয়ে|du দিয়ে|ihr দিয়ে
+P Guten Tag, ich heiße Zara. Wie geht es Ihnen? Es geht mir gut, danke.
+@Ich komme aus Bangladesch
+W das Land / die Sprache / die Nationalität / Bangladesch / Deutschland / Bangladescher / Bangladescherin / Deutsch=জার্মান ভাষা / Bengalisch / Englisch / der Student / die Studentin / der Arzt / der Lehrer / der Physiotherapeut / die Arbeit / die Stadt
+G sein ক্রিয়া (হওয়া)|ich bin = আমি হই;;du bist = তুমি হও;;er / sie / es ist = সে হয়;;wir sind = আমরা হই;;ihr seid = তোমরা হও;;sie / Sie sind = তারা / আপনি হন
+G পেশা ও লিঙ্গ|পেশার আগে ein নেই: Ich bin Arzt.;;নারী হলে সাধারণত -in: Lehrer → Lehrerin, Student → Studentin;;জার্মানে সব বিশেষ্যের প্রথম অক্ষর বড় হাতের।
+S Ich bin Bangladescher. / Sie ist Studentin. / Sind Sie Arzt? / Ich komme aus Bangladesch. / Ich wohne in Dhaka. / Ich spreche Bengalisch und Englisch. / Wir sind in Berlin. / Ich spreche ein bisschen Deutsch.
+Q Wir ___ Studenten.|sind|seid|ist
+Q ___ du Lehrer?|Bist|Ist|Bin
+Q Ich komme ___ Bangladesch.|aus|in|nach
+Q Sie ist ___.|Studentin|Student|Studium
+D Sind Sie Inder? / Nein, ich bin Bangladescher. Ich komme aus Dhaka. / Sie sprechen sehr gut Deutsch! / Danke. Ich spreche auch Bengalisch und Englisch. / Und sind Sie Student? / Nein, ich bin Physiotherapeut.
+P Ich bin Bangladescher. Ich wohne in Dhaka. Ich bin Lehrer. Ich spreche Bengalisch, Englisch und ein bisschen Deutsch.
+@Zahlen und Uhrzeit
+W eins / zwei / drei / vier / fünf / sechs / sieben / acht / neun / zehn / zwanzig / dreißig / hundert / die Uhr=ঘড়ি, ঘণ্টা / der Tag / die Woche / Montag / Freitag / Samstag / Sonntag / heute / morgen
+G haben ক্রিয়া (থাকা)|ich habe = আমার আছে;;du hast = তোমার আছে;;er / sie hat = তার আছে;;wir haben = আমাদের আছে;;ihr habt = তোমাদের আছে;;sie / Sie haben = তাদের / আপনার আছে
+G বয়স, সংখ্যা আর সময়|বয়স sein দিয়ে: Ich bin dreißig Jahre alt.;;২১-৯৯ উল্টো করে: einundzwanzig = এক-আর-বিশ;;halb neun = সাড়ে আটটা (নয়টার অর্ধেক), সাড়ে নয়টা নয়!;;Viertel nach acht = সোয়া আটটা, Viertel vor acht = পৌনে আটটা
+S Wie alt sind Sie? / Ich bin zweiunddreißig Jahre alt. / Wie spät ist es? / Es ist halb neun. / Heute ist Montag. / Der Kurs beginnt um zehn Uhr. / Ich habe morgen einen Termin. / Entschuldigung, wie viel Uhr ist es?=মাফ করবেন, কয়টা বাজে?
+Q Ich ___ zwanzig Jahre alt.|bin|habe|hat
+Q ___ Sie einen Stift?|Haben|Hat|Sind
+Q সাড়ে তিনটা: halb ___|vier|drei|fünf
+Q Der Kurs beginnt ___ zehn Uhr.|um|am|im
+D Guten Tag, ich möchte einen Termin. / Ja, gern. Montag um zehn Uhr?=জি, অবশ্যই। সোমবার দশটায়? / Nein, am Montag arbeite ich. / Dann Freitag um halb fünf? / Sehr gut. Vielen Dank.=খুব ভালো। অনেক ধন্যবাদ। / Bis Freitag!=শুক্রবার দেখা হবে!
+P Hallo Paul! Wir treffen uns am Samstag um halb sechs. Bis Samstag!
+@Meine Familie
+W die Familie / der Vater / die Mutter / der Bruder / die Schwester / der Mann=স্বামী, পুরুষ / die Frau / der Sohn / die Tochter=মেয়ে (সন্তান) / das Kind / die Eltern / der Großvater / die Großmutter / verheiratet / ledig / klein / groß
+G আমার, তোমার, তার|mein Vater (der), meine Mutter (die), mein Kind (das), meine Eltern (বহুবচন);;dein = তোমার, sein = তার (পুরুষ), ihr = তার (নারী);;unser = আমাদের, Ihr = আপনার
+G না বলা: nicht আর kein|nicht = ক্রিয়া বা বিশেষণে না: Ich bin nicht verheiratet.;;kein = বিশেষ্যে না: Ich habe keine Kinder = আমার সন্তান নেই।;;kein-এর শেষ ein-এর মতো বদলায়।
+S Ich habe einen Bruder und zwei Schwestern. / Meine Mutter heißt Salma. / Mein Vater ist groß. / Ich bin nicht verheiratet. / Haben Sie Kinder? / Ich habe keine Kinder. / Seine Tochter ist fünf Jahre alt. / Meine Eltern wohnen in Savar.
+Q ___ Mutter ist Ärztin.|Meine|Mein|Meinen
+Q Ich habe ___ Kinder.|keine|nicht|kein
+Q Ich bin ___ müde.|nicht|kein|keine
+Q Das ist ___ Vater.|mein|meine|meinen
+D Sind Sie verheiratet? / Ja. Meine Frau heißt Nadia. / Haben Sie Kinder? / Ja, einen Sohn und eine Tochter. Und Sie? / Nein, ich bin ledig, aber ich habe drei Brüder. / Das ist eine große Familie!
+P Ich habe eine kleine Familie. Mein Vater heißt Rahim und meine Mutter heißt Salma. Ich habe einen Bruder. Er ist zwanzig Jahre alt.
+@Im Café
+W der Kaffee=কফি / der Tee / das Wasser / die Milch / der Zucker / das Brot / der Reis / der Fisch / das Fleisch / das Hähnchen / das Gemüse / das Obst / der Apfel / der Käse / das Ei / die Rechnung / essen / trinken / mit / ohne
+G der, die, das|প্রতিটা বিশেষ্যের লিঙ্গ আছে: der (পুরুষ), die (স্ত্রী), das (ক্লীব)। শব্দের সঙ্গেই মুখস্থ করুন।;;ein Kaffee, eine Suppe, ein Ei;;কর্ম হলে শুধু der বদলায়: der → den, ein → einen: Ich trinke einen Tee.
+G ভদ্রভাবে চাওয়া|Ich möchte ... = আমি ... চাই (ভদ্র)।;;Ich nehme ... = আমি ... নেব।;;খানিকটা বোঝাতে কিছু বসে না: Ich esse Reis.
+S Ich möchte einen Kaffee, bitte. / Einen Tee mit Milch ohne Zucker. / Ich esse kein Schweinefleisch. / Wir essen Reis und Fisch. / Die Rechnung, bitte. / Was kostet das? / Ich habe Hunger und Durst. / Das schmeckt sehr gut!
+Q Ich möchte ___ Tee.|einen|ein|eine
+Q Ich trinke Kaffee ___ Zucker.|ohne|aus|um
+Q Er ___ gern Fisch.|isst|esse|essen
+Q Ich nehme ___ Fisch.|den|der|dem
+D Guten Tag, was möchten Sie? / Guten Tag. Ich möchte Hähnchen mit Reis. / Und zum Trinken? / Wasser, bitte, und einen Kaffee ohne Zucker. / Gern. Ist das alles? / Ja, danke. Die Rechnung, bitte.=হ্যাঁ, ধন্যবাদ। বিলটা দেবেন।
+P Am Morgen esse ich Brot und ein Ei. Am Mittag esse ich Reis mit Fisch. Am Abend trinke ich Tee.
+@Mein Tag
+W der Morgen / der Nachmittag / der Abend / die Nacht / aufstehen / sich waschen / ins Bett gehen / schlafen / arbeiten / lernen=শেখা, পড়াশোনা করা / anfangen / aufhören / nach Hause kommen / hören / sehen / immer / oft / manchmal / nie
+G ক্রিয়ার বর্তমান রূপ|lernen: ich lerne, du lernst, er lernt, wir lernen, ihr lernt, sie lernen;;কিছু ক্রিয়ায় স্বর বদলায়: schlafen → er schläft, sehen → er sieht, essen → er isst
+G ভাগ হওয়া ক্রিয়া ও শব্দক্রম|aufstehen: Ich stehe um sechs Uhr auf = auf চলে যায় বাক্যের শেষে।;;ক্রিয়া সবসময় দ্বিতীয় স্থানে: Am Abend höre ich Musik.
+S Ich stehe um sechs Uhr auf. / Ich arbeite von neun bis fünf Uhr. / Am Abend höre ich Musik. / Wir kommen um sieben Uhr nach Hause. / Sie lernt oft in der Nacht. / Ich sehe nie fern. / Wann gehen Sie ins Bett?=আপনি কখন শুতে যান? / Ich gehe um elf Uhr ins Bett.
+Q Ich stehe um sieben Uhr ___.|auf|an|aus
+Q Wir ___ um acht Uhr an.|fangen|fängt|fange
+Q Er ___ acht Stunden.|schläft|schlaft|schlafen
+Q Am Abend ___ Musik.|höre ich|ich höre|ich hört
+D Wann stehst du auf?=তুমি কখন ওঠো? / Ich stehe um halb sechs auf. / Das ist sehr früh! Warum? / Ich lerne vor der Arbeit Deutsch. / Und am Abend bist du müde? / Ja, ich gehe um zehn Uhr ins Bett.
+P Ich stehe um sechs Uhr auf. Am Morgen arbeite ich. Um ein Uhr esse ich. Am Nachmittag lerne ich. Um elf Uhr gehe ich ins Bett.
+@In der Stadt
+W die Straße / der Bahnhof / das Krankenhaus / die Schule / die Bank / der Markt / das Geschäft / die Moschee / die Apotheke / der Bus / der Zug / die U-Bahn / das Auto / zu Fuß / links / rechts / geradeaus / in der Nähe von / weit von / wo
+G zum আর zur|zu + dem = zum (der, das শব্দ): zum Bahnhof, zum Krankenhaus;;zu + der = zur (die শব্দ): zur Schule;;শহর বা দেশে গেলে nach: nach Berlin, nach Deutschland
+G fahren আর gehen|gehen = হেঁটে যাওয়া: Ich gehe zu Fuß.;;fahren = গাড়িতে যাওয়া: ich fahre, du fährst, er fährt;;mit dem Bus, mit dem Zug, mit der U-Bahn
+S Entschuldigung, wo ist der Bahnhof? / Gehen Sie geradeaus, dann links. / Das Krankenhaus ist in der Nähe der Bank. / Ich fahre mit dem Bus zur Arbeit. / Ist das weit von hier? / Nein, fünf Minuten zu Fuß. / Ich möchte eine Fahrkarte nach München. / In der Straße gibt es eine Apotheke.
+Q Ich gehe ___ Schule.|zur|zum|nach
+Q Er ___ mit dem Zug.|fährt|fahrt|fahren
+Q Wir fahren ___ Berlin.|nach|zu|zur
+Q Ich fahre mit ___ Bus.|dem|der|den
+D Entschuldigung, wo ist das Krankenhaus, bitte?=মাফ করবেন, হাসপাতালটা কোথায়? / Gehen Sie geradeaus, dann die zweite Straße rechts. / Ist das weit? / Nein, zehn Minuten zu Fuß, in der Nähe vom Markt. / Gibt es einen Bus? / Ja, den Bus Nummer vier.
+P Nimm den Bus Nummer fünf. Geh geradeaus, dann rechts. Mein Haus ist in der Nähe der Moschee.
+@Einkaufen
+W der Preis / teuer / kaufen / verkaufen / bezahlen / das Geld / das Hemd / die Hose / das Kleid / die Schuhe / die Tasche / die Größe / rot / blau / grün / schwarz / weiß / gelb / ein Kilo / viel / ein bisschen
+G বিশেষণের শেষ|ক্রিয়ার পরে বদলায় না: Das Hemd ist blau.;;বিশেষ্যের আগে বদলায়: ein blauer Pullover (der), eine blaue Hose (die), ein blaues Hemd (das);;বহুবচন: blaue Schuhe
+G এই: dieser, diese, dieses|dieser Mantel (der), diese Hose (die), dieses Hemd (das), diese Schuhe (বহুবচন);;ছোট করে das: Das ist teuer = এটা দামি।
+S Wie viel kostet dieses Hemd? / Das ist zu teuer für mich. / Ich suche eine schwarze Hose. / Welche Größe haben Sie? / Kann ich das anprobieren? / Ein Kilo Äpfel, bitte. / Zahlen Sie mit Karte? / Ich nehme die weißen Schuhe.
+Q ___ Hose ist schön.|Diese|Dieser|Dieses
+Q ein ___ Hemd|weißes|weißer|weiße
+Q Die Schuhe ___ schwarz.|sind|ist|bin
+Q Wie viel ___ das?|kostet|kosten|koste
+D Guten Tag, kann ich Ihnen helfen? / Ja, ich suche ein blaues Hemd. / Hier ist ein Hemd für dreißig Euro. / Das ist ein bisschen teuer. Und dieses weiße Hemd? / Es kostet zwanzig Euro. / Perfekt, das nehme ich.
+P Heute trage ich ein weißes Hemd, eine schwarze Hose und schwarze Schuhe.
+@Bei mir zu Hause
+W das Haus / die Wohnung / das Schlafzimmer / die Küche / das Badezimmer / das Wohnzimmer / die Tür / das Fenster / der Tisch / der Stuhl / das Bett / der Schlüssel / das Telefon / der Computer / in / auf / unter / vor / hinter / schön
+G es gibt (আছে)|Es gibt einen Tisch = একটা টেবিল আছে।;;Es gibt keinen Tisch = কোনো টেবিল নেই।;;একবচন-বহুবচন দুটোতেই es gibt।
+G কোথায় আছে: in, auf, unter|অবস্থান বোঝালে der / das → dem, die → der: auf dem Tisch, in der Küche, unter dem Bett;;in + dem = im: im Haus
+S Ich wohne in einer kleinen Wohnung. / Es gibt zwei Schlafzimmer und eine Küche. / Das Telefon ist auf dem Tisch. / Die Schlüssel sind in der Tasche. / Hier gibt es kein Fenster. / Die Katze ist unter dem Bett. / Das ist ein schönes Haus. / Mein Schreibtisch steht vor dem Fenster.
+Q Das Buch ist auf ___ Tisch.|dem|der|den
+Q Sie ist in ___ Küche.|der|dem|die
+Q Es ___ zwei Zimmer.|gibt|ist|geben
+Q বইটা টেবিলের নিচে: Das Buch ist ___ dem Tisch.|unter|auf|vor
+D Hallo? Ist die Wohnung noch frei? / Ja. Es gibt ein Wohnzimmer, ein Schlafzimmer und eine Küche. / Ist sie groß? / Nein, sie ist klein, aber sehr schön. / Und wie hoch ist die Miete? / Sechshundert Euro im Monat.
+P Ich wohne in einer kleinen Wohnung. Es gibt ein Schlafzimmer, ein Wohnzimmer und eine Küche. In meinem Zimmer gibt es ein Bett und einen Tisch. Mein Computer ist auf dem Tisch.
+@Hobbys und Pläne
+W mögen / lieben=খুব ভালোবাসা / hassen / lieber mögen / wollen / können / müssen / lesen / schreiben / das Buch / die Musik / der Sport / das Kino / reisen / der Urlaub / das Wochenende / das Meer / das Wetter=আবহাওয়া / warum / weil
+G চাই, পারি, করতে হবে|ich will, du willst, er will, wir wollen;;ich kann, du kannst, er kann, wir können;;ich muss, du musst, er muss, wir müssen;;দ্বিতীয় ক্রিয়া যায় শেষে: Ich kann gut Deutsch sprechen.
+G gern আর ভবিষ্যৎ|gern = ভালো লাগে: Ich lese gern = আমি পড়তে ভালোবাসি।;;ভবিষ্যৎ বোঝাতে বর্তমান কালই চলে: Morgen fahre ich nach Berlin.;;weil-এর পরে ক্রিয়া শেষে: weil ich müde bin
+S Ich mag Musik und Kino. / Ich mag die Kälte nicht. / Was machen Sie gern? / Dieses Wochenende mache ich eine Reise. / Ich will Deutsch lernen. / Können Sie das bitte wiederholen? / Ich muss morgen arbeiten. / Heute ist das Wetter schön.
+Q Ich kann gut ___.|schwimmen|schwimme|schwimmt
+Q ___ Sie langsamer sprechen?|Können|Kann|Kannst
+Q Sie ___ Tee trinken.|will|wollt|willst
+Q Ich schlafe, weil ich müde ___.|bin|ist|sein
+D Was machst du am Wochenende? / Ich fahre mit meiner Familie ans Meer. / Super! Ich muss leider arbeiten.=দারুণ! আমাকে দুর্ভাগ্যবশত কাজ করতে হবে। / Schade! Schwimmst du gern? / Ja, sehr gern, aber ich mag die Berge lieber. / Dann reisen wir im Sommer zusammen!
+P Ich reise gern. Im Winter fahre ich mit meinen Freunden nach Cox's Bazar. Wir essen Fisch und sehen das Meer. Ich muss nicht arbeiten!
+@Wichtige Verben|দরকারি ক্রিয়া|রোজ লাগে এমন কাজের কথা বলা
+W bleiben=থেকে যাওয়া / brauchen=দরকার হওয়া / bringen=আনা / einkaufen=বাজার করা / einladen=দাওয়াত দেওয়া / erklären=বুঝিয়ে বলা / erzählen=গল্প বলা / finden=খুঁজে পাওয়া, মনে করা / fragen=জিজ্ঞেস করা / geben=দেওয়া / helfen=সাহায্য করা / kennen=চেনা / kochen=রান্না করা / leben=বেঁচে থাকা, বাস করা / nehmen=নেওয়া / sagen=বলা / suchen=খোঁজা / vergessen=ভুলে যাওয়া / verstehen=বোঝা / warten=অপেক্ষা করা / wissen=জানা / zeigen=দেখানো
+G স্বর বদলানো ক্রিয়া|du আর er রূপে স্বর বদলায়: geben → du gibst, er gibt;;nehmen → du nimmst, er nimmt;;helfen → du hilfst, er hilft;;vergessen → du vergisst, er vergisst;;wissen আলাদা: ich weiß, du weißt, er weiß, wir wissen
+G অনুরোধ ও আদেশ|Sie: Warten Sie bitte! = অপেক্ষা করুন!;;du: Warte bitte! = অপেক্ষা করো!;;ihr: Wartet bitte!;;স্বর বদলানো ক্রিয়ায়: Hilf mir! Nimm das!
+S Ich verstehe das nicht.=আমি এটা বুঝতে পারছি না। / Können Sie mir bitte helfen?=আমাকে একটু সাহায্য করতে পারবেন? / Er weiß die Antwort nicht.=সে উত্তরটা জানে না। / Warten Sie bitte einen Moment.=একটু অপেক্ষা করুন। / Ich brauche einen Stift.=আমার একটা কলম দরকার। / Was suchst du?=তুমি কী খুঁজছ? / Zeigen Sie mir bitte den Weg.=আমাকে পথটা দেখিয়ে দিন। / Heute koche ich für meine Familie.=আজ আমি পরিবারের জন্য রান্না করছি।
+Q Er ___ mir das Buch.|gibt|gebt|geben
+Q Ich ___ es nicht.|weiß|wisse|weißt
+Q ___ Sie bitte hier!|Warten|Warte|Wartet
+Q Du ___ immer den Schlüssel.|vergisst|vergesst|vergessen
+D A|Entschuldigung, ich habe eine Frage.=মাফ করবেন, আমার একটা প্রশ্ন আছে। / B|Ja, bitte? Was brauchen Sie?=জি, বলুন? আপনার কী দরকার? / A|Ich suche das Büro von Frau Weber.=আমি মিসেস ভেবারের অফিস খুঁজছি। / B|Warten Sie, ich zeige Ihnen den Weg.=দাঁড়ান, আমি পথটা দেখিয়ে দিচ্ছি। / A|Vielen Dank! Das ist sehr nett.=অনেক ধন্যবাদ! আপনি খুব সদয়। / B|Kein Problem. Hier ist es, Zimmer zwölf.=কোনো সমস্যা নেই। এই যে, বারো নম্বর রুম।
+C কী খোঁজা হচ্ছে?|মিসেস ভেবারের অফিস|স্টেশন|একটা কলম
+C রুম নম্বর কত?|১২|২|২০
+P অচেনা কারও কাছে সাহায্য চান, তিনটা অনুরোধ করুন।|বন্ধুকে সাহায্য চেয়ে ছোট বার্তা লিখুন।|Hallo Anna, ich brauche deine Hilfe. Ich verstehe die Aufgabe nicht. Kannst du sie mir bitte erklären? Ich koche heute Abend. Kommst du?|হাই আনা, তোমার সাহায্য দরকার। কাজটা বুঝতে পারছি না। একটু বুঝিয়ে দেবে? আজ সন্ধ্যায় রান্না করছি। আসবে?
+@Menschen und Dinge beschreiben|মানুষ ও জিনিসের বর্ণনা|কে কেমন, কোনটা কেমন বলা
+W alt=পুরোনো, বয়স্ক / jung=তরুণ / neu=নতুন / dick=মোটা / kurz=খাটো, ছোট / lang=লম্বা (জিনিস) / nett=ভালো, সদয় / freundlich=বন্ধুসুলভ / lustig=মজার / ruhig=শান্ত / traurig=মন খারাপ / glücklich=সুখী / müde=ক্লান্ত / langweilig=একঘেয়ে / interessant=আকর্ষণীয় / einfach=সহজ / schwer=কঠিন, ভারী / billig=সস্তা / richtig=ঠিক / falsch=ভুল / kaputt=নষ্ট, ভাঙা / fertig=শেষ, তৈরি
+G বিপরীত জোড়া|alt ↔ neu (জিনিস), alt ↔ jung (মানুষ);;lang ↔ kurz, groß ↔ klein;;teuer ↔ billig, richtig ↔ falsch;;ভাবার্থ বদলাতে সামনে: sehr = খুব, zu = বেশি বেশি, ziemlich = বেশ
+G আর, কিন্তু, অথবা, তাই|und = আর, aber = কিন্তু, oder = অথবা, denn = কারণ: এদের পরে শব্দক্রম বদলায় না;;deshalb = তাই, এর পরে সঙ্গে সঙ্গে ক্রিয়া: Ich bin müde, deshalb schlafe ich.
+S Meine Schwester ist sehr freundlich.=আমার বোন খুব বন্ধুসুলভ। / Der Film ist langweilig.=সিনেমাটা একঘেয়ে। / Mein Handy ist leider kaputt.=দুর্ভাগ্যবশত আমার ফোনটা নষ্ট। / Sie hat lange schwarze Haare.=তার লম্বা কালো চুল আছে। / Die Aufgabe ist ziemlich einfach.=কাজটা বেশ সহজ। / Er ist klein, aber sehr stark.=সে খাটো, কিন্তু খুব শক্তিশালী। / Ich bin müde, deshalb schlafe ich.=আমি ক্লান্ত, তাই ঘুমাচ্ছি। / Ist das richtig oder falsch?=এটা ঠিক না ভুল?
+Q alt ↔ ___ (জিনিস)|neu|jung|lang
+Q Ich habe Hunger, ___ esse ich.|deshalb|aber|denn
+Q Das Auto ist nicht teuer, es ist ___.|billig|schwer|ruhig
+Q Er ist alt, ___ er macht viel Sport.|aber|deshalb|oder
+D A|Wie ist dein neuer Lehrer?=তোমার নতুন শিক্ষক কেমন? / B|Er ist jung und sehr lustig.=তরুণ আর খুব মজার। / A|Ist der Unterricht schwer?=ক্লাস কি কঠিন? / B|Nein, er erklärt alles langsam und einfach.=না, তিনি সব ধীরে আর সহজে বোঝান। / A|Mein Kurs ist leider langweilig.=আমার কোর্সটা দুর্ভাগ্যবশত একঘেয়ে। / B|Dann komm doch in meinen Kurs!=তাহলে আমার কোর্সে চলে এসো!
+C নতুন শিক্ষক কেমন?|তরুণ ও মজার|বয়স্ক ও শান্ত|একঘেয়ে
+C কার কোর্স একঘেয়ে?|প্রথমজনের|দ্বিতীয়জনের|দুজনেরই
+P পরিবারের একজনের চেহারা ও স্বভাব বর্ণনা করুন।|আপনার প্রিয় বন্ধুকে ৫ বাক্যে বর্ণনা করুন।|Mein Freund heißt Tareq. Er ist dreißig Jahre alt und groß. Er hat kurze schwarze Haare. Er ist sehr freundlich und lustig, aber manchmal müde, denn er arbeitet viel.|আমার বন্ধুর নাম তারেক। বয়স ত্রিশ, লম্বা। ছোট কালো চুল। সে খুব বন্ধুসুলভ আর মজার, তবে মাঝে মাঝে ক্লান্ত, কারণ অনেক কাজ করে।
+@Wetter, Körper und Termine|আবহাওয়া, শরীর ও ক্যালেন্ডার|আবহাওয়া ও শরীর নিয়ে বলা, কাউকে ডাকা
+W die Sonne=সূর্য / der Regen=বৃষ্টি / der Schnee=তুষার / kalt=ঠান্ডা / warm=গরম, উষ্ণ / der Kopf=মাথা / der Bauch=পেট / der Arm=বাহু / das Bein=পা (পুরোটা) / die Hand=হাত (কবজির নিচ) / das Auge=চোখ / krank=অসুস্থ / gesund=সুস্থ / der Monat=মাস / das Jahr=বছর / der Geburtstag=জন্মদিন / das Geschenk=উপহার / die Party=পার্টি / jetzt=এখন / später=পরে / gestern=গতকাল / vielleicht=হয়তো
+G কখন: am, um, im|am + দিন: am Montag, am Abend;;um + সময়: um acht Uhr;;im + মাস, ঋতু: im Mai, im Winter;;am + তারিখ: am ersten Mai = পহেলা মে
+G কাকে, কাকে দিয়ে: mich, dir, mir|mich, dich, ihn, sie, es, uns, euch, sie / Sie = আমাকে, তোমাকে, তাকে...: Ich liebe dich.;;mir, dir, ihm, ihr, uns, euch, ihnen / Ihnen: Ich helfe dir. Mir tut der Kopf weh = আমার মাথাব্যথা করছে।
+S Es regnet und es ist kalt.=বৃষ্টি হচ্ছে আর ঠান্ডা পড়েছে। / Mir tut der Kopf weh.=আমার মাথাব্যথা করছে। / Ich bin krank und bleibe zu Hause.=আমি অসুস্থ, বাসায় থাকছি। / Gute Besserung!=তাড়াতাড়ি সুস্থ হও! / Wann hast du Geburtstag?=তোমার জন্মদিন কবে? / Mein Geburtstag ist im Mai.=আমার জন্মদিন মে মাসে। / Ich lade dich zu meiner Party ein.=তোমাকে আমার পার্টিতে দাওয়াত দিচ্ছি। / Vielen Dank für die Einladung!=দাওয়াতের জন্য অনেক ধন্যবাদ!
+Q Ich komme ___ Montag.|am|um|im
+Q Mein Geburtstag ist ___ Juli.|im|am|um
+Q Mir ___ der Bauch weh.|tut|macht|ist
+Q Ich liebe ___.|dich|dir|du
+D A|Hallo Lena! Kommst du am Samstag zu meiner Party?=হাই লেনা! শনিবার আমার পার্টিতে আসবে? / B|Vielleicht. Ich bin leider krank.=হয়তো। দুর্ভাগ্যবশত আমি অসুস্থ। / A|Oh nein! Was hast du?=হায়! কী হয়েছে? / B|Mir tut der Bauch weh und mir ist kalt.=পেটব্যথা করছে আর ঠান্ডা লাগছে। / A|Dann bleib im Bett und trink viel Tee. Gute Besserung!=তাহলে বিছানায় থাকো আর বেশি করে চা খাও। তাড়াতাড়ি সুস্থ হও! / B|Danke! Ich rufe dich am Freitag an.=ধন্যবাদ! শুক্রবার তোমাকে ফোন করব।
+C পার্টি কবে?|শনিবার|শুক্রবার|সোমবার
+C লেনার কী হয়েছে?|পেটব্যথা|মাথাব্যথা|কিছু না
+P জন্মদিনে একজনকে দাওয়াত দিন: দিন, সময়, জায়গা বলুন।|জন্মদিনের দাওয়াতপত্র লিখুন।|Liebe Lena, am Samstag habe ich Geburtstag. Ich mache eine Party und lade dich herzlich ein. Die Party beginnt um sechs Uhr bei mir zu Hause. Kannst du Musik mitbringen? Viele Grüße, Nadia|প্রিয় লেনা, শনিবার আমার জন্মদিন। একটা পার্টি করছি, তোমাকে সাদরে দাওয়াত দিচ্ছি। ছয়টায় আমার বাসায় শুরু। গান নিয়ে আসতে পারবে? শুভেচ্ছা, নাদিয়া
+#
+R|Hallo Lina, ich bin mit meiner Familie in Rostock. Das Wetter ist schön und warm. Am Morgen gehen wir zu Fuß zum Strand. Am Nachmittag spielen meine Kinder und ich lese ein Buch. Morgen besuchen wir einen Markt. Wir kommen am Sonntag zurück. Liebe Grüße, Sofia
+1|Sofia কোথায় আছেন?|রস্টক শহরে|বার্লিনে|বাসায়
+L|Achtung, bitte. Der Zug nach München fährt um fünfzehn Uhr dreißig von Gleis vier. In der Nähe von Gleis zwei gibt es ein Café. Vielen Dank.
+1|ট্রেনটা কোথায় যাবে?|মিউনিখ|বার্লিন|হামবুর্গ
+W|নতুন বন্ধুকে ৩০-৪০ শব্দের ইমেইল লিখুন: কেন লিখছেন, নিজের সম্পর্কে দুটো কথা, আর একটা প্রশ্ন। সম্বোধন ও শেষের শুভেচ্ছা দিন।
+O|তিন ধাপে বলুন। ১) নিজের পরিচয়: নাম, বয়স, দেশ, ঠিকানা, ভাষা, পেশা, শখ। ২) "খাবার" আর "সপ্তাহান্ত" নিয়ে একটা করে প্রশ্ন করে নিজেই উত্তর দিন। ৩) দুটো ভদ্র অনুরোধ করুন।

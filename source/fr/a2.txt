@@ -1,0 +1,423 @@
+@A2|Le week-end dernier|গত সপ্তাহের গল্প|অতীতের কাজ বলা (passé composé)
+W hier|গতকাল
+W dernier|গত, শেষ
+W déjà|ইতিমধ্যে
+W pas encore|এখনো না
+W visiter|ঘুরে দেখা
+W rencontrer|দেখা হওয়া, পরিচয় হওয়া
+W perdre|হারানো
+W trouver|খুঁজে পাওয়া
+W recevoir|পাওয়া, গ্রহণ করা
+W choisir|বেছে নেওয়া
+W oublier|ভুলে যাওয়া
+W une fête|অনুষ্ঠান, উৎসব
+W un cadeau|উপহার
+W un musée|জাদুঘর
+W ensemble|একসঙ্গে
+W d'abord|প্রথমে
+W ensuite|তারপর
+W enfin|শেষে, অবশেষে
+G passé composé: avoir দিয়ে|avoir + অতীত রূপ: J'ai mangé = আমি খেয়েছি।;;-er → é (parler → parlé), -ir → i (finir → fini), -re → u (perdre → perdu);;অনিয়মিত: faire → fait, voir → vu, prendre → pris, avoir → eu, être → été, lire → lu, boire → bu
+G না-বাক্য|ne ... pas বসে avoir-এর দুই পাশে: Je n'ai pas mangé = আমি খাইনি।;;Je n'ai pas encore fini = আমি এখনো শেষ করিনি।
+S Hier, j'ai visité un musée.|গতকাল আমি একটা জাদুঘর ঘুরে দেখেছি।
+S Qu'est-ce que tu as fait hier soir ?|গত সন্ধ্যায় তুমি কী করেছ?
+S Nous avons mangé au restaurant.|আমরা রেস্তোরাঁয় খেয়েছি।
+S J'ai perdu mes clés.|আমি আমার চাবি হারিয়ে ফেলেছি।
+S Elle a reçu un beau cadeau.|সে একটা সুন্দর উপহার পেয়েছে।
+S Vous avez déjà fini ?|আপনি এর মধ্যেই শেষ করেছেন?
+S Je n'ai pas encore lu ce livre.|আমি এই বইটা এখনো পড়িনি।
+S Ils ont oublié le rendez-vous.|তারা অ্যাপয়েন্টমেন্টটা ভুলে গেছে।
+Q J'ai ___ un film.|vu|voir|voyé
+Q Nous ___ mangé ensemble.|avons|sommes|avez
+Q Elle n'___ pas fini.|a|est|ai
+Q Tu as ___ le bus ?|pris|prendre|prendu
+D A|Tu as passé un bon week-end ?|সপ্তাহান্ত ভালো কাটল?
+D B|Oui, j'ai fêté l'anniversaire de ma sœur.|হ্যাঁ, আমার বোনের জন্মদিন পালন করলাম।
+D A|Qu'est-ce que vous avez fait ?|তোমরা কী কী করলে?
+D B|D'abord, nous avons visité un musée. Ensuite, nous avons mangé un gâteau.|প্রথমে জাদুঘর দেখলাম। তারপর কেক খেলাম।
+D A|Et elle a reçu des cadeaux ?|আর সে উপহার পেল?
+D B|Oui, mais j'ai oublié mon cadeau dans le bus !|হ্যাঁ, কিন্তু আমার উপহারটা বাসে ভুলে ফেলে এসেছি!
+C কার জন্মদিন ছিল?|বোনের|ভাইয়ের|বন্ধুর
+C উপহারটার কী হলো?|বাসে রয়ে গেছে|জাদুঘরে হারিয়েছে|বোন পেয়েছে
+P গতকাল আপনি কী কী করেছেন, পাঁচটা কাজ বলুন।|গত সপ্তাহান্ত নিয়ে ৬০ শব্দের মতো লিখুন।|Samedi, j'ai travaillé le matin. L'après-midi, j'ai rencontré un ami et nous avons bu un café. Dimanche, j'ai lu un livre et j'ai appelé mes parents. J'ai passé un bon week-end.|শনিবার সকালে কাজ করেছি। বিকেলে এক বন্ধুর সঙ্গে দেখা করে কফি খেয়েছি। রবিবার বই পড়েছি আর বাবা-মাকে ফোন করেছি। সপ্তাহান্ত ভালো কেটেছে।
+@A2|En voyage|ভ্রমণ|কোথায় গেছেন, কীভাবে গেছেন বলা
+W un voyage|ভ্রমণ, যাত্রা
+W l'avion|বিমান
+W l'aéroport|বিমানবন্দর
+W la valise|স্যুটকেস
+W le passeport|পাসপোর্ট
+W un billet|টিকিট
+W un hôtel|হোটেল
+W réserver|বুকিং দেওয়া
+W arriver|পৌঁছানো
+W partir|রওনা হওয়া, চলে যাওয়া
+W rester|থাকা, থেকে যাওয়া
+W monter|ওঠা
+W descendre|নামা
+W en retard|দেরিতে
+W à l'heure|সময়মতো
+W l'étranger|বিদেশ
+W la plage|সমুদ্রসৈকত
+W la montagne|পাহাড়
+G passé composé: être দিয়ে|যাওয়া-আসার ক্রিয়ায় être বসে: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir;;Je suis allé = আমি গিয়েছি (পুরুষ), Je suis allée (নারী), Ils sont partis = তারা চলে গেছে
+G মিল রাখতে হয়|être থাকলে কর্তা অনুযায়ী বদলায়: elle est arrivée, nous sommes arrivés, elles sont arrivées;;se দিয়ে ক্রিয়াতেও être: Je me suis levé tôt = আমি সকাল সকাল উঠেছি।
+S Je suis allé à Paris en avion.|আমি বিমানে প্যারিস গিয়েছি।
+S Elle est arrivée en retard.|সে দেরিতে পৌঁছেছে।
+S Nous sommes restés trois jours.|আমরা তিন দিন ছিলাম।
+S Le train est parti à l'heure.|ট্রেনটা সময়মতো ছেড়েছে।
+S J'ai réservé une chambre pour deux nuits.|আমি দুই রাতের জন্য একটা রুম বুক করেছি।
+S Vous avez votre passeport ?|আপনার পাসপোর্ট আছে?
+S Ma valise n'est pas arrivée.|আমার স্যুটকেস আসেনি।
+S Ils sont descendus à la prochaine station.|তারা পরের স্টেশনে নেমেছে।
+Q Ils ___ partis hier.|sont|ont|est
+Q Elle est ___ à Lyon.|allée|allé|allés
+Q Je me ___ levé tôt.|suis|ai|est
+Q Nous ___ pris l'avion.|avons|sommes|êtes
+D A*|Bonsoir, j'ai réservé une chambre au nom de Rahman.|শুভ সন্ধ্যা, রহমান নামে একটা রুম বুক করেছি।
+D B*|Oui, monsieur, pour trois nuits. Votre passeport, s'il vous plaît.|জি জনাব, তিন রাতের জন্য। আপনার পাসপোর্টটা দিন।
+D A*|Voici. Le petit déjeuner est compris ?|এই নিন। সকালের নাশতা কি ধরা আছে?
+D B*|Oui, de sept heures à dix heures. Vous êtes arrivé en train ?|হ্যাঁ, সাতটা থেকে দশটা। আপনি ট্রেনে এসেছেন?
+D A*|Non, en avion. Mais ma valise est restée à l'aéroport !|না, বিমানে। কিন্তু আমার স্যুটকেস বিমানবন্দরে রয়ে গেছে!
+D B*|Je suis désolée. Je vais appeler l'aéroport.|দুঃখিত। আমি বিমানবন্দরে ফোন করছি।
+C সে কয় রাত থাকবে?|তিন|দুই|সাত
+C সমস্যাটা কী?|স্যুটকেস আসেনি|পাসপোর্ট নেই|রুম খালি নেই
+P একটা ভ্রমণের কথা বলুন: কোথায়, কীভাবে, কতদিন, কী দেখলেন।|বন্ধুকে ভ্রমণ থেকে একটা ছোট চিঠি লিখুন।|Cher Paul, je suis arrivé à Sylhet lundi. Je suis allé à la montagne et j'ai visité des jardins de thé. Je suis resté quatre jours. C'était magnifique ! À bientôt.|প্রিয় পল, আমি সোমবার সিলেট পৌঁছেছি। পাহাড়ে গিয়েছি আর চা-বাগান দেখেছি। চার দিন ছিলাম। অসাধারণ ছিল! শিগগির দেখা হবে।
+@A2|Quand j'étais petit|ছোটবেলার কথা|আগে কেমন ছিল বলা (imparfait)
+W l'enfance|শৈশব
+W se souvenir|মনে থাকা
+W jouer|খেলা
+W grandir|বড় হওয়া
+W la campagne|গ্রাম, পল্লি
+W le jardin|বাগান
+W un voisin|প্রতিবেশী
+W la rivière|ছোট নদী
+W heureux|সুখী
+W triste|মন খারাপ
+W calme|শান্ত
+W bruyant|কোলাহলপূর্ণ
+W autrefois|আগেকার দিনে
+W chaque|প্রতিটি
+W pendant|চলাকালে, ধরে
+W tout le monde|সবাই
+W une histoire|গল্প, ইতিহাস
+W raconter|গল্প বলা
+G imparfait বানানো|nous রূপ থেকে -ons বাদ, তারপর -ais, -ais, -ait, -ions, -iez, -aient;;parler: je parlais, tu parlais, il parlait, nous parlions, vous parliez, ils parlaient;;être ব্যতিক্রম: j'étais, il était
+G কোনটা কখন|imparfait = অভ্যাস, অবস্থা, পটভূমি: Je jouais au foot = আমি ফুটবল খেলতাম।;;passé composé = একবার ঘটা কাজ: J'ai joué hier = গতকাল খেলেছি।
+S Quand j'étais petit, j'habitais à la campagne.|ছোটবেলায় আমি গ্রামে থাকতাম।
+S Je jouais avec mes voisins.|আমি প্রতিবেশীদের সঙ্গে খেলতাম।
+S Ma grand-mère racontait des histoires.|আমার দাদি গল্প বলতেন।
+S Il n'y avait pas d'électricité.|বিদ্যুৎ ছিল না।
+S Nous allions à l'école à pied.|আমরা হেঁটে স্কুলে যেতাম।
+S La vie était plus calme.|জীবন আরও শান্ত ছিল।
+S Il pleuvait quand je suis sorti.|আমি যখন বেরোলাম, তখন বৃষ্টি হচ্ছিল।
+S Je me souviens de mon école.|আমার স্কুলের কথা মনে আছে।
+Q Avant, nous ___ à la campagne.|habitions|habitons|habiterons
+Q Quand j'___ jeune, je lisais beaucoup.|étais|ai été|suis
+Q Hier, elle ___ un accident.|a vu|voyait|voit
+Q En 1990, il ___ beau tous les jours.|faisait|fera|fasse
+D A*|Mamie, comment était la vie autrefois ?|দাদি, আগে জীবন কেমন ছিল?
+D B*|C'était simple. Nous habitions près de la rivière.|সহজ ছিল। আমরা নদীর কাছে থাকতাম।
+D A*|Vous aviez la télévision ?|তোমাদের টেলিভিশন ছিল?
+D B*|Non ! Le soir, mon père racontait des histoires.|না! সন্ধ্যায় আমার বাবা গল্প বলতেন।
+D A*|Et vous étiez heureux ?|আর তোমরা সুখী ছিলে?
+D B*|Oui, très heureux, mais nous travaillions beaucoup.|হ্যাঁ, খুব সুখী, তবে অনেক কাজ করতাম।
+C সন্ধ্যায় তারা কী করত?|বাবার গল্প শুনত|টিভি দেখত|নদীতে যেত
+C দাদির মতে আগের জীবন কেমন?|সহজ ও সুখের, তবে খাটুনির|কঠিন ও দুঃখের|কোলাহলপূর্ণ
+P ছোটবেলায় কোথায় থাকতেন, কী খেলতেন, কেমন ছিলেন বলুন।|আপনার শৈশব নিয়ে ৬০-৮০ শব্দ লিখুন।|Quand j'étais petit, j'habitais dans un village avec mes parents. Il y avait une rivière et un grand jardin. Chaque jour, je jouais au foot avec mes amis. Le soir, on mangeait ensemble. J'étais très heureux.|ছোটবেলায় বাবা-মায়ের সঙ্গে একটা গ্রামে থাকতাম। একটা নদী আর বড় বাগান ছিল। রোজ বন্ধুদের সঙ্গে ফুটবল খেলতাম। রাতে সবাই একসঙ্গে খেতাম। আমি খুব সুখী ছিলাম।
+@A2|Chez le médecin|শরীর ও স্বাস্থ্য|অসুস্থতা বোঝানো, পরামর্শ বোঝা
+W la santé|স্বাস্থ্য
+W malade|অসুস্থ
+W la douleur|ব্যথা
+W la tête|মাথা
+W le dos|পিঠ
+W le genou|হাঁটু
+W le bras|বাহু
+W la jambe|পা (পুরোটা)
+W le pied|পায়ের পাতা
+W la main|হাত (কবজির নিচ)
+W le ventre|পেট
+W le cou|গলা, ঘাড়
+W la fièvre|জ্বর
+W un médicament|ওষুধ
+W une ordonnance|প্রেসক্রিপশন
+W se reposer|বিশ্রাম নেওয়া
+W se sentir|অনুভব করা
+W un exercice|ব্যায়াম, অনুশীলন
+W guérir|সেরে ওঠা, সারানো
+G ব্যথা বোঝানো: avoir mal à|J'ai mal à la tête = মাথাব্যথা;;J'ai mal au dos = পিঠে ব্যথা;;J'ai mal aux pieds = পায়ের পাতায় ব্যথা
+G আদেশ ও পরামর্শ|tu, nous, vous রূপ থেকে কর্তা বাদ: Mange ! Mangeons ! Mangez !;;tu রূপে -er ক্রিয়ার s পড়ে যায়: Tu parles → Parle !;;না: Ne bougez pas = নড়বেন না।;;Il faut + মূল ক্রিয়া = করতে হবে: Il faut boire de l'eau.
+S J'ai mal au dos depuis une semaine.|এক সপ্তাহ ধরে আমার পিঠে ব্যথা।
+S Où avez-vous mal ?|আপনার কোথায় ব্যথা?
+S Pliez le genou, s'il vous plaît.|হাঁটু ভাঁজ করুন, দয়া করে।
+S Je me sens beaucoup mieux.|আমি অনেক ভালো বোধ করছি।
+S Il faut faire cet exercice trois fois par jour.|এই ব্যায়ামটা দিনে তিনবার করতে হবে।
+S Vous avez de la fièvre ?|আপনার জ্বর আছে?
+S Prenez ce médicament après le repas.|খাবারের পরে এই ওষুধটা নিন।
+S Ne portez pas de choses lourdes.|ভারী জিনিস তুলবেন না।
+Q J'ai mal ___ dos.|au|à la|aux
+Q ___ de l'eau, monsieur !|Buvez|Boire|Buvons
+Q Il faut ___ .|se reposer|vous reposez|reposé
+Q Elle a mal ___ jambes.|aux|à la|au
+D A|Bonjour, qu'est-ce qui ne va pas ?|শুভ দিন, কী সমস্যা?
+D B|J'ai mal au genou quand je monte l'escalier.|সিঁড়ি উঠলে আমার হাঁটুতে ব্যথা হয়।
+D A|Depuis quand ?|কবে থেকে?
+D B|Depuis deux semaines. Je suis tombé dans la rue.|দুই সপ্তাহ ধরে। রাস্তায় পড়ে গিয়েছিলাম।
+D A|Allongez-vous et pliez la jambe. Ça fait mal ici ?|শুয়ে পড়ুন আর পা ভাঁজ করুন। এখানে ব্যথা লাগে?
+D B|Oui, un peu.|হ্যাঁ, একটু।
+D A|Ce n'est pas grave. Il faut faire des exercices tous les jours.|গুরুতর কিছু না। রোজ ব্যায়াম করতে হবে।
+C রোগীর কোথায় ব্যথা?|হাঁটুতে|পিঠে|পায়ের পাতায়
+C কীভাবে শুরু হলো?|রাস্তায় পড়ে গিয়ে|ব্যায়াম করতে গিয়ে|ভারী জিনিস তুলে
+P একজন রোগী সেজে সমস্যা বলুন, তারপর চিকিৎসক সেজে তিনটা পরামর্শ দিন।|অসুস্থ বলে অফিসে আসতে পারছেন না জানিয়ে একটা ছোট বার্তা লিখুন।|Bonjour madame, je suis malade depuis hier. J'ai de la fièvre et j'ai mal à la tête. Je ne peux pas venir au bureau aujourd'hui. Je dois me reposer deux jours. Cordialement.|শুভ দিন ম্যাডাম, আমি গতকাল থেকে অসুস্থ। জ্বর আর মাথাব্যথা আছে। আজ অফিসে আসতে পারছি না। দুই দিন বিশ্রাম নিতে হবে। শুভেচ্ছান্তে।
+@A2|C'est mieux ou moins cher ?|তুলনা|দুটো জিনিস তুলনা করা, সেরাটা বলা
+W plus|বেশি
+W moins|কম
+W mieux|আরও ভালো (ক্রিয়ার সঙ্গে)
+W meilleur|আরও ভালো (জিনিস)
+W pire|আরও খারাপ
+W facile|সহজ
+W difficile|কঠিন
+W rapide|দ্রুত
+W lent|ধীর
+W léger|হালকা
+W lourd|ভারী
+W moderne|আধুনিক
+W ancien|পুরোনো
+W intéressant|আকর্ষণীয়, মজার
+W utile|কাজের, উপকারী
+W la qualité|গুণমান
+W comparer|তুলনা করা
+W la différence|পার্থক্য
+G বেশি, কম, সমান|plus ... que = চেয়ে বেশি: Il est plus grand que moi.;;moins ... que = চেয়ে কম;;aussi ... que = সমান: Elle est aussi rapide que lui.;;bon → meilleur, bien → mieux
+G সবচেয়ে|le / la / les plus ...: C'est la ville la plus belle.;;le meilleur, la meilleure = সেরা: C'est le meilleur restaurant.
+S Le train est plus rapide que le bus.|ট্রেন বাসের চেয়ে দ্রুত।
+S Ce téléphone est moins cher que l'autre.|এই ফোনটা অন্যটার চেয়ে সস্তা।
+S Elle parle aussi bien que toi.|সে তোমার মতোই ভালো বলে।
+S C'est le meilleur café de la ville.|এটা শহরের সেরা কফি।
+S Le français est plus difficile que l'anglais ?|ফ্রেঞ্চ কি ইংরেজির চেয়ে কঠিন?
+S Aujourd'hui, je vais mieux.|আজ আমি আগের চেয়ে ভালো আছি।
+S C'est la solution la plus simple.|এটা সবচেয়ে সহজ সমাধান।
+S Il y a plus de monde le vendredi.|শুক্রবারে বেশি লোক থাকে।
+Q Mon sac est plus léger ___ ton sac.|que|de|comme
+Q Ce livre est ___ que le film.|meilleur|mieux|bien
+Q Elle chante ___ que moi.|mieux|meilleure|bonne
+Q C'est la rue ___ plus calme.|la|le|les
+D A|Je veux acheter un ordinateur. Lequel est le mieux ?|আমি একটা কম্পিউটার কিনতে চাই। কোনটা বেশি ভালো?
+D B|Celui-ci est plus rapide, mais il est plus lourd.|এটা বেশি দ্রুত, তবে বেশি ভারী।
+D A|Et le petit noir ?|আর ওই ছোট কালোটা?
+D B|Il est moins cher et plus léger.|ওটা সস্তা আর হালকা।
+D A|Je voyage beaucoup. Je préfère le plus léger.|আমি অনেক ঘুরি। সবচেয়ে হালকাটাই আমার পছন্দ।
+D B|C'est un bon choix, et la qualité est excellente.|ভালো পছন্দ, গুণমানও চমৎকার।
+C সে কোনটা নেবে?|ছোট কালোটা|দ্রুত ভারীটা|কোনোটাই না
+C কেন?|সে অনেক ঘোরে, তাই হালকা চাই|সেটা সবচেয়ে দ্রুত|সেটা সবচেয়ে দামি
+P আপনার শহর আর গ্রামের তুলনা করুন, অন্তত চারটা পার্থক্য বলুন।|দুটো ফোন বা দুটো শহরের তুলনা লিখুন।|Dacca est plus grande et plus bruyante que Sylhet. La vie y est plus chère, mais il y a plus de travail. Sylhet est plus calme et l'air est meilleur. Pour les vacances, je préfère Sylhet.|ঢাকা সিলেটের চেয়ে বড় আর কোলাহলপূর্ণ। সেখানে জীবনযাত্রা বেশি খরচের, তবে কাজ বেশি। সিলেট বেশি শান্ত আর বাতাস ভালো। ছুটির জন্য আমার সিলেটই বেশি পছন্দ।
+@A2|Au téléphone|ফোন, বার্তা ও আমন্ত্রণ|ফোনে কথা বলা, আমন্ত্রণ দেওয়া-নেওয়া
+W appeler|ফোন করা, ডাকা
+W répondre|উত্তর দেওয়া
+W un message|বার্তা
+W un courriel|ইমেইল
+W envoyer|পাঠানো
+W inviter|আমন্ত্রণ জানানো
+W accepter|রাজি হওয়া, গ্রহণ করা
+W refuser|না বলা, প্রত্যাখ্যান করা
+W libre|ফাঁকা, মুক্ত
+W occupé|ব্যস্ত
+W désolé|দুঃখিত
+W aider|সাহায্য করা
+W attendre|অপেক্ষা করা
+W expliquer|ব্যাখ্যা করা
+W montrer|দেখানো
+W prêter|ধার দেওয়া
+W volontiers|সানন্দে
+W plus tard|পরে
+G তাকে, ওটাকে: le, la, les|ক্রিয়ার আগে বসে: Je le vois = আমি তাকে / ওটা দেখি।;;Tu prends la clé ? Oui, je la prends. = হ্যাঁ, ওটা নিচ্ছি।;;স্বরের আগে l': Je l'appelle = আমি তাকে ফোন করি।
+G কাউকে: me, te, lui, nous, vous, leur|parler à, téléphoner à, donner à ক্রিয়ার সঙ্গে: Je lui parle = আমি তার সঙ্গে কথা বলি।;;Je leur écris = আমি তাদের লিখি।;;Je t'envoie un message = আমি তোমাকে বার্তা পাঠাই।
+S Allô, je voudrais parler à madame Martin.|হ্যালো, আমি মাদাম মার্তাঁর সঙ্গে কথা বলতে চাই।
+S Ne quittez pas, je vous la passe.|লাইনে থাকুন, তাকে দিচ্ছি।
+S Elle est occupée. Vous voulez laisser un message ?|তিনি ব্যস্ত। কোনো বার্তা রাখবেন?
+S Je vous rappelle plus tard.|আমি পরে আপনাকে ফোন করব।
+S Tu es libre samedi soir ?|শনিবার সন্ধ্যায় তুমি ফাঁকা আছ?
+S Avec plaisir !|সানন্দে!
+S Désolé, je ne peux pas venir.|দুঃখিত, আমি আসতে পারব না।
+S Je lui ai envoyé un courriel.|আমি তাকে একটা ইমেইল পাঠিয়েছি।
+Q Marie ? Je ___ appelle.|l'|lui|la
+Q Je ___ parle souvent. (à Paul)|lui|le|leur
+Q Les livres ? Je ___ prends.|les|leur|lui
+Q Tu peux ___ aider ? (আমাকে)|m'|moi|me la
+D A*|Allô, Sophie ? C'est Karim.|হ্যালো, সোফি? আমি করিম।
+D B*|Salut Karim ! Comment vas-tu ?|হাই করিম! কেমন আছ?
+D A*|Bien, merci. Je t'invite à dîner samedi.|ভালো, ধন্যবাদ। শনিবার রাতে তোমাকে খেতে ডাকছি।
+D B*|Oh, samedi, je ne suis pas libre. Dimanche, c'est possible ?|ওহ, শনিবার ফাঁকা নেই। রবিবার হবে?
+D A*|Oui, bien sûr. À huit heures chez moi ?|হ্যাঁ, অবশ্যই। আটটায় আমার বাসায়?
+D B*|Avec plaisir ! J'apporte le dessert.|সানন্দে! মিষ্টি আমি আনব।
+C তারা কবে দেখা করবে?|রবিবার|শনিবার|শুক্রবার
+C সোফি কী আনবে?|মিষ্টি|পানীয়|কিছু না
+P বন্ধুকে ফোনে দাওয়াত দিন: দিন, সময়, জায়গা বলুন।|একটা আমন্ত্রণে আসতে পারবেন না জানিয়ে কারণসহ উত্তর লিখুন।|Chère Sophie, merci beaucoup pour ton invitation. Malheureusement, je ne peux pas venir samedi parce que je travaille. Es-tu libre la semaine prochaine ? Je t'appelle demain. Bises, Nadia|প্রিয় সোফি, আমন্ত্রণের জন্য অনেক ধন্যবাদ। দুর্ভাগ্যবশত শনিবার আসতে পারব না, কাজ আছে। আগামী সপ্তাহে ফাঁকা আছ? কাল ফোন করব। নাদিয়া
+@A2|Mon travail|কাজ ও অফিস|চাকরি, দায়িত্ব ও অভিজ্ঞতা বলা
+W un emploi|চাকরি
+W une entreprise|প্রতিষ্ঠান, কোম্পানি
+W un bureau|অফিস, ডেস্ক
+W un collègue|সহকর্মী
+W le chef|প্রধান, বস
+W une réunion|মিটিং
+W une équipe|দল, টিম
+W un projet|প্রকল্প
+W un salaire|বেতন
+W l'expérience|অভিজ্ঞতা
+W une formation|প্রশিক্ষণ
+W un diplôme|ডিগ্রি, সনদ
+W chercher|খোঁজা
+W gagner|আয় করা, জেতা
+W responsable|দায়িত্বপ্রাপ্ত
+W depuis|থেকে, ধরে
+W il y a|আগে (সময়), আছে
+W le CV|জীবনবৃত্তান্ত
+G depuis, pendant, il y a|depuis = এখনো চলছে, বর্তমান কাল: Je travaille ici depuis deux ans.;;pendant = শেষ হয়ে গেছে: J'ai travaillé pendant deux ans.;;il y a = এত আগে: J'ai commencé il y a deux ans.
+G কে, যা: qui, que|qui = কর্তা: C'est une femme qui travaille ici = এখানে কাজ করেন এমন একজন নারী।;;que = কর্ম: C'est le travail que j'aime = এই কাজটাই আমি ভালোবাসি।
+S Je travaille dans un hôpital depuis cinq ans.|আমি পাঁচ বছর ধরে হাসপাতালে কাজ করি।
+S Je suis responsable d'une petite équipe.|আমি একটা ছোট দলের দায়িত্বে আছি।
+S J'ai fait une formation il y a un an.|আমি এক বছর আগে একটা প্রশিক্ষণ নিয়েছি।
+S C'est un métier que j'adore.|এই পেশাটা আমি খুব ভালোবাসি।
+S J'ai une réunion avec mes collègues.|সহকর্মীদের সঙ্গে আমার মিটিং আছে।
+S Elle cherche un nouvel emploi.|সে নতুন চাকরি খুঁজছে।
+S Quel est votre diplôme ?|আপনার ডিগ্রি কী?
+S J'ai travaillé pour une ONG pendant trois ans.|আমি তিন বছর একটা NGO-তে কাজ করেছি।
+Q J'habite ici ___ 2020.|depuis|pendant|il y a
+Q C'est le collègue ___ parle français.|qui|que|où
+Q Le film ___ j'ai vu est bon.|que|qui|quoi
+Q J'ai commencé ___ deux ans.|il y a|depuis|pendant
+D A|Parlez-moi de votre expérience.|আপনার অভিজ্ঞতার কথা বলুন।
+D B|Je suis kinésithérapeute depuis six ans.|আমি ছয় বছর ধরে ফিজিওথেরাপিস্ট।
+D A|Où avez-vous travaillé ?|কোথায় কোথায় কাজ করেছেন?
+D B|D'abord dans une ONG, pendant deux ans, puis dans un centre de santé.|প্রথমে একটা NGO-তে, দুই বছর, তারপর একটা স্বাস্থ্যকেন্দ্রে।
+D A|Vous aimez travailler en équipe ?|দলে কাজ করতে ভালো লাগে?
+D B|Oui, c'est très important dans mon métier.|হ্যাঁ, আমার পেশায় এটা খুব জরুরি।
+C সে NGO-তে কতদিন ছিল?|দুই বছর|ছয় বছর|এক বছর
+C এটা কীসের কথোপকথন?|চাকরির সাক্ষাৎকার|ডাক্তারের চেম্বার|বন্ধুদের আড্ডা
+P আপনার কাজ, অভিজ্ঞতা আর কাজের কোনটা ভালো লাগে বলুন।|নিজের কাজ নিয়ে ৮০ শব্দ লিখুন।|Je travaille dans un centre de santé depuis trois ans. Je suis responsable d'une équipe de cinq personnes. Le matin, je vois des patients et l'après-midi, j'ai des réunions. C'est un travail fatigant, mais que j'aime beaucoup.|আমি তিন বছর ধরে একটা স্বাস্থ্যকেন্দ্রে কাজ করি। পাঁচজনের একটা দলের দায়িত্বে আছি। সকালে রোগী দেখি আর বিকেলে মিটিং থাকে। কাজটা ক্লান্তিকর, তবে খুব ভালোবাসি।
+@A2|Demain, il fera beau|আবহাওয়া ও ভবিষ্যৎ|কী হবে বলা (futur simple)
+W la météo|আবহাওয়ার খবর
+W le soleil|সূর্য, রোদ
+W la pluie|বৃষ্টি
+W le vent|বাতাস
+W la neige|তুষার
+W un orage|বজ্রঝড়
+W chaud|গরম
+W froid|ঠান্ডা
+W le printemps|বসন্ত
+W l'été|গ্রীষ্ম
+W l'automne|শরৎ
+W l'hiver|শীত
+W la saison|ঋতু
+W l'avenir|ভবিষ্যৎ
+W bientôt|শিগগির
+W peut-être|হয়তো
+W prochain|আগামী, পরের
+W espérer|আশা করা
+G futur simple|মূল ক্রিয়া + -ai, -as, -a, -ons, -ez, -ont: je parlerai, tu parleras, il parlera, nous parlerons, vous parlerez, ils parleront;;-re ক্রিয়ার e পড়ে যায়: je prendrai;;অনিয়মিত: être → je serai, avoir → j'aurai, aller → j'irai, faire → je ferai, pouvoir → je pourrai, venir → je viendrai
+G যদি: si + বর্তমান|S'il fait beau, j'irai à la plage = আবহাওয়া ভালো হলে সৈকতে যাব।;;si-র পরে futur বসে না।
+S Demain, il fera chaud.|কাল গরম পড়বে।
+S Il pleuvra dans le nord.|উত্তরে বৃষ্টি হবে।
+S L'année prochaine, j'irai en France.|আগামী বছর আমি ফ্রান্সে যাব।
+S S'il pleut, nous resterons à la maison.|বৃষ্টি হলে আমরা বাসায় থাকব।
+S Tu viendras avec moi ?|তুমি আমার সঙ্গে আসবে?
+S Dans dix ans, je parlerai trois langues.|দশ বছর পরে আমি তিনটা ভাষা বলব।
+S J'espère que tout ira bien.|আশা করি সব ঠিক থাকবে।
+S Il y a beaucoup de vent aujourd'hui.|আজ খুব বাতাস।
+Q Demain, je ___ mes parents.|verrai|voirai|voyais
+Q S'il ___ beau, on sortira.|fait|fera|faisait
+Q Vous ___ contents.|serez|êtrez|serons
+Q Ils ___ le train de midi.|prendront|prendrent|prenderont
+D A|Quel temps fera-t-il ce week-end ?|এই সপ্তাহান্তে আবহাওয়া কেমন হবে?
+D B|Samedi, il pleuvra, mais dimanche, il y aura du soleil.|শনিবার বৃষ্টি হবে, তবে রবিবার রোদ থাকবে।
+D A|Alors, nous irons à la mer dimanche ?|তাহলে রবিবার সমুদ্রে যাব?
+D B|S'il ne fait pas trop froid, oui !|বেশি ঠান্ডা না হলে, হ্যাঁ!
+D A|Je préparerai le pique-nique.|আমি পিকনিকের খাবার বানাব।
+D B|Et moi, j'apporterai un ballon.|আর আমি একটা বল আনব।
+C শনিবার আবহাওয়া কেমন?|বৃষ্টি|রোদ|তুষার
+C তারা কখন সমুদ্রে যাবে?|রবিবার, বেশি ঠান্ডা না হলে|শনিবার|যাবে না
+P পাঁচ বছর পরে আপনার জীবন কেমন হবে বলুন।|আগামী বছরের পরিকল্পনা futur simple দিয়ে লিখুন।|L'année prochaine, j'étudierai le français tous les jours. Je passerai un examen et je chercherai un travail à l'étranger. Si j'ai assez d'argent, je voyagerai avec ma famille.|আগামী বছর আমি রোজ ফ্রেঞ্চ পড়ব। একটা পরীক্ষা দেব আর বিদেশে চাকরি খুঁজব। যথেষ্ট টাকা থাকলে পরিবারের সঙ্গে ঘুরতে যাব।
+@A2|À la cuisine|রান্না ও রেসিপি|পরিমাণ বলা, রেসিপি বোঝা
+W une recette|রেসিপি
+W cuisiner|রান্না করা
+W couper|কাটা
+W mélanger|মেশানো
+W ajouter|যোগ করা
+W le sel|লবণ
+W l'huile|তেল
+W l'oignon|পেঁয়াজ
+W l'ail|রসুন
+W la farine|ময়দা
+W le beurre|মাখন
+W une cuillère|চামচ
+W une assiette|প্লেট
+W un verre|গ্লাস
+W épicé|ঝাল-মসলাদার
+W sucré|মিষ্টি
+W salé|নোনতা
+W délicieux|সুস্বাদু
+W goûter|চেখে দেখা
+G en: ওটা থেকে, ওটার|de + জিনিস বা পরিমাণের বদলে en: Tu veux du riz ? Oui, j'en veux.;;সংখ্যার সঙ্গে: J'en prends deux = আমি দুটো নেব।
+G y: সেখানে|জায়গার বদলে y: Tu vas au marché ? Oui, j'y vais.;;en আর y দুটোই ক্রিয়ার আগে বসে।;;পরিমাণের পরে de: beaucoup de sel, un verre d'eau, un kilo de riz
+S Coupez les oignons en petits morceaux.|পেঁয়াজ ছোট ছোট টুকরো করে কাটুন।
+S Ajoutez une cuillère de sel.|এক চামচ লবণ দিন।
+S Mélangez bien pendant cinq minutes.|পাঁচ মিনিট ভালো করে মেশান।
+S C'est trop épicé pour moi !|আমার জন্য বেশি ঝাল!
+S Tu en veux encore ?|আরও নেবে?
+S Il n'y en a plus.|আর নেই।
+S J'y vais tous les vendredis.|আমি প্রতি শুক্রবার সেখানে যাই।
+S Il faut un verre d'eau et deux œufs.|এক গ্লাস পানি আর দুটো ডিম লাগবে।
+Q Du pain ? J'___ achète.|en|y|le
+Q Le marché ? J'___ vais demain.|y|en|le
+Q beaucoup ___ légumes|de|des|du
+Q Combien de pommes ? J'en veux ___.|trois|du|les
+D A|Ça sent bon ! Qu'est-ce que tu prépares ?|দারুণ গন্ধ! কী রাঁধছ?
+D B|Un poulet épicé, une recette de ma mère.|ঝাল মুরগি, মায়ের রেসিপি।
+D A|C'est difficile à faire ?|বানানো কঠিন?
+D B|Non. Tu coupes les oignons, tu ajoutes l'ail, puis le poulet.|না। পেঁয়াজ কাটো, রসুন দাও, তারপর মুরগি।
+D A|Tu mets du piment ?|মরিচ দাও?
+D B|Oui, j'en mets beaucoup !|হ্যাঁ, অনেক দিই!
+C রেসিপিটা কার?|মায়ের|দাদির|নিজের
+C পেঁয়াজের পরে কী দেয়?|রসুন|মুরগি|মরিচ
+P আপনার প্রিয় একটা রান্নার ধাপগুলো বলুন।|একটা সহজ রেসিপি লিখুন।|Pour faire un khichuri, il faut du riz, des lentilles, un oignon et de l'huile. D'abord, coupez l'oignon. Ensuite, ajoutez le riz, les lentilles, l'eau et le sel. Faites cuire pendant trente minutes. C'est délicieux !|খিচুড়ি বানাতে চাল, ডাল, একটা পেঁয়াজ আর তেল লাগবে। প্রথমে পেঁয়াজ কাটুন। তারপর চাল, ডাল, পানি আর লবণ দিন। ত্রিশ মিনিট রান্না করুন। দারুণ মজা!
+@A2|Démarches et règles|নিয়ম, অফিস ও কাগজপত্র|ফর্ম, নিয়ম, অনুমতি নিয়ে কথা বলা
+W un formulaire|ফর্ম
+W remplir|পূরণ করা
+W signer|সই করা
+W une carte d'identité|পরিচয়পত্র
+W un document|কাগজ, নথি
+W une adresse|ঠিকানা
+W la date de naissance|জন্মতারিখ
+W la mairie|পৌর কার্যালয়
+W la poste|ডাকঘর
+W un colis|পার্সেল
+W interdit|নিষিদ্ধ
+W obligatoire|বাধ্যতামূলক
+W permettre|অনুমতি দেওয়া
+W fumer|ধূমপান করা
+W ouvert|খোলা
+W fermé|বন্ধ
+W gratuit|বিনামূল্যে
+W une question|প্রশ্ন
+G করা যাবে, যাবে না|On peut + ক্রিয়া = করা যাবে: On peut payer par carte.;;Il est interdit de + ক্রিয়া = নিষেধ: Il est interdit de fumer.;;Il est obligatoire de ..., On doit ... = করতেই হবে
+G প্রশ্ন করার তিন ধরন|গলার সুরে: Vous signez ici ?;;est-ce que দিয়ে: Est-ce que vous signez ici ?;;উল্টে: Signez-vous ici ?;;প্রশ্নশব্দ: qui, que, où, quand, comment, pourquoi, combien
+S Vous devez remplir ce formulaire.|আপনাকে এই ফর্মটা পূরণ করতে হবে।
+S Signez ici, s'il vous plaît.|এখানে সই করুন।
+S Quels documents faut-il apporter ?|কী কী কাগজ আনতে হবে?
+S Il est interdit de fumer dans l'hôpital.|হাসপাতালে ধূমপান নিষেধ।
+S Est-ce que la poste est ouverte le samedi ?|ডাকঘর কি শনিবার খোলা?
+S Je voudrais envoyer un colis au Bangladesh.|আমি বাংলাদেশে একটা পার্সেল পাঠাতে চাই।
+S L'entrée est gratuite pour les enfants.|শিশুদের জন্য প্রবেশ বিনামূল্যে।
+S J'ai une question, s'il vous plaît.|আমার একটা প্রশ্ন আছে।
+Q Il est interdit ___ entrer.|d'|à|que
+Q ___ est-ce que vous partez ? Demain.|Quand|Où|Qui
+Q On ___ payer ici ?|peut|peux|peuvent
+Q La poste est ___.|fermée|fermé|fermer
+D A|Bonjour, je viens pour ma carte de séjour.|শুভ দিন, আমি রেসিডেন্স কার্ডের জন্য এসেছি।
+D B|Vous avez rendez-vous ?|আপনার অ্যাপয়েন্টমেন্ট আছে?
+D A|Oui, à onze heures. Voici mon passeport et deux photos.|হ্যাঁ, এগারোটায়। এই যে পাসপোর্ট আর দুটো ছবি।
+D B|Il manque un document : un justificatif de domicile.|একটা কাগজ নেই: ঠিকানার প্রমাণ।
+D A|Est-ce que je peux l'envoyer par courriel ?|সেটা কি ইমেইলে পাঠাতে পারি?
+D B|Oui, avant vendredi. Remplissez aussi ce formulaire.|হ্যাঁ, শুক্রবারের আগে। এই ফর্মটাও পূরণ করুন।
+C কোন কাগজটা নেই?|ঠিকানার প্রমাণ|পাসপোর্ট|ছবি
+C কবের মধ্যে পাঠাতে হবে?|শুক্রবারের আগে|আজকেই|এগারোটার আগে
+P একটা অফিসে গিয়ে কী কাগজ লাগবে, কবে খোলা, কত খরচ জিজ্ঞেস করুন।|একটা ফ্রেঞ্চ কোর্সে ভর্তির তথ্য চেয়ে ইমেইল লিখুন।|Madame, Monsieur, je voudrais m'inscrire à un cours de français. Quand est-ce que les cours commencent ? Quel est le prix ? Quels documents faut-il envoyer ? Je vous remercie de votre réponse. Cordialement, Rina Akter|মহোদয়, আমি একটা ফ্রেঞ্চ কোর্সে ভর্তি হতে চাই। ক্লাস কবে শুরু? খরচ কত? কী কী কাগজ পাঠাতে হবে? উত্তরের জন্য ধন্যবাদ। শুভেচ্ছান্তে, রিনা আক্তার

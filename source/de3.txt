@@ -1,0 +1,115 @@
+@Meiner Meinung nach
+W die Meinung / denken / glauben / einverstanden sein / der Vorteil / der Nachteil / überzeugen / das Argument / jedoch / trotzdem=তবু, অথচ / also / nämlich=কারণ, আসলে / einerseits / andererseits / dagegen=বিপরীতে / dank / wegen=কারণে / sicher=নিশ্চিত
+G মত দেওয়ার ভঙ্গি|Meiner Meinung nach ist ... = আমার মতে (এর পরেই ক্রিয়া);;Ich finde, dass ... , Ich glaube, dass ...;;Ich stimme Ihnen zu = আমি আপনার সঙ্গে একমত;;Ich bin nicht einverstanden = আমি রাজি নই
+G যুক্তি জোড়া লাগানো|obwohl = যদিও, ক্রিয়া শেষে: Obwohl er müde ist, arbeitet er.;;trotzdem = তবু, এর পরে ক্রিয়া: Er ist müde. Trotzdem arbeitet er.;;wegen + Genitiv: wegen des Regens = বৃষ্টির কারণে;;zwar ... aber = বটে ... তবে
+S Meiner Meinung nach ist das eine gute Idee. / Ich bin nicht ganz Ihrer Meinung. / Einerseits ist es nützlich, andererseits ist es teuer. / Dank des Internets kann man überall lernen. / Das Spiel fällt wegen des Regens aus. / Ich finde, dass die Leute weniger lesen als früher. / Er ist müde, trotzdem macht er weiter. / In diesem Punkt haben Sie recht.
+Q ___ es regnet, gehe ich spazieren.|Obwohl|Trotzdem|Wegen
+Q Es regnet, ___ gehe ich spazieren.|trotzdem|obwohl|weil
+Q ___ des Wetters bleiben wir hier.|Wegen|Weil|Denn
+Q Meiner Meinung nach ___ das falsch.|ist|sein|dass
+D Was denkst du über die Arbeit zu Hause? / Ich finde sie praktisch: Man verliert weniger Zeit im Verkehr. / Stimmt, aber man sieht seine Kollegen seltener. / Schon, aber man kann sich einmal pro Woche treffen. / Meiner Meinung nach sind zwei Tage zu Hause ideal. / Da stimme ich dir völlig zu.
+P Meiner Meinung nach sind Online-Kurse nützlich. Einerseits kann man überall und in seinem eigenen Tempo lernen. Andererseits kosten sie oft weniger. Es gibt jedoch auch Nachteile. Man sitzt nämlich allein vor dem Bildschirm und muss sehr motiviert sein. Zum Schluss möchte ich sagen, dass eine Mischung aus beiden Formen am besten ist.
+@Gefühle und gute Ratschläge
+W wünschen / verlangen / bedauern / befürchten / froh / überrascht / besorgt / stolz / enttäuscht / wütend / die Angst / die Freude / das Gefühl / notwendig / unbedingt=অবশ্যই / damit / obwohl / bevor
+G বড় বাক্যের মধ্যে ছোট বাক্য|dass, weil, obwohl, damit, bevor, während, nachdem: সবগুলোতে ক্রিয়া শেষে;;damit = যাতে: Ich spreche langsam, damit du mich verstehst.;;কর্তা একই হলে um ... zu: Ich lerne, um besser zu sprechen.
+G zu + মূল ক্রিয়া|Es ist wichtig, viel zu üben = অনেক অনুশীলন করা জরুরি।;;Ich habe Angst, den Zug zu verpassen.;;ভাগ হওয়া ক্রিয়ায় zu মাঝে: anzurufen, mitzukommen;;müssen, können, wollen-এর পরে zu বসে না
+S Du musst morgen unbedingt kommen. / Ich möchte, dass Sie glücklich sind. / Ich bin froh, dass es dir besser geht. / Ich habe Angst, dass er zu spät kommt. / Obwohl es regnet, gehen wir raus. / Ich spreche langsam, damit du mich verstehst. / Es ist notwendig, dass wir uns Mühe geben. / Ich glaube nicht, dass das wahr ist.
+Q Ich lerne viel, ___ die Prüfung zu bestehen.|um|damit|weil
+Q Es ist wichtig, jeden Tag ___.|zu üben|üben|geübt
+Q Ich erkläre es, ___ alle es verstehen.|damit|um|bevor
+Q Ich hoffe, dass er bald ___.|kommt|kommen|zu kommen
+D Du siehst besorgt aus. Was ist los? / Ich habe Angst, dass mein Sohn die Prüfung nicht besteht. / Du musst ihm vertrauen. / Ich möchte, dass er ein bisschen mehr lernt. / Das Wichtigste ist, dass er gesund und motiviert ist. / Du hast recht. Ich bin froh, dass du da bist.
+P Lieber Paul, ich freue mich sehr, dass du eine neue Stelle gefunden hast! Du solltest pünktlich sein und viele Fragen stellen. Obwohl es am Anfang schwierig ist, bin ich sicher, dass du es schaffst. Wir müssen uns bald treffen, um das zu feiern!
+@Wenn ich Minister wäre
+W sich vorstellen=কল্পনা করা / ändern / verbessern / vorschlagen / der Traum / verwirklichen / der Rat / raten=পরামর্শ দেওয়া, আন্দাজ করা / vermeiden / an deiner Stelle / die Wahl / zögern / entscheiden / die Lösung / das Problem / riskieren / eher / sonst
+G Konjunktiv II|sein → ich wäre, haben → ich hätte, können → ich könnte, müssen → ich müsste, sollen → ich sollte;;বাকি ক্রিয়ায় würde + মূল ক্রিয়া: Ich würde gern reisen.;;ভদ্রতা: Könnten Sie mir helfen? Ich hätte gern einen Tee.
+G কল্পনার যদি|Wenn ich Zeit hätte, würde ich reisen = সময় থাকলে ঘুরতাম।;;Wenn ich du wäre, würde ich ... = তোমার জায়গায় হলে;;পরামর্শ: Du solltest ... = তোমার উচিত
+S Wenn ich reich wäre, würde ich ein Krankenhaus bauen. / An deiner Stelle würde ich diese Arbeit annehmen. / Du solltest dich ein bisschen ausruhen. / Könnten Sie mir bitte helfen? / Wenn wir ein Auto hätten, wäre es einfacher. / Ich würde gern am Meer leben. / Was würden Sie in dieser Situation tun? / Beeil dich, sonst kommen wir zu spät.
+Q Wenn ich Zeit ___, würde ich mehr lesen.|hätte|habe|würde
+Q An deiner Stelle ___ ich zum Arzt gehen.|würde|werde|wäre
+Q ___ Sie mir das bitte zeigen?|Könnten|Konnten|Kannten
+Q Wenn ich du ___, würde ich warten.|wäre|war|bin
+D Ich habe zwei Stellenangebote und kann mich nicht entscheiden. / Was sind die Unterschiede? / Die erste Stelle ist besser bezahlt, aber die zweite ist interessanter. / An deiner Stelle würde ich die zweite nehmen. / Auch wenn das Gehalt niedriger ist? / Ja. Wenn du deine Arbeit lieben würdest, würdest du schneller vorankommen.
+P Wenn ich Bürgermeister wäre, würde ich vieles ändern. Zuerst würde ich die öffentlichen Verkehrsmittel verbessern. Dann würde ich mehr Parks für Kinder bauen. Es gäbe auch Gehwege, die für Menschen im Rollstuhl geeignet sind. Die Einwohner würden besser leben.
+@Gesundheit und Rehabilitation
+W der Patient / behandeln=চিকিৎসা করা / die Behandlung / die Rehabilitation / die Sitzung=সেশন, বৈঠক / die Verletzung / der Knochenbruch / der Schlaganfall / die Behinderung / der Rollstuhl / das Gleichgewicht / die Kraft / der Muskel / das Gelenk / gehen=হাঁটা, যাওয়া / bewegen / lindern / Fortschritte machen / selbstständig / barrierefrei
+G Passiv: কাজটা করা হয়|werden + অতীত রূপ: Der Patient wird behandelt = রোগীর চিকিৎসা চলছে।;;অতীত: Er wurde operiert = তার অপারেশন হয়েছে।;;কে করল: von + Dativ: von einem Team;;করতে হবে: muss operiert werden
+G করতে করতে: beim, während|beim + ক্রিয়া (বিশেষ্যের মতো): beim Gehen = হাঁটার সময়;;während = চলাকালে: Atmen Sie ein, während Sie den Arm heben.;;indem = কীভাবে: Er wird stärker, indem er übt = অনুশীলন করে সে শক্তিশালী হচ্ছে।
+S Der Patient wurde vor zwei Monaten operiert. / Atmen Sie langsam, während Sie die Arme heben. / Durch die Rehabilitation bekommt man wieder Kraft. / Er braucht einen Rollstuhl. / Wie viele Sitzungen sind nötig? / Sie wird immer selbstständiger. / Tut Ihnen diese Bewegung weh? / Das Zentrum muss für alle barrierefrei sein.
+Q Der Patient ___ gestern operiert.|wurde|würde|hat
+Q Er wird ___ einem Team behandelt.|von|bei|durch die
+Q Die Übung muss täglich gemacht ___.|werden|wird|worden
+Q ___ Gehen habe ich Schmerzen.|Beim|Im|Am dem
+D Wie fühlen Sie sich seit der letzten Sitzung? / Ein bisschen besser. Ich kann zehn Minuten ohne Stock gehen. / Das ist ein großer Fortschritt! Und die Schmerzen? / Sie sind schwächer geworden, vor allem am Morgen. / Heute trainieren wir das Gleichgewicht. Halten Sie sich an der Stange fest, während Sie das Knie beugen. / Gut. Ich möchte so schnell wie möglich wieder selbstständig sein.
+P Herr D. hatte im März einen Schlaganfall. Er kommt dreimal pro Woche zur Rehabilitation. Am Anfang konnte er nicht gehen. Heute geht er mit einem Stock. Er macht Fortschritte, indem er zu Hause übt. Seine Frau hilft ihm dabei. Das Ziel ist, dass er in drei Monaten selbstständig ist.
+@Humanitäre Hilfe
+W die Organisation / der Flüchtling / das Lager / der Bedarf / der Notfall / der Empfänger=গ্রহীতা, সুবিধাভোগী / der Freiwillige / verteilen / unterstützen / schützen / das Ziel / der Bericht / das Budget / die Rechte / die Gleichheit / die Inklusion / die Gemeinschaft / vor Ort / aufbauen
+G সম্পর্কবাচক বাক্য: Dativ, wo|সঙ্গে preposition থাকলে সেটা আগে: das Projekt, für das ich verantwortlich bin;;die Menschen, mit denen ich arbeite = যাদের সঙ্গে কাজ করি;;জায়গায় wo বা in dem: das Lager, wo ich arbeite;;যার: dessen (পুরুষ, ক্লীব), deren (স্ত্রী, বহুবচন)
+G Genitiv: র, এর|der / das → des + s: das Ziel des Projekts = প্রকল্পের লক্ষ্য;;die → der: die Rechte der Frauen = নারীদের অধিকার;;কথায় von + Dativ চলে: das Ziel von dem Projekt
+S Ich arbeite in einem Flüchtlingslager. / Das ist das Projekt, für das ich verantwortlich bin. / Wir ermitteln den Bedarf der Familien. / Das Team hat zweihundert Rollstühle verteilt. / Das Dorf, in dem wir arbeiten, ist abgelegen. / Ich muss meinen Bericht vor Montag abgeben. / Menschen mit Behinderung haben die gleichen Rechte. / Wir bilden Freiwillige aus, um die Gemeinschaft zu unterstützen.
+Q Die Leute, mit ___ ich arbeite, sind nett.|denen|die|den
+Q Das Ziel ___ Projekts ist klar.|des|der|dem
+Q Die Stadt, in ___ ich wohne, ist groß.|der|die|dem
+Q Das Buch, ___ ich lese, ist gut.|das|den|dessen
+D Haben Sie in Cox's Bazar gearbeitet? / Ja, drei Jahre lang, in einem Rehabilitationsprojekt. / Was waren die größten Schwierigkeiten? / Der Mangel an Material und der Zugang zum Lager während des Monsuns. / Und worauf sind Sie besonders stolz? / Wir haben vierzig Freiwillige ausgebildet, die die Arbeit heute fortsetzen.
+P Sehr geehrte Damen und Herren, ich möchte als Physiotherapeut in Ihrer Organisation arbeiten. Ich habe drei Jahre Erfahrung in einem Flüchtlingslager, wo ich Freiwillige ausgebildet und Patienten behandelt habe. Ich spreche Bengalisch und Englisch und lerne Deutsch. Ich bin motiviert und arbeite gern im Team. Ich würde mich freuen, Sie kennenzulernen. Mit freundlichen Grüßen
+@Umwelt und Klima
+W die Umwelt / das Klima / die Verschmutzung / der Müll / wiederverwerten / verschwenden / sparen / die Energie / die Überschwemmung / die Dürre / der Meeresspiegel / steigen=বাড়া, ওঠা / sinken=কমা, নামা / der Planet / die Art=প্রজাতি, ধরন / der Wald / nachhaltig / handeln
+G দিন দিন, যত তত|immer + তুলনা = দিন দিন আরও: Es wird immer wärmer.;;je ... desto = যত ... তত: Je mehr wir sparen, desto besser.;;desto-র পরে তুলনা, তারপর ক্রিয়া
+G ক্রিয়া থেকে বিশেষ্য|-ung সবসময় die: verschmutzen → die Verschmutzung, lösen → die Lösung;;-heit, -keit ও die: die Gesundheit, die Möglichkeit;;ক্রিয়া সরাসরি বিশেষ্য হলে das: das Leben, das Essen
+S Das Klima verändert sich immer schneller. / Wir müssen weniger Müll produzieren. / Die Überschwemmungen haben Dörfer zerstört. / Je mehr man wiederverwertet, desto weniger verschmutzt man die Umwelt. / Machen Sie das Licht aus, um Energie zu sparen. / Einige Arten könnten verschwinden. / Der Meeresspiegel steigt jedes Jahr. / Jeder kann etwas tun.
+Q Es wird ___ wärmer.|immer|je|mehr
+Q Je mehr du übst, ___ besser sprichst du.|desto|als|je mehr
+Q ___ Verschmutzung ist ein Problem.|Die|Der|Das
+Q Wir sparen Energie, ___ das Klima zu schützen.|um|damit|weil
+D Hast du die Bilder von den Überschwemmungen gesehen? / Ja, schrecklich. Tausende Familien haben ihr Haus verloren. / Wissenschaftler sagen, dass das immer häufiger passieren wird. / Was können wir Bürger tun? / Weniger verschwenden, Bäume pflanzen und Organisationen unterstützen. / Ja, aber auch die Regierungen müssen handeln.
+P In Bangladesch hat der Klimawandel schon schwere Folgen. Der Meeresspiegel steigt und Überschwemmungen kommen immer häufiger vor. Viele Familien müssen ihr Dorf verlassen. Man muss stabilere Häuser bauen und die Wälder schützen. Wenn alle Länder zusammen handeln würden, wäre die Zukunft besser.
+@Medien und Internet
+W die Nachrichten / die Zeitung / der Artikel / der Journalist / die Sendung / das soziale Netzwerk / das Gerücht / überprüfen / die Quelle / teilen / veröffentlichen / ankündigen / behaupten / laut / zuverlässig / das Ereignis / passieren / die Umfrage=জরিপ
+G অন্যের কথা জানানো|dass দিয়ে: Er sagt, dass er krank ist. ক্রিয়া শেষে;;হ্যাঁ/না প্রশ্ন: Sie fragt, ob ich komme.;;প্রশ্নশব্দ: Sie fragt, was ich mache.;;আনুষ্ঠানিক সংবাদে: Er sagt, er sei krank.
+G worüber, darüber|ক্রিয়ার সঙ্গে নির্দিষ্ট শব্দ: sprechen über, denken an, warten auf, sich interessieren für;;জিনিস নিয়ে প্রশ্ন: Worüber sprichst du? Darüber.;;মানুষ হলে: Auf wen wartest du? Auf ihn.
+S Der Minister hat angekündigt, dass er die Region besucht. / Laut Zeitung gab es bei dem Unfall drei Verletzte. / Sie hat mich gefragt, ob ich den Artikel gelesen habe. / Man muss immer die Quelle überprüfen. / Er hat gesagt, dass er krank ist. / Diese Information ist nicht zuverlässig. / Ich weiß nicht, was passiert ist. / Viele junge Leute informieren sich in sozialen Netzwerken.
+Q Er fragt, ___ du Zeit hast.|ob|dass|was
+Q ___ wartest du? Auf den Bus.|Worauf|Wohin|Auf wen
+Q Ich interessiere mich ___ Politik.|für|über|an
+Q Ich weiß nicht, was er gesagt ___.|hat|ist|haben
+D Hast du das gelesen? Morgen ist die Schule geschlossen! / Wo hast du diese Information gesehen? / Ein Freund hat sie in einem sozialen Netzwerk geteilt. / Vorsicht. Gestern hieß es, dass die Brücke gesperrt ist, und das war falsch. / Wie kann man das also überprüfen? / Schau auf die offizielle Seite der Schule oder ruf dort an.
+P Heute informieren sich viele Menschen in sozialen Netzwerken. Das ist schnell und kostenlos, aber nicht immer zuverlässig. Letzten Monat hat mir ein Freund gesagt, dass es ein Wundermittel gibt. Ich habe es überprüft: Es war falsch. Meiner Meinung nach sollte man immer die Quelle suchen, bevor man eine Information teilt.
+@Was mir passiert ist
+W plötzlich / auf einmal / vorher / am Tag davor / am nächsten Tag / der Zeuge / der Dieb / stehlen=চুরি করা / weglaufen / schreien / fallen / merken / sich bedanken / Glück haben / das Missverständnis / das Abenteuer / lustig / seltsam
+G Plusquamperfekt|hatte / war + অতীত রূপ: ich hatte gegessen, ich war gegangen;;আরেকটা অতীত ঘটনার আগের কাজ: Als ich ankam, war der Zug schon abgefahren.;;nachdem = পরে (যে): Nachdem ich gegessen hatte, ging ich schlafen.
+G লেখার অতীত: Präteritum|নিয়মিত -te: machte, sagte, wohnte;;অনিয়মিত: gehen → ging, kommen → kam, sehen → sah, geben → gab, finden → fand, laufen → lief;;ich আর er রূপ একই: ich ging, er ging
+S Als ich ankam, war sie schon gegangen. / Ich hatte mein Portemonnaie zu Hause vergessen. / Plötzlich schrie jemand auf der Straße. / Der Dieb lief schnell weg. / Ich merkte, dass ich einen Fehler gemacht hatte. / So etwas hatten wir noch nie gesehen. / Zum Glück wurde niemand verletzt. / Am nächsten Tag kannten alle die Geschichte.
+Q Als wir kamen, ___ der Film schon begonnen.|hatte|war|hat
+Q ___ ich gegessen hatte, ging ich ins Bett.|Nachdem|Bevor|Während
+Q Sie ___ schon weggegangen.|war|hatte|wurde
+Q Gestern ___ er sehr spät nach Hause.|kam|kommt|gekommen
+D Du glaubst nicht, was mir gestern passiert ist! / Erzähl! / Ich war auf dem Weg nach Hause, als ich merkte, dass ich meine Tasche verloren hatte. / Oh nein! Hattest du sie im Bus vergessen? / Ja! Aber der Fahrer hatte sie gefunden und rief mich an. / Du hast wirklich Glück gehabt!
+P Letztes Jahr fuhr ich mit dem Zug nach Chittagong. Es war Nacht und alle schliefen. Plötzlich hielt der Zug an. Ein Baum war auf die Schienen gefallen. Wir warteten drei Stunden. Eine alte Frau hatte Kuchen gebacken und teilte ihn mit uns. Am Ende war es ein schöner Abend.
+@Das Vorstellungsgespräch
+W das Vorstellungsgespräch / die Bewerbung / die Position / einstellen / die Fähigkeit / die Stärke / die Schwäche / motiviert / leiten / Erfolg haben / die Herausforderung / der Vertrag / in Vollzeit / verfügbar / die berufliche Zukunft / kündigen / sich entwickeln / beitragen=অবদান রাখা
+G আনুষ্ঠানিক ভাষা|Sehr geehrte Damen und Herren, = চিঠির শুরু;;Ich bewerbe mich um die Stelle als ... = ... পদের জন্য আবেদন করছি;;Über eine Einladung zum Gespräch würde ich mich freuen.;;Mit freundlichen Grüßen = চিঠির শেষ
+G বিশেষণের শেষ|der / die / das-এর পরে: der neue Chef, die neue Stelle, das neue Team;;ein-এর পরে: ein neuer Chef, eine neue Stelle, ein neues Team;;Dativ আর বহুবচনে প্রায় সবসময় -en: mit dem neuen Chef, die neuen Kollegen
+S Ich möchte mich kurz vorstellen. / Ich interessiere mich sehr für diese Stelle. / Meine größte Stärke ist die Geduld. / Ich habe ein Team von zehn Personen geleitet. / Mich interessiert vor allem der Kontakt mit den Patienten. / Warum haben Sie Ihre letzte Stelle verlassen? / Ich bin ab dem ersten März verfügbar. / Könnten Sie mir etwas über den Vertrag sagen?
+Q Ich bewerbe mich ___ diese Stelle.|um|an|über
+Q ein ___ Projekt|neues|neue|neuer
+Q mit dem ___ Kollegen|neuen|neue|neuer
+Q Ich ___ mich über eine Einladung freuen.|würde|werde sein|wäre
+D Warum möchten Sie bei uns arbeiten? / Mir gefällt Ihre Arbeit mit Menschen mit Behinderung. / Was ist Ihr größter Erfolg? / Ich habe auf dem Land einen Rehabilitationsdienst aufgebaut. / Und was ist Ihre größte Schwäche? / Ich bin manchmal zu genau, aber ich lerne, Aufgaben abzugeben. / Ab wann wären Sie verfügbar? / Ab nächstem Monat.
+P Sehr geehrte Damen und Herren, Ihre Anzeige für eine Stelle als Physiotherapeut hat mich sehr interessiert. Ich habe an der Universität Dhaka studiert und habe sechs Jahre Erfahrung. Ich habe ein Team geleitet und junge Kollegen ausgebildet. An diesem Beruf gefällt mir, dass ich die Fortschritte der Patienten sehe. Über eine Einladung zum Gespräch würde ich mich freuen. Mit freundlichen Grüßen
+@Kultur und Traditionen
+W die Tradition / der Brauch / feiern / die Hochzeit / das Neujahr / die Religion / das Kulturerbe / die Kleidung / das Gericht / empfangen=আপ্যায়ন করা, গ্রহণ করা / respektieren / der Fremde / sich gewöhnen an / sich anpassen / die Höflichkeit / das Vorurteil / stattfinden / bei=সময়ে, কাছে
+G যে, যারা|wer = যে কেউ: Wer reist, lernt viel = যে ঘোরে সে অনেক শেখে।;;der, die, das জোর দিয়ে: Die, die Deutsch sprechen = যারা জার্মান বলে;;derselbe, dieselbe, dasselbe = একই
+G আমারটা, তোমারটা|meiner (der), meine (die), meins (das): Ist das dein Auto? Ja, das ist meins.;;deiner, deine, deins = তোমারটা;;unsere Kultur und Ihre = আমাদের সংস্কৃতি আর আপনাদেরটা
+S Das bengalische Neujahr findet im April statt. / Man trägt rote und weiße Kleidung. / Bei uns empfängt man Gäste mit Tee. / Wer reist, lernt viel. / Ich habe mich an das deutsche Essen gewöhnt. / Ihre Kultur ist anders als unsere. / Es ist wichtig, die Bräuche vor Ort zu respektieren. / Diese Tradition gibt es seit Jahrhunderten.
+Q ___ viel übt, lernt schnell.|Wer|Der wer|Was
+Q Ist das dein Buch? Ja, das ist ___.|meins|mein|meiner
+Q Ich gewöhne mich ___ die Kälte.|an|auf|für
+Q Das Fest findet im April ___.|statt|an|auf
+D Wie feiert man in Bangladesch das Neujahr? / Am vierzehnten April gibt es große Umzüge mit bunten Masken. / Und was isst man? / Reis in Wasser, mit gebratenem Fisch und Chili. / Das ist ganz anders als unser Fest! / Kommen Sie nächstes Jahr, Sie sind unsere Gäste.
+P In Bangladesch ist Eid ein sehr wichtiges Fest. Nach einem Fastenmonat kommen die Familien zusammen. Am Morgen trägt man neue Kleidung und geht beten. Danach isst man süße Nudeln und besucht die Nachbarn. Die Kinder bekommen ein bisschen Geld. Am besten gefällt mir, dass alle ihr Essen mit denen teilen, die weniger haben.
+#
+R|Immer mehr Menschen aus den großen Städten ziehen aufs Land. Laut einer neuen Umfrage suchen die meisten ein ruhigeres Leben und billigere Wohnungen. Diese Entscheidung hat jedoch auch Nachteile: Es gibt wenige Ärzte, und ohne Auto ist das Leben fast unmöglich. Klara, die Berlin vor zwei Jahren verlassen hat, bereut nichts. „Ich würde es sofort wieder machen“, sagt sie, obwohl sie ihre Freunde manchmal vermisst.
+4|ক্লারার মাঝে মাঝে কীসের অভাব লাগে?|বন্ধুদের|গাড়ির|বার্লিনের চাকরির
+3|ক্লারা কী মনে করেন?|তাঁর আফসোস নেই|তিনি ফিরে যেতে চান|সিদ্ধান্তটা ভুল ছিল
+L|In unserer Sendung ist heute Abend Mark Lehmann zu Gast. Er hat einen Verein gegründet, der alte Rollstühle repariert. Die Idee kam ihm, als seine Mutter einen Unfall hatte. Er merkte, dass viel Material weggeworfen wurde, obwohl man es noch benutzen konnte. Heute hat der Verein dreißig Freiwillige und hat schon fünfhundert Rollstühle verteilt. Mark möchte jetzt eine zweite Werkstatt eröffnen, aber ihm fehlt noch ein Raum.

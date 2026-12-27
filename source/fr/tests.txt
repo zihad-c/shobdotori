@@ -1,0 +1,39 @@
+#A1
+R|Bonjour Lina, je suis à Nice avec ma famille. Il fait beau et chaud. Le matin, nous allons à la plage à pied. L'après-midi, mes enfants jouent et moi, je lis un livre. Demain, nous allons visiter un marché. Nous rentrons dimanche. Bises, Sofia
+r|Sofia কোথায় আছেন?|Nice-এ|Lyon-এ|বাসায়
+r|সকালে তারা কী করে?|সৈকতে যায়|বই পড়ে|বাজারে যায়
+r|তারা সৈকতে কীভাবে যায়?|হেঁটে|বাসে|গাড়িতে
+r|কবে ফিরবে?|রবিবার|আগামীকাল|শনিবার
+L|Votre attention, s'il vous plaît. Le train pour Marseille part à quinze heures trente, voie numéro quatre. Il y a un café près de la voie deux. Merci.
+l|ট্রেনটা কোথায় যাবে?|Marseille|Paris|Lyon
+l|কয়টায় ছাড়বে?|১৫:৩০|১৫:১৩|৪:৩০
+l|কোন লাইনে?|৪ নম্বর|২ নম্বর|৫ নম্বর
+l|২ নম্বর লাইনের কাছে কী আছে?|ক্যাফে|টিকিট কাউন্টার|বাস
+W|নিজের পরিচয় দিয়ে নতুন ফরাসি বন্ধুকে ৪০ শব্দের বার্তা লিখুন: নাম, দেশ, পেশা, পরিবার, কী ভালো লাগে।
+O|এক মিনিট নিজের পরিচয় দিন, তারপর একটা দোকানে কিছু কিনতে চাওয়ার অভিনয় করুন।
+#A2
+R|Centre de loisirs du quartier : cet été, nous proposons des cours de cuisine, de natation et de photo pour les adultes. Les cours commencent le trois juillet et durent quatre semaines. Le cours de natation est le plus cher, mais les étudiants paient moins. Pour vous inscrire, remplissez le formulaire et apportez une photo. Attention : le centre est fermé le lundi.
+r|কোন ক্লাসের খরচ সবচেয়ে বেশি?|সাঁতার|রান্না|ছবি তোলা
+r|ক্লাস কতদিন চলবে?|চার সপ্তাহ|তিন সপ্তাহ|সারা বছর
+r|কারা কম টাকা দেয়?|ছাত্ররা|শিশুরা|সবাই
+r|কোন দিন বন্ধ?|সোমবার|রবিবার|শুক্রবার
+L|Salut Karim, c'est Julie. Je suis désolée, je ne pourrai pas venir ce soir. Je suis tombée hier et j'ai mal au pied. Le médecin a dit que je devais rester à la maison trois jours. On peut se voir samedi prochain ? Rappelle-moi demain matin. Bisous.
+l|জুলি কেন আসতে পারবে না?|পায়ে ব্যথা|কাজ আছে|জ্বর
+l|কতদিন বাসায় থাকতে হবে?|তিন দিন|এক সপ্তাহ|এক দিন
+l|কবে দেখা করার প্রস্তাব দেয়?|আগামী শনিবার|কাল|আজ রাতে
+l|করিমকে কী করতে বলে?|কাল সকালে ফোন করতে|ওষুধ আনতে|ডাক্তার ডাকতে
+W|গত ছুটির কথা জানিয়ে বন্ধুকে ৬০-৮০ শব্দের ইমেইল লিখুন: কোথায় গিয়েছিলেন, কী করলেন, কেমন লাগল।
+O|দুই মিনিট বলুন: ছোটবেলায় আপনার জীবন কেমন ছিল, এখন কেমন, আর আগামী বছর কী করবেন।
+#B1
+R|De plus en plus d'habitants des grandes villes choisissent de s'installer à la campagne. Selon une enquête récente, la plupart cherchent une vie plus calme et des logements moins chers. Cependant, ce choix a aussi des inconvénients : les médecins sont rares et il est presque impossible de vivre sans voiture. Claire, qui a quitté Paris il y a deux ans, ne regrette rien. « Si c'était à refaire, je le referais », dit-elle, bien que ses amis lui manquent parfois.
+r|মানুষ কেন গ্রামে যাচ্ছে?|শান্তি আর সস্তা বাসার জন্য|বেশি বেতনের জন্য|ভালো হাসপাতালের জন্য
+r|একটা অসুবিধা কী?|ডাক্তার কম|বাসা দামি|কোলাহল বেশি
+r|ক্লেয়ার কী মনে করেন?|তাঁর আফসোস নেই|তিনি ফিরে যেতে চান|সিদ্ধান্তটা ভুল ছিল
+r|ক্লেয়ারের মাঝে মাঝে কীসের অভাব লাগে?|বন্ধুদের|গাড়ির|প্যারিসের চাকরির
+L|Dans notre émission de ce soir, nous recevons Marc Lefèvre, fondateur d'une association qui répare de vieux fauteuils roulants. L'idée lui est venue quand sa mère a eu un accident. Il s'est rendu compte que beaucoup de matériel était jeté alors qu'il pouvait encore servir. Aujourd'hui, l'association compte trente bénévoles et a déjà distribué cinq cents fauteuils. Marc aimerait maintenant ouvrir un deuxième atelier, mais il lui manque un local.
+l|সংগঠনটা কী করে?|পুরোনো হুইলচেয়ার মেরামত|নতুন হুইলচেয়ার বিক্রি|রেডিও অনুষ্ঠান
+l|ধারণাটা কীভাবে এলো?|মায়ের দুর্ঘটনার পর|নিজের অসুখের পর|এক বন্ধুর কথায়
+l|কয়টা চেয়ার বিতরণ হয়েছে?|৫০০|৩০|৫০
+l|দ্বিতীয় কর্মশালার জন্য কী নেই?|জায়গা|স্বেচ্ছাসেবক|টাকা
+W|"সরকারি অফিস ও রাস্তা সবার জন্য প্রবেশগম্য হওয়া উচিত" এ বিষয়ে ১৬০ শব্দের মতো মত লিখুন: যুক্তি, উদাহরণ, উপসংহার।
+O|তিন মিনিট বলুন: সামাজিক মাধ্যমের সুবিধা-অসুবিধা, নিজের উদাহরণ আর মতামতসহ।

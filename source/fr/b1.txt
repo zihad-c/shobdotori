@@ -1,0 +1,425 @@
+@B1|À mon avis|মতামত ও যুক্তি|মত দেওয়া, রাজি-অরাজি হওয়া
+W un avis|মতামত
+W penser|ভাবা
+W croire|বিশ্বাস করা, মনে করা
+W être d'accord|একমত হওয়া
+W un avantage|সুবিধা
+W un inconvénient|অসুবিধা
+W convaincre|রাজি করানো, বোঝাতে পারা
+W un argument|যুক্তি
+W cependant|তবে
+W pourtant|অথচ
+W donc|তাই, সুতরাং
+W en effet|আসলেই, কারণ
+W d'une part|একদিকে
+W d'autre part|অন্যদিকে
+W en revanche|অপরদিকে, বিপরীতে
+W grâce à|কারণে (ভালো অর্থে)
+W à cause de|কারণে (খারাপ অর্থে)
+W certain|নিশ্চিত, কিছু
+G মত দেওয়ার ভঙ্গি|À mon avis, ... = আমার মতে;;Je pense que ... , Je trouve que ... , Il me semble que ...;;Je suis d'accord avec vous / Je ne suis pas d'accord
+G যুক্তি জোড়া লাগানো|কারণ: parce que, car, puisque;;ফল: donc, alors, c'est pourquoi;;বিপরীত: mais, cependant, en revanche;;শেষ: en conclusion, finalement
+S À mon avis, c'est une bonne idée.|আমার মতে, এটা ভালো ধারণা।
+S Je ne suis pas tout à fait d'accord avec vous.|আমি আপনার সঙ্গে পুরোপুরি একমত নই।
+S D'une part, c'est utile, d'autre part, c'est cher.|একদিকে এটা কাজের, অন্যদিকে দামি।
+S Grâce à Internet, on peut apprendre partout.|ইন্টারনেটের কারণে সব জায়গায় শেখা যায়।
+S Le match est annulé à cause de la pluie.|বৃষ্টির কারণে খেলা বাতিল।
+S Je trouve que les gens lisent moins qu'avant.|আমার মনে হয় মানুষ আগের চেয়ে কম পড়ে।
+S Il est fatigué, pourtant il continue.|সে ক্লান্ত, অথচ চালিয়ে যাচ্ছে।
+S Vous avez raison sur ce point.|এই বিষয়ে আপনি ঠিক বলেছেন।
+Q J'ai réussi ___ toi.|grâce à|à cause de|parce que
+Q Il pleut, ___ je prends mon parapluie.|donc|pourtant|parce que
+Q ___ mon avis, c'est faux.|À|Dans|Pour
+Q Elle est riche ; ___, elle vit simplement.|cependant|donc|car
+D A|Que penses-tu du travail à la maison ?|বাসা থেকে কাজ নিয়ে তোমার মত কী?
+D B|Je trouve que c'est pratique : on perd moins de temps dans les transports.|আমার মনে হয় সুবিধাজনক: যাতায়াতে কম সময় নষ্ট হয়।
+D A|C'est vrai, mais on voit moins ses collègues.|ঠিক, তবে সহকর্মীদের সঙ্গে দেখা কম হয়।
+D B|D'accord, cependant on peut se réunir une fois par semaine.|মানলাম, তবে সপ্তাহে একবার বসা যায়।
+D A|À mon avis, deux jours à la maison, c'est l'idéal.|আমার মতে, দুই দিন বাসায় থাকাই আদর্শ।
+D B|Là, je suis tout à fait d'accord avec toi.|এখানে আমি তোমার সঙ্গে পুরোপুরি একমত।
+C কোন অসুবিধার কথা এসেছে?|সহকর্মীদের সঙ্গে কম দেখা হয়|খরচ বেশি হয়|কাজ বেশি করতে হয়
+C শেষে তারা কোনটায় একমত?|সপ্তাহে দুই দিন বাসা থেকে কাজ|সব দিন অফিস|সব দিন বাসা
+P "শিশুদের ফোন দেওয়া উচিত?" এই বিষয়ে দুটো যুক্তি দিয়ে মত বলুন।|অনলাইনে পড়াশোনার সুবিধা-অসুবিধা নিয়ে ১৫০ শব্দের মতো লিখুন।|À mon avis, les cours en ligne sont utiles. D'une part, on peut étudier partout et à son rythme. D'autre part, ils coûtent souvent moins cher. Cependant, il y a aussi des inconvénients. En effet, on est seul devant son écran et il faut être très motivé. En conclusion, je pense que le mieux est de combiner les deux formes.|আমার মতে অনলাইন ক্লাস কাজের। একদিকে যেকোনো জায়গায় নিজের গতিতে পড়া যায়, অন্যদিকে খরচও প্রায়ই কম। তবে অসুবিধাও আছে। আসলে পর্দার সামনে একা থাকতে হয় আর নিজের আগ্রহ লাগে। শেষ কথা, দুই ধরন মেলানোই সবচেয়ে ভালো।
+@B1|Il faut que tu viennes|ইচ্ছা, প্রয়োজন ও অনুভূতি|subjonctif দিয়ে চাওয়া ও অনুভূতি বলা
+W souhaiter|ইচ্ছা করা, শুভকামনা করা
+W exiger|দাবি করা
+W regretter|আফসোস করা
+W craindre|ভয় পাওয়া, আশঙ্কা করা
+W content|খুশি
+W surpris|অবাক
+W inquiet|চিন্তিত
+W fier|গর্বিত
+W déçu|হতাশ
+W en colère|রাগান্বিত
+W la peur|ভয়
+W la joie|আনন্দ
+W un sentiment|অনুভূতি
+W nécessaire|প্রয়োজনীয়
+W indispensable|অপরিহার্য
+W pour que|যাতে
+W bien que|যদিও
+W avant que|আগে (যে)
+G subjonctif বানানো|ils রূপ থেকে -ent বাদ, তারপর -e, -es, -e, -ions, -iez, -ent: que je parle, que tu finisses, que nous partions;;অনিয়মিত: être → que je sois, avoir → que j'aie, aller → que j'aille, faire → que je fasse, pouvoir → que je puisse, savoir → que je sache
+G কখন লাগে|প্রয়োজন, ইচ্ছা, অনুভূতি, সন্দেহের পরে que এলে: Il faut que, Je veux que, Je suis content que, Je ne pense pas que;;pour que, bien que, avant que-র পরেও;;Je pense que, J'espère que-র পরে subjonctif লাগে না।
+S Il faut que tu viennes demain.|তোমাকে কাল আসতেই হবে।
+S Je veux que vous soyez heureux.|আমি চাই আপনারা সুখী হোন।
+S Je suis content que tu ailles mieux.|তুমি আগের চেয়ে ভালো আছ জেনে আমি খুশি।
+S J'ai peur qu'il soit en retard.|আমার ভয় হচ্ছে সে দেরি করবে।
+S Bien qu'il pleuve, nous sortons.|বৃষ্টি হলেও আমরা বের হচ্ছি।
+S Je parle lentement pour que tu comprennes.|তুমি যাতে বোঝো তাই ধীরে বলছি।
+S Il est nécessaire que nous fassions un effort.|আমাদের চেষ্টা করা প্রয়োজন।
+S Je ne pense pas que ce soit vrai.|আমার মনে হয় না এটা সত্যি।
+Q Il faut que je ___ au bureau.|aille|vais|irai
+Q Je suis sûr qu'il ___ gentil.|est|soit|sera-t-il
+Q Je veux que tu ___ la vérité.|saches|sais|savoir
+Q Bien qu'elle ___ malade, elle travaille.|soit|est|était
+D A*|Tu as l'air inquiète. Qu'est-ce qui se passe ?|তোমাকে চিন্তিত লাগছে। কী হয়েছে?
+D B*|J'ai peur que mon fils ne réussisse pas son examen.|ভয় হচ্ছে আমার ছেলে পরীক্ষায় পাশ করবে না।
+D A*|Il faut que tu lui fasses confiance.|ওর ওপর তোমার ভরসা রাখতে হবে।
+D B*|Je voudrais qu'il étudie un peu plus.|চাই ও আরেকটু পড়ুক।
+D A*|L'important, c'est qu'il soit en bonne santé et motivé.|আসল কথা হলো ও যেন সুস্থ থাকে আর আগ্রহ থাকে।
+D B*|Tu as raison. Je suis contente que tu sois là.|ঠিক বলেছ। তুমি পাশে আছ বলে ভালো লাগছে।
+C মা কেন চিন্তিত?|ছেলের পরীক্ষা নিয়ে|ছেলের অসুখ নিয়ে|নিজের চাকরি নিয়ে
+C বন্ধুর পরামর্শ কী?|ছেলের ওপর ভরসা রাখতে|আরও শিক্ষক রাখতে|পরীক্ষা বাদ দিতে
+P একজন বন্ধুকে তিনটা পরামর্শ দিন, Il faut que দিয়ে।|বন্ধু নতুন চাকরি পেয়েছে, তাকে অভিনন্দন ও পরামর্শ দিয়ে লিখুন।|Cher Paul, je suis très content que tu aies trouvé un nouvel emploi ! Il faut que tu arrives à l'heure et que tu poses des questions. Bien que ce soit difficile au début, je suis sûr que tu réussiras. Il faut qu'on se voie bientôt pour fêter ça !|প্রিয় পল, তুমি নতুন চাকরি পেয়েছ জেনে আমি খুব খুশি! সময়মতো পৌঁছাতে হবে আর প্রশ্ন করতে হবে। শুরুতে কঠিন হলেও আমি নিশ্চিত তুমি পারবে। এটা উদ্‌যাপন করতে শিগগির দেখা করতে হবে!
+@B1|Si j'étais ministre|কল্পনা ও শর্ত|conditionnel দিয়ে ইচ্ছা, পরামর্শ ও কল্পনা
+W imaginer|কল্পনা করা
+W changer|বদলানো
+W améliorer|উন্নত করা
+W proposer|প্রস্তাব দেওয়া
+W un rêve|স্বপ্ন
+W réaliser|বাস্তবায়ন করা
+W un conseil|পরামর্শ
+W conseiller|পরামর্শ দেওয়া
+W éviter|এড়ানো
+W à ta place|তোমার জায়গায়
+W un choix|পছন্দ, বাছাই
+W hésiter|দ্বিধা করা
+W décider|সিদ্ধান্ত নেওয়া
+W une solution|সমাধান
+W un problème|সমস্যা
+W risquer|ঝুঁকি নেওয়া
+W plutôt|বরং
+W sinon|নইলে
+G conditionnel|futur-এর মূল + imparfait-এর শেষ: je parlerais, tu parlerais, il parlerait, nous parlerions, vous parleriez, ils parleraient;;ভদ্রতা: Je voudrais, Pourriez-vous ... ?;;পরামর্শ: Tu devrais ... = তোমার উচিত
+G si + imparfait|Si j'avais le temps, je voyagerais = সময় থাকলে ঘুরতাম।;;মনে রাখুন: si-র পরে imparfait, অন্য অংশে conditionnel।
+S Si j'étais riche, je construirais un hôpital.|আমি ধনী হলে একটা হাসপাতাল বানাতাম।
+S À ta place, j'accepterais ce travail.|তোমার জায়গায় হলে চাকরিটা নিতাম।
+S Tu devrais te reposer un peu.|তোমার একটু বিশ্রাম নেওয়া উচিত।
+S Pourriez-vous m'aider, s'il vous plaît ?|আমাকে একটু সাহায্য করতে পারবেন?
+S Si nous avions une voiture, ce serait plus facile.|আমাদের গাড়ি থাকলে সহজ হতো।
+S J'aimerais vivre près de la mer.|আমার সমুদ্রের কাছে থাকতে ইচ্ছা করে।
+S Que feriez-vous dans cette situation ?|এই পরিস্থিতিতে আপনি কী করতেন?
+S Dépêche-toi, sinon nous serons en retard.|তাড়াতাড়ি করো, নইলে দেরি হয়ে যাবে।
+Q Si j'___ le temps, je lirais plus.|avais|aurais|ai
+Q À ta place, je ___ au médecin.|parlerais|parlais|parlerai
+Q Tu ___ dormir plus.|devrais|devriez|devrait
+Q Si tu ___, on pourrait partir.|voulais|voudrais|veux
+D A|J'ai deux offres d'emploi et j'hésite beaucoup.|দুটো চাকরির প্রস্তাব পেয়েছি, খুব দ্বিধায় আছি।
+D B|Quelles sont les différences ?|পার্থক্য কী কী?
+D A|La première est mieux payée, mais la seconde est plus intéressante.|প্রথমটার বেতন ভালো, তবে দ্বিতীয়টা বেশি মজার।
+D B|À ta place, je choisirais la seconde.|তোমার জায়গায় হলে দ্বিতীয়টা নিতাম।
+D A|Même si le salaire est plus bas ?|বেতন কম হলেও?
+D B|Oui. Si tu aimais ton travail, tu progresserais plus vite.|হ্যাঁ। কাজটা ভালোবাসলে তুমি দ্রুত এগোতে।
+C প্রথম চাকরির সুবিধা কী?|বেতন ভালো|বেশি মজার|বাসার কাছে
+C বন্ধু কী পরামর্শ দেয়?|দ্বিতীয়টা নিতে|প্রথমটা নিতে|দুটোই ছাড়তে
+P "আমি যদি স্বাস্থ্যমন্ত্রী হতাম..." দিয়ে শুরু করে চারটা কাজ বলুন।|আপনার শহরে কী বদলাতেন লিখুন।|Si j'étais maire de ma ville, je changerais beaucoup de choses. D'abord, j'améliorerais les transports publics. Ensuite, je créerais plus de parcs pour les enfants. Il y aurait aussi des trottoirs accessibles aux personnes en fauteuil roulant. Les habitants vivraient mieux.|আমি শহরের মেয়র হলে অনেক কিছু বদলাতাম। প্রথমে গণপরিবহন উন্নত করতাম। তারপর শিশুদের জন্য আরও পার্ক বানাতাম। হুইলচেয়ার ব্যবহারকারীদের উপযোগী ফুটপাতও থাকত। বাসিন্দারা আরও ভালো থাকত।
+@B1|Santé et rééducation|স্বাস্থ্যসেবা ও পুনর্বাসন|পেশাগত স্বাস্থ্য আলোচনা
+W un patient|রোগী
+W soigner|চিকিৎসা করা, সেবা করা
+W un traitement|চিকিৎসা
+W la rééducation|পুনর্বাসন (শারীরিক)
+W une séance|সেশন
+W une blessure|আঘাত, জখম
+W une fracture|হাড় ভাঙা
+W un accident vasculaire cérébral|স্ট্রোক
+W le handicap|প্রতিবন্ধিতা
+W un fauteuil roulant|হুইলচেয়ার
+W l'équilibre|ভারসাম্য
+W la force|শক্তি
+W un muscle|পেশি
+W une articulation|অস্থিসন্ধি
+W marcher|হাঁটা
+W bouger|নড়া
+W soulager|ব্যথা কমানো, আরাম দেওয়া
+W progresser|উন্নতি করা
+W autonome|স্বনির্ভর
+W accessible|প্রবেশগম্য, সহজে ব্যবহারযোগ্য
+G en + -ant: একই সময়ে, উপায়|nous রূপের -ons বাদ দিয়ে -ant: marchant, faisant;;Respirez en levant le bras = বাহু তুলতে তুলতে শ্বাস নিন।;;উপায়: Il progresse en faisant ses exercices = ব্যায়াম করে সে উন্নতি করছে।
+G passif: কাজটা করা হয়|être + অতীত রূপ + par: Le patient est soigné par une équipe = রোগীকে একটা দল চিকিৎসা দেয়।;;অতীত: Il a été opéré = তার অপারেশন হয়েছে।;;কথ্যে on বেশি চলে: On l'a opéré.
+S Le patient a été opéré il y a deux mois.|রোগীর দুই মাস আগে অপারেশন হয়েছে।
+S Respirez lentement en levant les bras.|দুই বাহু তুলতে তুলতে ধীরে শ্বাস নিন।
+S La rééducation permet de retrouver la force.|পুনর্বাসনে শক্তি ফিরে আসে।
+S Il a besoin d'un fauteuil roulant.|তার একটা হুইলচেয়ার দরকার।
+S Combien de séances sont nécessaires ?|কয়টা সেশন লাগবে?
+S Elle est de plus en plus autonome.|সে দিন দিন আরও স্বনির্ভর হচ্ছে।
+S Est-ce que ce mouvement vous fait mal ?|এই নড়াচড়ায় কি আপনার ব্যথা লাগে?
+S Le centre doit être accessible à tous.|কেন্দ্রটা সবার জন্য প্রবেশগম্য হতে হবে।
+Q Il se repose en ___ de la musique.|écoutant|écouter|écouté
+Q Les patients sont ___ par le médecin.|soignés|soigner|soignant
+Q Elle a ___ opérée hier.|été|être|était
+Q Il progresse en ___ des exercices.|faisant|fait|faire
+D A|Comment vous sentez-vous depuis la dernière séance ?|গত সেশনের পর থেকে কেমন লাগছে?
+D B|Un peu mieux. Je peux marcher dix minutes sans canne.|একটু ভালো। লাঠি ছাড়া দশ মিনিট হাঁটতে পারি।
+D A|C'est un grand progrès ! Et la douleur ?|এ তো বড় উন্নতি! আর ব্যথা?
+D B|Elle est moins forte, surtout le matin.|কমেছে, বিশেষ করে সকালে।
+D A|Aujourd'hui, nous allons travailler l'équilibre. Tenez-vous à la barre en pliant le genou.|আজ ভারসাম্য নিয়ে কাজ করব। হাঁটু ভাঁজ করতে করতে বারটা ধরে থাকুন।
+D B|D'accord. J'aimerais redevenir autonome le plus vite possible.|ঠিক আছে। যত তাড়াতাড়ি সম্ভব আবার স্বনির্ভর হতে চাই।
+C রোগী এখন কী পারেন?|লাঠি ছাড়া ১০ মিনিট হাঁটতে|সিঁড়ি উঠতে|দৌড়াতে
+C আজ কী নিয়ে কাজ হবে?|ভারসাম্য|শ্বাস|বাহুর শক্তি
+P রোগীকে একটা ব্যায়াম ধাপে ধাপে বুঝিয়ে দিন।|একজন রোগীর অগ্রগতি নিয়ে ছোট প্রতিবেদন লিখুন।|Monsieur D. a été victime d'un accident vasculaire cérébral en mars. Il suit des séances de rééducation trois fois par semaine. Au début, il ne pouvait pas marcher. Aujourd'hui, il marche avec une canne. Il progresse en faisant des exercices chez lui, avec l'aide de sa femme. L'objectif est qu'il soit autonome dans trois mois.|জনাব ডি. মার্চে স্ট্রোকে আক্রান্ত হন। তিনি সপ্তাহে তিনবার পুনর্বাসন সেশন নেন। শুরুতে হাঁটতে পারতেন না। আজ লাঠি নিয়ে হাঁটেন। স্ত্রীর সাহায্যে বাসায় ব্যায়াম করে উন্নতি করছেন। লক্ষ্য হলো তিন মাসে তিনি স্বনির্ভর হবেন।
+@B1|L'aide humanitaire|মানবিক কাজ ও NGO|মাঠপর্যায়ের কাজ ও প্রকল্প নিয়ে বলা
+W une organisation|সংগঠন
+W un réfugié|শরণার্থী
+W un camp|ক্যাম্প
+W un besoin|প্রয়োজন
+W une urgence|জরুরি অবস্থা
+W un bénéficiaire|সুবিধাভোগী
+W un bénévole|স্বেচ্ছাসেবক
+W distribuer|বিতরণ করা
+W soutenir|সহায়তা করা, পাশে থাকা
+W protéger|রক্ষা করা
+W un objectif|লক্ষ্য
+W un rapport|প্রতিবেদন
+W le budget|বাজেট
+W les droits|অধিকার
+W l'égalité|সমতা
+W l'inclusion|অন্তর্ভুক্তি
+W une communauté|সম্প্রদায়, স্থানীয় মানুষ
+W sur le terrain|মাঠপর্যায়ে
+W mettre en place|চালু করা, গড়ে তোলা
+G dont, où|dont = যার, যাদের (de-র বদলে): C'est le projet dont je suis responsable = এই প্রকল্পের দায়িত্ব আমার।;;où = যেখানে, যখন: le camp où je travaille = যে ক্যাম্পে আমি কাজ করি
+G লক্ষ্য বলা|pour + মূল ক্রিয়া, afin de + মূল ক্রিয়া: Nous travaillons afin d'améliorer la santé.;;কর্তা আলাদা হলে pour que + subjonctif: pour que les enfants aillent à l'école
+S Je travaille dans un camp de réfugiés.|আমি একটা শরণার্থী ক্যাম্পে কাজ করি।
+S C'est le projet dont je suis responsable.|এই প্রকল্পটার দায়িত্ব আমার।
+S Nous évaluons les besoins des familles.|আমরা পরিবারগুলোর প্রয়োজন যাচাই করি।
+S L'équipe a distribué deux cents fauteuils roulants.|দলটা দুইশ হুইলচেয়ার বিতরণ করেছে।
+S Le village où nous intervenons est isolé.|যে গ্রামে আমরা কাজ করি সেটা দুর্গম।
+S Je dois rendre mon rapport avant lundi.|সোমবারের আগে আমাকে প্রতিবেদন জমা দিতে হবে।
+S Les personnes handicapées ont les mêmes droits.|প্রতিবন্ধী ব্যক্তিদের একই অধিকার আছে।
+S Nous formons des bénévoles afin de soutenir la communauté.|স্থানীয় মানুষকে সহায়তা দিতে আমরা স্বেচ্ছাসেবক প্রশিক্ষণ দিই।
+Q C'est le livre ___ je t'ai parlé.|dont|que|où
+Q La ville ___ je suis né est petite.|où|dont|qui
+Q Il étudie ___ de réussir.|afin|pour|que
+Q Le collègue ___ m'aide s'appelle Ali.|qui|dont|que
+D A|Vous avez travaillé à Cox's Bazar ?|আপনি কক্সবাজারে কাজ করেছেন?
+D B|Oui, pendant trois ans, dans un projet de rééducation.|হ্যাঁ, তিন বছর, একটা পুনর্বাসন প্রকল্পে।
+D A|Quelles étaient les principales difficultés ?|প্রধান সমস্যাগুলো কী ছিল?
+D B|Le manque de matériel et l'accès au camp pendant la mousson.|সরঞ্জামের অভাব আর বর্ষায় ক্যাম্পে পৌঁছানো।
+D A|Et de quoi êtes-vous le plus fier ?|আর কোনটা নিয়ে আপনি সবচেয়ে গর্বিত?
+D B|Nous avons formé quarante bénévoles qui continuent le travail aujourd'hui.|আমরা চল্লিশজন স্বেচ্ছাসেবককে প্রশিক্ষণ দিয়েছি, যারা আজও কাজ চালিয়ে যাচ্ছে।
+C একটা সমস্যা কী ছিল?|সরঞ্জামের অভাব|কর্মীদের বেতন|ভাষা না জানা
+C সে কোনটা নিয়ে গর্বিত?|৪০ স্বেচ্ছাসেবকের প্রশিক্ষণ|৪০টি বাড়ি|একটা পুরস্কার
+P একটা প্রকল্পের লক্ষ্য, কাজ আর ফলাফল দুই মিনিটে বলুন।|একটা NGO-তে কাজের আগ্রহ জানিয়ে চিঠি লিখুন।|Madame, Monsieur, je souhaite rejoindre votre organisation en tant que kinésithérapeute. J'ai trois ans d'expérience dans un camp de réfugiés, où j'ai formé des bénévoles et soigné des patients. Je parle bengali et anglais, et j'apprends le français. Je suis motivé et j'aime travailler en équipe. Je serais heureux de vous rencontrer. Cordialement.|মহোদয়, আমি ফিজিওথেরাপিস্ট হিসেবে আপনাদের সংগঠনে যোগ দিতে চাই। শরণার্থী ক্যাম্পে আমার তিন বছরের অভিজ্ঞতা আছে, সেখানে স্বেচ্ছাসেবক প্রশিক্ষণ দিয়েছি আর রোগী দেখেছি। আমি বাংলা ও ইংরেজি বলি, ফ্রেঞ্চ শিখছি। আমি আগ্রহী আর দলে কাজ করতে ভালোবাসি। দেখা করতে পারলে খুশি হব। শুভেচ্ছান্তে।
+@B1|L'environnement|পরিবেশ ও জলবায়ু|সমস্যা, কারণ ও সমাধান বলা
+W l'environnement|পরিবেশ
+W le climat|জলবায়ু
+W la pollution|দূষণ
+W les déchets|বর্জ্য
+W recycler|পুনর্ব্যবহার করা
+W gaspiller|অপচয় করা
+W économiser|বাঁচানো, সাশ্রয় করা
+W l'énergie|শক্তি, জ্বালানি
+W une inondation|বন্যা
+W la sécheresse|খরা
+W le niveau de la mer|সমুদ্রপৃষ্ঠের উচ্চতা
+W augmenter|বাড়া
+W diminuer|কমা
+W la planète|পৃথিবী, গ্রহ
+W une espèce|প্রজাতি
+W une forêt|বন
+W durable|টেকসই
+W agir|পদক্ষেপ নেওয়া
+G বেশি বেশি, কম কম|de plus en plus = দিন দিন বেশি: Il fait de plus en plus chaud.;;de moins en moins = দিন দিন কম;;plus ... plus = যত ... তত: Plus on recycle, moins on pollue.
+G ক্রিয়া থেকে বিশেষ্য|-tion: polluer → la pollution, augmenter → l'augmentation, diminuer → la diminution;;-ment: changer → le changement, développer → le développement;;-tion শব্দ স্ত্রীবাচক, -ment শব্দ পুরুষবাচক।
+S Le climat change de plus en plus vite.|জলবায়ু দিন দিন আরও দ্রুত বদলাচ্ছে।
+S Il faut réduire nos déchets.|আমাদের বর্জ্য কমাতে হবে।
+S Les inondations ont détruit des villages.|বন্যায় অনেক গ্রাম ধ্বংস হয়েছে।
+S Plus on recycle, moins on pollue.|যত পুনর্ব্যবহার, তত কম দূষণ।
+S Éteignez la lumière pour économiser l'énergie.|শক্তি বাঁচাতে আলো নেভান।
+S Certaines espèces risquent de disparaître.|কিছু প্রজাতি হারিয়ে যাওয়ার ঝুঁকিতে আছে।
+S Le niveau de la mer augmente chaque année.|সমুদ্রপৃষ্ঠের উচ্চতা প্রতি বছর বাড়ছে।
+S Chacun peut agir à son niveau.|প্রত্যেকে নিজের জায়গা থেকে কিছু করতে পারে।
+Q Il fait de plus en ___ chaud.|plus|moins|très
+Q ___ pollution est un problème.|La|Le|Un
+Q Plus on marche, ___ on est en forme.|plus|très|beaucoup
+Q ___ changement climatique|Le|La|Une
+D A|Tu as vu les images des inondations ?|বন্যার ছবিগুলো দেখেছ?
+D B|Oui, c'est terrible. Des milliers de familles ont perdu leur maison.|হ্যাঁ, ভয়াবহ। হাজার হাজার পরিবার ঘর হারিয়েছে।
+D A|Les scientifiques disent que ce sera de plus en plus fréquent.|বিজ্ঞানীরা বলছেন এটা আরও ঘন ঘন হবে।
+D B|Que pouvons-nous faire, nous, les citoyens ?|আমরা সাধারণ নাগরিকেরা কী করতে পারি?
+D A|Gaspiller moins, planter des arbres et soutenir les associations.|কম অপচয়, গাছ লাগানো আর সংগঠনগুলোকে সহায়তা।
+D B|Oui, mais il faut aussi que les gouvernements agissent.|হ্যাঁ, তবে সরকারগুলোকেও পদক্ষেপ নিতে হবে।
+C বিজ্ঞানীরা কী বলছেন?|বন্যা আরও ঘন ঘন হবে|বন্যা কমে যাবে|বন্যা আগের মতোই থাকবে
+C শেষ বক্তার মতে আর কী দরকার?|সরকারের পদক্ষেপ|বেশি কর|নতুন শহর
+P আপনার এলাকার একটা পরিবেশ সমস্যা, কারণ আর সমাধান বলুন।|বাংলাদেশে জলবায়ু পরিবর্তনের প্রভাব নিয়ে লিখুন।|Au Bangladesh, le changement climatique a déjà des conséquences graves. Le niveau de la mer augmente et les inondations sont de plus en plus fréquentes. Beaucoup de familles doivent quitter leur village. Il faut construire des maisons plus solides et protéger les forêts. Si tous les pays agissaient ensemble, l'avenir serait meilleur.|বাংলাদেশে জলবায়ু পরিবর্তনের গুরুতর ফল এখনই দেখা যাচ্ছে। সমুদ্রপৃষ্ঠ বাড়ছে আর বন্যা আরও ঘন ঘন হচ্ছে। অনেক পরিবারকে গ্রাম ছাড়তে হয়। আরও মজবুত ঘর বানাতে হবে আর বন রক্ষা করতে হবে। সব দেশ একসঙ্গে কাজ করলে ভবিষ্যৎ আরও ভালো হতো।
+@B1|Les médias|সংবাদ ও ইন্টারনেট|খবর বলা, অন্যের কথা জানানো
+W les informations|খবর
+W un journal|সংবাদপত্র
+W un article|নিবন্ধ
+W un journaliste|সাংবাদিক
+W une émission|অনুষ্ঠান (টিভি, রেডিও)
+W un réseau social|সামাজিক যোগাযোগমাধ্যম
+W une rumeur|গুজব
+W vérifier|যাচাই করা
+W une source|উৎস
+W partager|ভাগ করা, শেয়ার করা
+W publier|প্রকাশ করা
+W annoncer|ঘোষণা করা
+W affirmer|দাবি করে বলা
+W selon|অনুযায়ী, মতে
+W fiable|নির্ভরযোগ্য
+W un événement|ঘটনা
+W se passer|ঘটা
+W une enquête|তদন্ত, জরিপ
+G অন্যের কথা জানানো|এখন: Il dit : « Je suis malade. » → Il dit qu'il est malade.;;অতীতে: présent → imparfait: Il a dit qu'il était malade.;;futur → conditionnel: Il a dit qu'il viendrait.;;passé composé → plus-que-parfait: Il a dit qu'il avait fini.
+G প্রশ্ন জানানো|হ্যাঁ/না প্রশ্ন: si = কি না: Il demande si tu viens.;;qu'est-ce que → ce que: Elle demande ce que je fais.
+S Le ministre a annoncé qu'il visiterait la région.|মন্ত্রী ঘোষণা করেছেন তিনি এলাকাটা পরিদর্শন করবেন।
+S Selon le journal, l'accident a fait trois blessés.|সংবাদপত্র অনুযায়ী দুর্ঘটনায় তিনজন আহত।
+S Elle m'a demandé si j'avais lu l'article.|সে জানতে চাইল আমি নিবন্ধটা পড়েছি কি না।
+S Il faut toujours vérifier la source.|সবসময় উৎস যাচাই করতে হয়।
+S Il a dit qu'il était malade.|সে বলেছে সে অসুস্থ।
+S Cette information n'est pas fiable.|এই তথ্যটা নির্ভরযোগ্য নয়।
+S Je ne sais pas ce qui s'est passé.|কী ঘটেছে আমি জানি না।
+S Beaucoup de jeunes s'informent sur les réseaux sociaux.|অনেক তরুণ সামাজিক মাধ্যমে খবর নেয়।
+Q Il a dit qu'il ___ demain.|viendrait|viendra-t-il|vient-il
+Q Elle demande ___ tu es prêt.|si|que|ce que
+Q Je ne comprends pas ___ tu dis.|ce que|qu'est-ce que|si
+Q Il a dit qu'il ___ fatigué.|était|soit|être
+D A|Tu as lu ça ? L'école sera fermée demain !|এটা পড়েছ? কাল স্কুল বন্ধ থাকবে!
+D B|Où as-tu vu cette information ?|খবরটা কোথায় দেখলে?
+D A|Un ami l'a partagée sur un réseau social.|এক বন্ধু সামাজিক মাধ্যমে শেয়ার করেছে।
+D B|Méfie-toi. Hier, on a dit que le pont était fermé, et c'était faux.|সাবধান। গতকাল বলা হলো সেতু বন্ধ, আর সেটা মিথ্যা ছিল।
+D A|Alors, comment vérifier ?|তাহলে কীভাবে যাচাই করব?
+D B|Regarde le site officiel de l'école ou appelle-les.|স্কুলের অফিসিয়াল সাইট দেখো বা ফোন করো।
+C খবরটা কোথা থেকে এসেছে?|বন্ধুর শেয়ার থেকে|স্কুলের সাইট থেকে|সংবাদপত্র থেকে
+C দ্বিতীয়জনের পরামর্শ কী?|অফিসিয়াল সাইট দেখতে|সবাইকে শেয়ার করতে|সেতু এড়াতে
+P সম্প্রতি শোনা একটা খবর নিজের ভাষায় বলুন, কে কী বলেছে সহ।|সামাজিক মাধ্যমে ভুয়া খবর নিয়ে আপনার মত লিখুন।|Aujourd'hui, beaucoup de personnes s'informent sur les réseaux sociaux. C'est rapide et gratuit, mais ce n'est pas toujours fiable. Le mois dernier, un ami m'a dit qu'un médicament miracle existait. J'ai vérifié : c'était faux. À mon avis, il faut toujours chercher la source avant de partager une information.|আজ অনেকে সামাজিক মাধ্যমে খবর নেয়। দ্রুত আর বিনামূল্যে, তবে সবসময় নির্ভরযোগ্য নয়। গত মাসে এক বন্ধু বলল একটা অলৌকিক ওষুধ আছে। যাচাই করে দেখলাম: মিথ্যা। আমার মতে তথ্য শেয়ার করার আগে সবসময় উৎস খোঁজা উচিত।
+@B1|J'avais déjà mangé|ঘটনার বর্ণনা|অতীতের তিন কাল মিলিয়ে গল্প বলা
+W soudain|হঠাৎ
+W tout à coup|আচমকা
+W auparavant|এর আগে
+W la veille|আগের দিন
+W le lendemain|পরের দিন
+W un témoin|সাক্ষী
+W un voleur|চোর
+W voler|চুরি করা, ওড়া
+W s'enfuir|পালিয়ে যাওয়া
+W crier|চিৎকার করা
+W tomber|পড়ে যাওয়া
+W se rendre compte|টের পাওয়া
+W remercier|ধন্যবাদ দেওয়া
+W avoir de la chance|ভাগ্য ভালো হওয়া
+W un malentendu|ভুল বোঝাবুঝি
+W une aventure|অভিযান, রোমাঞ্চকর ঘটনা
+W drôle|মজার
+W étrange|অদ্ভুত
+G plus-que-parfait|avoir / être-এর imparfait + অতীত রূপ: j'avais mangé, j'étais parti;;আরেকটা অতীত ঘটনার আগের কাজ: Quand je suis arrivé, le train était déjà parti = পৌঁছে দেখি ট্রেন আগেই চলে গেছে।
+G গল্পে তিন কাল|imparfait = দৃশ্য: Il faisait nuit.;;passé composé = ঘটনা: Soudain, quelqu'un a crié.;;plus-que-parfait = তারও আগে: J'avais oublié mes clés.
+S Quand je suis arrivé, elle était déjà partie.|আমি পৌঁছানোর আগেই সে চলে গিয়েছিল।
+S J'avais oublié mon portefeuille à la maison.|মানিব্যাগ বাসায় ভুলে ফেলে এসেছিলাম।
+S Soudain, quelqu'un a crié dans la rue.|হঠাৎ রাস্তায় কেউ চিৎকার করল।
+S Le voleur s'est enfui en courant.|চোরটা দৌড়ে পালিয়ে গেল।
+S Je me suis rendu compte de mon erreur.|আমি আমার ভুলটা টের পেলাম।
+S Nous n'avions jamais vu une chose pareille.|আমরা এমন কিছু আগে কখনো দেখিনি।
+S Heureusement, personne n'a été blessé.|ভাগ্য ভালো, কেউ আহত হয়নি।
+S Le lendemain, tout le monde connaissait l'histoire.|পরের দিন সবাই গল্পটা জেনে গেল।
+Q Le film ___ déjà commencé quand nous sommes entrés.|avait|a|était
+Q Elle ___ déjà sortie.|était|avait|a
+Q Il dormait quand le téléphone ___.|a sonné|sonnait|avait sonné
+Q Il ___ nuit et il pleuvait.|faisait|a fait|fera
+D A|Tu ne devineras jamais ce qui m'est arrivé hier !|কাল আমার কী হয়েছে তুমি ভাবতেও পারবে না!
+D B|Raconte !|বলো!
+D A|Je rentrais chez moi quand je me suis rendu compte que j'avais perdu mon sac.|বাসায় ফিরছিলাম, হঠাৎ টের পেলাম ব্যাগটা হারিয়ে ফেলেছি।
+D B|Oh non ! Tu l'avais laissé dans le bus ?|হায়! বাসে ফেলে এসেছিলে?
+D A|Oui ! Mais le chauffeur l'avait trouvé et il m'a appelée.|হ্যাঁ! তবে চালক সেটা পেয়েছিলেন আর আমাকে ফোন করলেন।
+D B|Tu as eu beaucoup de chance !|তোমার ভাগ্য খুব ভালো!
+C ব্যাগটা কোথায় ছিল?|বাসে|বাসায়|অফিসে
+C কে ফোন করল?|বাসের চালক|বন্ধু|পুলিশ
+P আপনার জীবনের একটা মজার বা অদ্ভুত ঘটনা বলুন।|একটা অপ্রত্যাশিত ঘটনা ১৫০ শব্দের মতো লিখুন।|L'année dernière, je voyageais en train vers Chittagong. Il faisait nuit et tout le monde dormait. Soudain, le train s'est arrêté. Un arbre était tombé sur la voie. Nous avons attendu trois heures. Une vieille dame avait préparé des gâteaux et elle les a partagés avec nous. Finalement, c'était une belle soirée.|গত বছর ট্রেনে চট্টগ্রাম যাচ্ছিলাম। রাত ছিল, সবাই ঘুমাচ্ছিল। হঠাৎ ট্রেন থেমে গেল। লাইনের ওপর একটা গাছ পড়েছিল। তিন ঘণ্টা অপেক্ষা করলাম। এক বৃদ্ধা পিঠা বানিয়ে এনেছিলেন, আমাদের ভাগ করে দিলেন। শেষমেশ সুন্দর একটা রাত হলো।
+@B1|Un entretien d'embauche|চাকরির সাক্ষাৎকার|আনুষ্ঠানিকভাবে নিজেকে তুলে ধরা
+W un entretien|সাক্ষাৎকার
+W une candidature|আবেদন
+W un poste|পদ
+W embaucher|নিয়োগ দেওয়া
+W une compétence|দক্ষতা
+W une qualité|গুণ
+W un défaut|দোষ, দুর্বলতা
+W motivé|আগ্রহী, উদ্যমী
+W gérer|সামলানো, পরিচালনা করা
+W réussir|সফল হওয়া
+W un défi|চ্যালেঞ্জ
+W un contrat|চুক্তি
+W à temps plein|পূর্ণকালীন
+W disponible|পাওয়া যাবে এমন, ফাঁকা
+W l'avenir professionnel|পেশাগত ভবিষ্যৎ
+W démissionner|চাকরি ছাড়া
+W évoluer|এগোনো, বিকশিত হওয়া
+W apporter|আনা, অবদান রাখা
+G আনুষ্ঠানিক ভাষা|Je souhaiterais ..., Pourriez-vous me préciser ... ?;;Permettez-moi de me présenter = নিজের পরিচয় দিই।;;Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées = আনুষ্ঠানিক চিঠির শেষ
+G ce qui, ce que|ce qui = যা (কর্তা): Ce qui m'intéresse, c'est le travail d'équipe = আমার যা টানে তা হলো দলগত কাজ।;;ce que = যা (কর্ম): Ce que j'aime, c'est aider les gens.
+S Permettez-moi de me présenter.|নিজের পরিচয় দিই।
+S Je suis très motivé par ce poste.|এই পদটার প্রতি আমার খুব আগ্রহ।
+S Ma principale qualité, c'est la patience.|আমার প্রধান গুণ ধৈর্য।
+S J'ai géré une équipe de dix personnes.|আমি দশজনের একটা দল সামলেছি।
+S Ce qui m'intéresse, c'est le contact avec les patients.|আমাকে যা টানে তা হলো রোগীদের সঙ্গে সরাসরি কাজ।
+S Pourquoi avez-vous quitté votre dernier emploi ?|আগের চাকরি কেন ছেড়েছেন?
+S Je suis disponible à partir du premier mars.|আমি পহেলা মার্চ থেকে যোগ দিতে পারব।
+S Pourriez-vous me parler du contrat ?|চুক্তিটা নিয়ে একটু বলবেন?
+Q ___ m'intéresse, c'est la recherche.|Ce qui|Ce que|Que
+Q ___ je préfère, c'est travailler en équipe.|Ce que|Ce qui|Qui
+Q ___-vous répéter la question ?|Pourriez|Pouvoir|Pouviez-vous
+Q Je suis disponible à ___ de lundi.|partir|depuis|commencer
+D A|Pourquoi souhaitez-vous travailler chez nous ?|আমাদের এখানে কেন কাজ করতে চান?
+D B|Ce qui m'attire, c'est votre travail auprès des personnes handicapées.|আমাকে যা টানে তা হলো প্রতিবন্ধী ব্যক্তিদের নিয়ে আপনাদের কাজ।
+D A|Quelle est votre plus grande réussite ?|আপনার সবচেয়ে বড় সাফল্য কী?
+D B|J'ai mis en place un service de rééducation dans une zone rurale.|গ্রামীণ এলাকায় একটা পুনর্বাসন সেবা চালু করেছি।
+D A|Et quel est votre principal défaut ?|আর আপনার প্রধান দুর্বলতা?
+D B|Je suis parfois trop exigeant, mais j'apprends à déléguer.|কখনো কখনো বেশি খুঁতখুঁতে, তবে কাজ ভাগ করে দিতে শিখছি।
+D A|Quand seriez-vous disponible ?|কবে থেকে যোগ দিতে পারবেন?
+D B|Dès le mois prochain.|আগামী মাস থেকেই।
+C তার সবচেয়ে বড় সাফল্য কী?|গ্রামে পুনর্বাসন সেবা চালু করা|একটা বই লেখা|পুরস্কার পাওয়া
+C সে কবে যোগ দিতে পারবে?|আগামী মাসে|আজ থেকে|আগামী বছর
+P চাকরির সাক্ষাৎকারের মতো দুই মিনিট নিজের পরিচয় দিন।|একটা চাকরির আবেদনপত্র লিখুন।|Madame, Monsieur, votre annonce pour un poste de kinésithérapeute m'a beaucoup intéressé. Diplômé de l'université de Dacca, j'ai six ans d'expérience. J'ai géré une équipe et formé de jeunes collègues. Ce que j'aime dans ce métier, c'est voir les patients progresser. Je serais heureux de vous rencontrer lors d'un entretien. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.|মহোদয়, ফিজিওথেরাপিস্ট পদের বিজ্ঞপ্তিটা আমার খুব আগ্রহ জাগিয়েছে। আমি ঢাকা বিশ্ববিদ্যালয়ের স্নাতক, ছয় বছরের অভিজ্ঞতা আছে। একটা দল সামলেছি আর নবীন সহকর্মীদের প্রশিক্ষণ দিয়েছি। এই পেশায় রোগীদের উন্নতি দেখতে ভালো লাগে। সাক্ষাৎকারে দেখা হলে খুশি হব। শ্রদ্ধাসহ।
+@B1|Cultures et traditions|সংস্কৃতি ও ঐতিহ্য|নিজের দেশের সংস্কৃতি বোঝানো
+W une tradition|ঐতিহ্য
+W une coutume|রীতি
+W fêter|উদ্‌যাপন করা
+W un mariage|বিয়ে
+W le Nouvel An|নববর্ষ
+W une religion|ধর্ম
+W le patrimoine|ঐতিহ্যসম্পদ
+W un vêtement|পোশাক
+W un plat|খাবারের পদ
+W accueillir|স্বাগত জানানো
+W respecter|সম্মান করা
+W un étranger|বিদেশি, অচেনা মানুষ
+W s'habituer à|অভ্যস্ত হওয়া
+W s'adapter|মানিয়ে নেওয়া
+W la politesse|ভদ্রতা
+W un préjugé|পূর্বধারণা
+W avoir lieu|অনুষ্ঠিত হওয়া
+W lors de|সময়ে
+G কে, কোনটা: celui, celle|celui (পুরুষ), celle (স্ত্রী), ceux, celles (বহুবচন) = যেটা, যেগুলো;;Celui de mon père = আমার বাবারটা;;Ceux qui parlent français = যারা ফ্রেঞ্চ বলে
+G আমারটা, তোমারটা|le mien, la mienne = আমারটা;;le tien, la tienne = তোমারটা;;le sien = তারটা; le nôtre, le vôtre, le leur;;Votre culture est différente de la nôtre = আপনাদের সংস্কৃতি আমাদেরটা থেকে আলাদা।
+S Le Nouvel An bengali a lieu en avril.|বাংলা নববর্ষ এপ্রিলে হয়।
+S On porte des vêtements rouges et blancs.|লাল-সাদা পোশাক পরা হয়।
+S Chez nous, on accueille les invités avec du thé.|আমাদের এখানে অতিথিকে চা দিয়ে আপ্যায়ন করা হয়।
+S Ceux qui voyagent apprennent beaucoup.|যারা ঘোরে তারা অনেক শেখে।
+S Je me suis habitué à la cuisine française.|আমি ফ্রেঞ্চ রান্নায় অভ্যস্ত হয়ে গেছি।
+S Votre culture est différente de la nôtre.|আপনাদের সংস্কৃতি আমাদেরটা থেকে আলাদা।
+S Il est important de respecter les coutumes locales.|স্থানীয় রীতিকে সম্মান করা জরুরি।
+S Cette tradition existe depuis des siècles.|এই ঐতিহ্য শত শত বছর ধরে আছে।
+Q ___ qui étudient réussissent.|Ceux|Celui|Celle
+Q Ma maison est petite, ___ est grande.|la tienne|le tien|les tiens
+Q Je m'habitue ___ froid.|au|du|le
+Q Cette robe et ___ de ma sœur|celle|celui|ceux
+D A|Comment fête-t-on le Nouvel An au Bangladesh ?|বাংলাদেশে নববর্ষ কীভাবে উদ্‌যাপন হয়?
+D B|Le quatorze avril, il y a de grands défilés avec des masques colorés.|চৌদ্দই এপ্রিল রঙিন মুখোশ নিয়ে বড় শোভাযাত্রা হয়।
+D A|Et qu'est-ce qu'on mange ?|আর কী খাওয়া হয়?
+D B|Du riz trempé dans l'eau, avec du poisson frit et du piment.|পানিতে ভেজানো ভাত, ভাজা মাছ আর মরিচ দিয়ে।
+D A|C'est très différent de notre fête !|আমাদের উৎসব থেকে খুব আলাদা!
+D B|Venez l'année prochaine, vous serez nos invités.|আগামী বছর আসুন, আপনারা আমাদের অতিথি হবেন।
+C শোভাযাত্রায় কী থাকে?|রঙিন মুখোশ|নৌকা|মোমবাতি
+C কোন খাবারের কথা এসেছে?|পান্তা ভাত ও ভাজা মাছ|বিরিয়ানি|পিঠা
+P একজন বিদেশিকে বাংলাদেশের একটা উৎসব বুঝিয়ে বলুন।|বাংলাদেশের একটা ঐতিহ্য নিয়ে ১৫০ শব্দের মতো লিখুন।|Au Bangladesh, l'Aïd est une fête très importante. Après un mois de jeûne, les familles se réunissent. Le matin, on porte des vêtements neufs et on va prier. Ensuite, on mange des vermicelles sucrés et on rend visite aux voisins. Les enfants reçoivent un peu d'argent. Ce que je préfère, c'est que tout le monde partage son repas avec ceux qui ont moins.|বাংলাদেশে ঈদ খুব গুরুত্বপূর্ণ উৎসব। এক মাস রোজার পর পরিবারগুলো একত্র হয়। সকালে নতুন পোশাক পরে নামাজে যায়। তারপর সেমাই খায় আর প্রতিবেশীদের বাড়ি যায়। শিশুরা সালামি পায়। আমার সবচেয়ে ভালো লাগে সবাই কম সামর্থ্যবানদের সঙ্গে খাবার ভাগ করে নেয়।

@@ -15,6 +15,7 @@ const CAT = ['#d11a58','#08646b','#b84309','#5b2a86','#0f7050','#1f5aa6','#8c1d4
 const ic = {
   find:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M16 16l5 5"/>',
   desi:'<path d="M3 15q9 7 18 0l-3 6H6ZM12 15V3M12 4q6 3 7 9h-7M12 6Q7 8 6 13h6"/>',
+  learn:'<path d="M2 9l10-5 10 5-10 5ZM6 11v5q6 4 12 0v-5M22 9v6"/>',
   save:'<path d="M6 3h12v18l-6-5-6 5Z"/>', add:'<path d="M12 4v16M4 12h16"/>',
   back:'<path d="M15 4l-8 8 8 8"/>', copy:'<path d="M8 8h12v13H8ZM16 8V3H4v13h4"/>',
   snd:'<path d="M4 9v6h4l5 4V5L8 9ZM17 8q3 4 0 8"/>', del:'<path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/>'
@@ -94,14 +95,15 @@ const row = r => `<li><button class="row" data-open="${r.t}" data-k="${esc(r.k)}
 const cats = () => [...new Set(DESI.map(d => d[2]))];
 function render() {
   const q = $('q').value.trim();
-  document.body.className = (tab === 'home' && !q ? 'home' : '') + (tab === 'saved' || tab === 'add' ? ' nobar' : '');
+  document.body.className = (tab === 'home' && !q ? 'home' : '') + (tab === 'saved' || tab === 'add' || tab === 'learn' ? ' nobar' : '');
   $('clr').hidden = !q;
   $('d-en').setAttribute('aria-pressed', dir === 'en'); $('d-bn').setAttribute('aria-pressed', dir === 'bn');
   $('q').placeholder = dir === 'en' ? 'যেমন: courage' : 'যেমন: সাহস বা shahosh';
-  $('nav').innerHTML = [['home','find','খুঁজুন'],['desi','desi','দেশি শব্দ'],['saved','save','সেভ করা'],['add','add','শব্দ যোগ']].map(([k, i, t]) => `<button data-tab="${k}"${tab === k ? ' aria-current="page"' : ''}>${svg(i)}${t}</button>`).join('');
+  $('nav').innerHTML = [['home','find','খুঁজুন'],['learn','learn','ভাষা শিখুন'],['desi','desi','দেশি শব্দ'],['saved','save','সেভ করা'],['add','add','শব্দ যোগ']].map(([k, i, t]) => `<button data-tab="${k}"${tab === k ? ' aria-current="page"' : ''}>${svg(i)}${t}</button>`).join('');
   if (!ready) return;
   const v = $('view');
   if (q && (tab === 'home' || tab === 'desi')) return v.innerHTML = results(q);
+  if (tab === 'learn') return window.Learn.render(v);
   v.innerHTML = {home, desi, saved:savedView, add:addView}[tab]();
   if (tab === 'add') bindAdd();
 }
@@ -112,7 +114,7 @@ function results(q) {
 }
 function home() {
   const n = new Date(), day = Math.floor(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) / 864e5), noted = DESI.filter(d => d[4]), d = noted[day * 37 % noted.length], cs = cats();
-  return `<section class="sec"><div class="sech"><h2>আজকের দেশি শব্দ</h2></div><button class="day" data-open="b" data-k="${esc(d[0])}"><b>${esc(d[0])}</b><strong>${esc(d[3])}</strong><span>${esc(d[4])}</span></button></section>
+  return `<section class="sec"><div class="sech"><h2>আজকের দেশি শব্দ</h2></div><button class="day" data-open="b" data-k="${esc(d[0])}"><b>${esc(d[0])}</b><strong>${esc(d[3])}</strong><span>${esc(d[4])}</span></button><button class="lc" data-tab="learn"><b>ভাষা শিখুন</b><span>ফ্রেঞ্চ, আরবি, জার্মান, জাপানিজ। দিনে ১০-১৫ মিনিট।</span></button></section>
 ${recent.length ? `<section class="sec"><div class="sech"><h2>সম্প্রতি দেখা</h2><button class="txt" data-clr>মুছুন</button></div><div class="chips">${recent.slice(0, 10).map(r => `<button data-open="${r[0]}" data-k="${esc(r[1])}">${esc(r[1])}</button>`).join('')}</div></section>` : ''}
 <section class="sec"><div class="sech"><h2>দেশি শব্দভাণ্ডার</h2></div><div class="cats">${cs.map((c, i) => `<button style="background:${CAT[i % CAT.length]}" data-cat="${esc(c)}">${esc(c)}<small>${num(DESI.filter(d => d[2] === c).length)}টি শব্দ</small></button>`).join('')}</div></section>
 <section class="sec small"><p>ইংলিশ শব্দ ${num(EN.length.toLocaleString('en-IN'))}টি, বাংলা শব্দ ও শব্দগুচ্ছ ${num(BN.length.toLocaleString('en-IN'))}টি, বাংলাদেশি সংস্কৃতির শব্দ ${num(DESI.length)}টি।</p>
@@ -203,9 +205,10 @@ const say = (t, l) => { try { syn.cancel(); const u = new SpeechSynthesisUtteran
 // ---------- navigation: the hash holds the tab and depth, so the phone's Back button works ----------
 const go = h => { if (location.hash === '#' + h) route(); else location.hash = h; };
 function route() {
-  const h = location.hash.slice(1), m = h.match(/^word-(\d+)$/);
+  const h = location.hash.slice(1); if (h === 'lesson') { if (window.Learn.show()) return; return route(); } window.Learn.hide();
+  const m = h.match(/^word-(\d+)$/);
   if (m) { stack.length = Math.min(stack.length, +m[1]); if (!stack.length) return history.replaceState(null, '', '#' + tab), sheet(); }
-  else { stack = []; const n = ['home','desi','saved','add'].includes(h) ? h : 'home'; if (n !== tab) { tab = n; scrollTo(0, 0); } render(); }
+  else { stack = []; const n = ['home','learn','desi','saved','add'].includes(h) ? h : 'home'; if (n !== tab) { tab = n; scrollTo(0, 0); } render(); }
   if (ready) { sheet(); $('sheet').scrollTop = 0; if (stack.length) $('sheet').focus({preventScroll:true}); }
 }
 const open = (t, k) => { if (!find(t, k)) return; recent = [[t, k], ...recent.filter(r => r[1] !== k)].filter(r => r[0] !== 'o').slice(0, 20); store.set('recent', recent); stack.push([t, k]); go('word-' + stack.length); };
@@ -259,7 +262,7 @@ async function start() {
   try { [EN, BN, DESI] = await Promise.all(['en','bn','desi'].map(part)); }
   catch { $('loadt').textContent = 'শব্দভাণ্ডার খোলা যায়নি। একবার নেট চালু করে পাতাটা আবার খুলুন।'; return; }
   low = EN.map(r => r[0].toLowerCase()); EN.forEach((r, i) => enIdx.set(r[0], i)); BN.forEach(b => bnIdx.set(b[0], b)); DESI.forEach(d => desiIdx.set(d[0], d));
-  ready = true; $('load').hidden = true; if (/^#word/.test(location.hash)) history.replaceState(null, '', '#home'); route();
+  ready = true; $('load').hidden = true; if (/^#word/.test(location.hash)) history.replaceState(null, '', '#home'); if (location.hash === '#lesson') history.replaceState(null, '', '#learn'); route();
   if (window.PWA && 'serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(() => { if (!store.get('off')) { store.set('off', 1); toast('এখন থেকে নেট ছাড়াই চলবে'); } }).catch(() => {});
 }
 render(); start();

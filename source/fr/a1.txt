@@ -1,0 +1,432 @@
+@A1|Bonjour !|শুভেচ্ছা ও পরিচয়|নিজের নাম বলা, হাই-বিদায় জানানো
+W bonjour|শুভ দিন, হ্যালো
+W bonsoir|শুভ সন্ধ্যা
+W salut|হাই, বাই (ঘনিষ্ঠদের)
+W au revoir|বিদায়
+W merci|ধন্যবাদ
+W s'il vous plaît|দয়া করে (আপনি)
+W pardon|মাফ করবেন
+W oui|হ্যাঁ
+W non|না
+W monsieur|জনাব
+W madame|ম্যাডাম
+W un ami|বন্ধু (ছেলে)
+W une amie|বান্ধবী
+W le nom|নাম, পদবি
+W le prénom|প্রথম নাম
+W enchanté|পরিচিত হয়ে খুশি হলাম
+G tu না vous?|ফ্রেঞ্চে "তুমি/তুই" হলো tu, "আপনি" হলো vous। অচেনা, বড় বা অফিসের মানুষকে vous বলুন।;;vous একসঙ্গে অনেককেও বোঝায়, মানে "তোমরা, আপনারা"।
+G নাম বলা|Je m'appelle = আমার নাম;;Tu t'appelles = তোমার নাম;;Vous vous appelez = আপনার নাম;;Il / Elle s'appelle = তার নাম (ছেলে / মেয়ে)
+S Bonjour, je m'appelle Karim.|হ্যালো, আমার নাম করিম।
+S Comment vous appelez-vous ?|আপনার নাম কী?
+S Comment tu t'appelles ?|তোমার নাম কী?
+S Comment allez-vous ?|আপনি কেমন আছেন?
+S Ça va bien, merci.|ভালো আছি, ধন্যবাদ।
+S Et vous ?|আর আপনি?
+S Enchanté, madame.|পরিচিত হয়ে খুশি হলাম, ম্যাডাম।
+S Au revoir et à demain !|বিদায়, কাল দেখা হবে!
+Q Je ___ Marie.|m'appelle|t'appelles|s'appelle
+Q Comment vous ___-vous ?|appelez|appelle|appelles
+Q অফিসের বসকে বলবেন: Comment ___ ?|allez-vous|vas-tu|va-t-elle
+Q Elle ___ Nadia.|s'appelle|m'appelle|t'appelles
+D A|Bonjour, monsieur. Comment vous appelez-vous ?|শুভ দিন, জনাব। আপনার নাম কী?
+D B|Bonjour, madame. Je m'appelle Karim Ahmed.|শুভ দিন, ম্যাডাম। আমার নাম করিম আহমেদ।
+D A|Enchantée. Moi, c'est Claire Martin.|পরিচিত হয়ে খুশি হলাম। আমি ক্লেয়ার মার্তাঁ।
+D B|Comment allez-vous ?|আপনি কেমন আছেন?
+D A|Très bien, merci. Et vous ?|খুব ভালো, ধন্যবাদ। আর আপনি?
+D B|Ça va bien, merci.|ভালো আছি, ধন্যবাদ।
+C পুরুষটির পদবি কী?|আহমেদ|মার্তাঁ|ক্লেয়ার
+C তারা একে অন্যকে কীভাবে সম্বোধন করছে?|vous দিয়ে|tu দিয়ে|নাম ধরে, tu দিয়ে
+P নিজের নাম বলুন, কেমন আছেন বলুন, আর অন্যজনের নাম জিজ্ঞেস করুন।|একজন নতুন সহকর্মীকে ২-৩ বাক্যের শুভেচ্ছা লিখুন।|Bonjour, je m'appelle Zara. Comment allez-vous ? Moi, je vais bien, merci.|শুভ দিন, আমার নাম জারা। আপনি কেমন আছেন? আমি ভালো আছি, ধন্যবাদ।
+@A1|Je suis bangladais|দেশ, ভাষা ও পেশা|কোথা থেকে এসেছেন, কী করেন বলা
+W le pays|দেশ
+W la langue|ভাষা
+W la nationalité|জাতীয়তা
+W le Bangladesh|বাংলাদেশ
+W la France|ফ্রান্স
+W bangladais|বাংলাদেশি (পুরুষ)
+W bangladaise|বাংলাদেশি (নারী)
+W français|ফরাসি, ফ্রেঞ্চ ভাষা
+W le bengali|বাংলা ভাষা
+W l'anglais|ইংরেজি ভাষা
+W un étudiant|ছাত্র
+W une étudiante|ছাত্রী
+W un médecin|ডাক্তার
+W un professeur|শিক্ষক
+W un kinésithérapeute|ফিজিওথেরাপিস্ট
+W le travail|কাজ
+W la ville|শহর
+G être ক্রিয়া (হওয়া)|je suis = আমি হই;;tu es = তুমি হও;;il / elle est = সে হয়;;nous sommes = আমরা হই;;vous êtes = আপনি / আপনারা হন;;ils / elles sont = তারা হয়
+G পেশার আগে un / une নেই|ইংরেজিতে "I am a doctor", ফ্রেঞ্চে শুধু "Je suis médecin"।;;নারী হলে সাধারণত শেষে e বসে: étudiant → étudiante, bangladais → bangladaise।
+S Je suis bangladais.|আমি বাংলাদেশি।
+S Elle est étudiante.|সে ছাত্রী।
+S Vous êtes médecin ?|আপনি কি ডাক্তার?
+S Je viens du Bangladesh.|আমি বাংলাদেশ থেকে এসেছি।
+S J'habite à Dacca.|আমি ঢাকায় থাকি।
+S Je parle bengali et anglais.|আমি বাংলা ও ইংরেজি বলি।
+S Nous sommes à Paris.|আমরা প্যারিসে আছি।
+S Je parle un peu français.|আমি একটু ফ্রেঞ্চ বলি।
+Q Nous ___ étudiants.|sommes|êtes|sont
+Q Tu ___ professeur ?|es|est|suis
+Q Elle est ___.|bangladaise|bangladais|Bangladesh
+Q Ils ___ français.|sont|est|sommes
+D A|Vous êtes indien ?|আপনি কি ভারতীয়?
+D B|Non, je suis bangladais. Je viens de Dacca.|না, আমি বাংলাদেশি। আমি ঢাকা থেকে এসেছি।
+D A|Vous parlez très bien français !|আপনি খুব ভালো ফ্রেঞ্চ বলেন!
+D B|Merci. Je parle aussi bengali et anglais.|ধন্যবাদ। আমি বাংলা আর ইংরেজিও বলি।
+D A|Et vous êtes étudiant ?|আর আপনি কি ছাত্র?
+D B|Non, je suis kinésithérapeute.|না, আমি ফিজিওথেরাপিস্ট।
+C সে কোন শহর থেকে এসেছে?|ঢাকা|প্যারিস|লিয়ন
+C তার পেশা কী?|ফিজিওথেরাপিস্ট|ছাত্র|শিক্ষক
+P আপনি কোন দেশের, কোথায় থাকেন, কী করেন, কোন কোন ভাষা জানেন বলুন।|নিজের সম্পর্কে ৪ বাক্য লিখুন।|Je suis bangladais. J'habite à Dacca. Je suis professeur. Je parle bengali, anglais et un peu français.|আমি বাংলাদেশি। আমি ঢাকায় থাকি। আমি শিক্ষক। আমি বাংলা, ইংরেজি আর একটু ফ্রেঞ্চ বলি।
+@A1|Les nombres et l'heure|সংখ্যা, দিন ও সময়|গোনা, বয়স, সময় ও দিন বলা
+W un|এক
+W deux|দুই
+W trois|তিন
+W quatre|চার
+W cinq|পাঁচ
+W six|ছয়
+W sept|সাত
+W huit|আট
+W neuf|নয়
+W dix|দশ
+W vingt|বিশ
+W trente|ত্রিশ
+W cent|একশ
+W l'heure|ঘণ্টা, সময়
+W le jour|দিন
+W la semaine|সপ্তাহ
+W lundi|সোমবার
+W vendredi|শুক্রবার
+W samedi|শনিবার
+W dimanche|রবিবার
+W aujourd'hui|আজ
+W demain|আগামীকাল
+G avoir ক্রিয়া (থাকা)|j'ai = আমার আছে;;tu as = তোমার আছে;;il / elle a = তার আছে;;nous avons = আমাদের আছে;;vous avez = আপনার আছে;;ils / elles ont = তাদের আছে
+G বয়স আর সময়|বয়স avoir দিয়ে: J'ai trente ans = আমার বয়স ত্রিশ।;;সময় il est দিয়ে: Il est huit heures = আটটা বাজে।;;et demie = সাড়ে, et quart = সোয়া, moins le quart = পৌনে
+S Quel âge avez-vous ?|আপনার বয়স কত?
+S J'ai trente-deux ans.|আমার বয়স বত্রিশ বছর।
+S Quelle heure est-il ?|কয়টা বাজে?
+S Il est huit heures et demie.|সাড়ে আটটা বাজে।
+S Nous sommes lundi.|আজ সোমবার।
+S Le cours commence à dix heures.|ক্লাস দশটায় শুরু হয়।
+S J'ai un rendez-vous demain.|কাল আমার একটা অ্যাপয়েন্টমেন্ট আছে।
+S Vous avez l'heure, s'il vous plaît ?|দয়া করে বলবেন কয়টা বাজে?
+Q J'___ vingt ans.|ai|es|suis
+Q Il ___ neuf heures.|est|a|sont
+Q Vous ___ un stylo ?|avez|êtes|avons
+Q সাড়ে তিনটা: trois heures et ___|demie|quart|midi
+D A*|Bonjour, je voudrais un rendez-vous.|শুভ দিন, আমি একটা অ্যাপয়েন্টমেন্ট চাই।
+D B*|Oui, monsieur. Lundi à dix heures ?|জি, জনাব। সোমবার দশটায়?
+D A*|Non, le lundi, je travaille.|না, সোমবার আমি কাজ করি।
+D B*|Alors, vendredi à quatre heures et demie ?|তাহলে শুক্রবার সাড়ে চারটায়?
+D A*|Très bien. Merci, madame.|খুব ভালো। ধন্যবাদ, ম্যাডাম।
+D B*|À vendredi, monsieur.|শুক্রবার দেখা হবে, জনাব।
+C অ্যাপয়েন্টমেন্ট কোন দিন?|শুক্রবার|সোমবার|রবিবার
+C কয়টায়?|সাড়ে চারটায়|দশটায়|চারটায়
+P আপনার বয়স, আজ কী বার আর এখন কয়টা বাজে বলুন।|একজন বন্ধুকে দেখা করার দিন ও সময় জানিয়ে ২-৩ বাক্য লিখুন।|Salut Paul ! Rendez-vous samedi à cinq heures et demie. À samedi !|হাই পল! শনিবার সাড়ে পাঁচটায় দেখা হোক। শনিবার দেখা হবে!
+@A1|Ma famille|পরিবার|পরিবারের কথা বলা
+W la famille|পরিবার
+W le père|বাবা
+W la mère|মা
+W le frère|ভাই
+W la sœur|বোন
+W le mari|স্বামী
+W la femme|স্ত্রী, নারী
+W le fils|ছেলে (সন্তান)
+W la fille|মেয়ে
+W un enfant|শিশু, সন্তান
+W les parents|বাবা-মা
+W le grand-père|দাদা, নানা
+W la grand-mère|দাদি, নানি
+W marié|বিবাহিত
+W célibataire|অবিবাহিত
+W petit|ছোট
+W grand|বড়, লম্বা
+G আমার, তোমার, তার|mon père (পুরুষ শব্দ), ma mère (স্ত্রী শব্দ), mes parents (বহুবচন);;ton, ta, tes = তোমার;;son, sa, ses = তার;;notre, votre, leur = আমাদের, আপনার, তাদের
+G না বলা: ne ... pas|ক্রিয়ার দুই পাশে বসে: Je ne suis pas marié = আমি বিবাহিত নই।;;স্বরের আগে n': Je n'ai pas de frère = আমার কোনো ভাই নেই। না-বাক্যে un / une বদলে de হয়।
+S J'ai un frère et deux sœurs.|আমার এক ভাই আর দুই বোন আছে।
+S Ma mère s'appelle Salma.|আমার মায়ের নাম সালমা।
+S Mon père est grand.|আমার বাবা লম্বা।
+S Je ne suis pas marié.|আমি বিবাহিত নই।
+S Vous avez des enfants ?|আপনার সন্তান আছে?
+S Je n'ai pas d'enfants.|আমার সন্তান নেই।
+S Sa fille a cinq ans.|তার মেয়ের বয়স পাঁচ বছর।
+S Mes parents habitent à Savar.|আমার বাবা-মা সাভারে থাকেন।
+Q ___ mère est médecin.|Ma|Mon|Mes
+Q ___ parents sont à Dacca.|Mes|Ma|Mon
+Q Je ne ___ pas français.|suis|ai|est
+Q Elle n'a pas ___ sœur.|de|une|la
+D A|Vous êtes marié ?|আপনি কি বিবাহিত?
+D B|Oui. Ma femme s'appelle Nadia.|হ্যাঁ। আমার স্ত্রীর নাম নাদিয়া।
+D A|Vous avez des enfants ?|আপনাদের সন্তান আছে?
+D B|Oui, un fils et une fille. Et vous ?|হ্যাঁ, এক ছেলে আর এক মেয়ে। আর আপনার?
+D A|Non, je suis célibataire, mais j'ai trois frères.|না, আমি অবিবাহিত, তবে আমার তিন ভাই আছে।
+D B|C'est une grande famille !|এ তো বড় পরিবার!
+C পুরুষটির কয়টি সন্তান?|দুটি|তিনটি|একটিও নেই
+C মহিলাটির কয় ভাই?|তিন|এক|দুই
+P আপনার পরিবারে কে কে আছেন, তাদের নাম ও বয়স বলুন।|পরিবার নিয়ে ৪-৫ বাক্য লিখুন।|J'ai une petite famille. Mon père s'appelle Rahim et ma mère s'appelle Salma. J'ai un frère. Il a vingt ans.|আমার ছোট একটা পরিবার। বাবার নাম রহিম, মায়ের নাম সালমা। আমার এক ভাই আছে। তার বয়স বিশ।
+@A1|Au café|খাবার ও পানীয়|ক্যাফেতে অর্ডার দেওয়া
+W le café|কফি, ক্যাফে
+W le thé|চা
+W l'eau|পানি
+W le lait|দুধ
+W le sucre|চিনি
+W le pain|রুটি, পাউরুটি
+W le riz|ভাত, চাল
+W le poisson|মাছ
+W la viande|মাংস
+W le poulet|মুরগি
+W les légumes|সবজি
+W un fruit|ফল
+W une pomme|আপেল
+W le fromage|পনির
+W un œuf|ডিম
+W l'addition|বিল (রেস্তোরাঁর)
+W manger|খাওয়া
+W boire|পান করা
+W avec|সঙ্গে
+W sans|ছাড়া
+G le, la, un, une, du, de la|le / la / les = নির্দিষ্ট জিনিস: le café (কফি, ওই কফিটা);;un / une / des = একটা, কিছু: un café (এক কাপ কফি);;du / de la / des = খানিকটা: du riz (কিছু ভাত), de la viande (কিছু মাংস), de l'eau (একটু পানি)
+G ভদ্রভাবে চাওয়া|Je voudrais ... = আমি ... চাই (ভদ্র)।;;Je prends ... = আমি ... নেব।;;শেষে s'il vous plaît যোগ করুন।
+S Je voudrais un café, s'il vous plaît.|আমি একটা কফি চাই, দয়া করে।
+S Un thé au lait sans sucre.|চিনি ছাড়া একটা দুধ চা।
+S Je ne mange pas de porc.|আমি শূকরের মাংস খাই না।
+S Nous mangeons du riz et du poisson.|আমরা ভাত আর মাছ খাই।
+S L'addition, s'il vous plaît.|বিলটা দিন, দয়া করে।
+S C'est combien ?|দাম কত?
+S J'ai faim et j'ai soif.|আমার ক্ষুধা আর পিপাসা পেয়েছে।
+S C'est très bon !|এটা খুব মজা!
+Q Je mange ___ riz.|du|de la|une
+Q Je voudrais ___ eau.|de l'|du|le
+Q Je ne bois pas ___ café.|de|du|un
+Q Vous ___ du thé ?|avez|êtes|ai
+D A|Bonjour, vous désirez ?|শুভ দিন, কী নেবেন?
+D B|Bonjour. Je voudrais un poulet avec du riz.|শুভ দিন। আমি ভাতের সঙ্গে মুরগি চাই।
+D A|Et comme boisson ?|আর পানীয় হিসেবে?
+D B|De l'eau, s'il vous plaît, et un café sans sucre.|পানি দিন, আর চিনি ছাড়া একটা কফি।
+D A|Très bien. C'est tout ?|ঠিক আছে। আর কিছু?
+D B|Oui, merci. L'addition, s'il vous plaît.|না, এটুকুই, ধন্যবাদ। বিলটা দেবেন।
+C সে কী খাবে?|ভাত ও মুরগি|মাছ ও রুটি|শুধু সবজি
+C কফিটা কেমন চায়?|চিনি ছাড়া|দুধ দিয়ে|চিনি দিয়ে
+P ক্যাফেতে বসে একটা খাবার ও একটা পানীয় অর্ডার করুন, তারপর বিল চান।|আপনি সকালে, দুপুরে ও রাতে কী খান লিখুন।|Le matin, je mange du pain et un œuf. À midi, je mange du riz avec du poisson. Le soir, je bois du thé.|সকালে আমি রুটি আর ডিম খাই। দুপুরে মাছ-ভাত খাই। সন্ধ্যায় চা খাই।
+@A1|Ma journée|প্রতিদিনের কাজ|দৈনন্দিন রুটিন বলা
+W le matin|সকাল
+W l'après-midi|বিকেল, দুপুরের পর
+W le soir|সন্ধ্যা
+W la nuit|রাত
+W se lever|ঘুম থেকে ওঠা
+W se laver|গোসল করা, হাত-মুখ ধোয়া
+W se coucher|শুতে যাওয়া
+W dormir|ঘুমানো
+W travailler|কাজ করা
+W étudier|পড়াশোনা করা
+W commencer|শুরু করা
+W finir|শেষ করা
+W rentrer|ঘরে ফেরা
+W écouter|শোনা
+W regarder|দেখা, তাকানো
+W toujours|সবসময়
+W souvent|প্রায়ই
+W parfois|মাঝে মাঝে
+W jamais|কখনো না
+G -er ক্রিয়ার বর্তমান রূপ|parler (বলা): je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent;;-e, -es, -ent উচ্চারণ হয় না: parle, parles, parlent শুনতে একই।;;বেশির ভাগ ফ্রেঞ্চ ক্রিয়া এই নিয়মে চলে।
+G নিজের ওপর করা কাজ|se lever: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent;;না-বাক্য: Je ne me lève pas tôt = আমি সকাল সকাল উঠি না।
+S Je me lève à six heures.|আমি ছয়টায় উঠি।
+S Je travaille de neuf heures à cinq heures.|আমি নয়টা থেকে পাঁচটা কাজ করি।
+S Le soir, j'écoute de la musique.|সন্ধ্যায় আমি গান শুনি।
+S Nous rentrons à sept heures.|আমরা সাতটায় বাসায় ফিরি।
+S Elle étudie souvent la nuit.|সে প্রায়ই রাতে পড়ে।
+S Je ne regarde jamais la télé.|আমি কখনো টিভি দেখি না।
+S À quelle heure vous couchez-vous ?|আপনি কয়টায় শুতে যান?
+S Je me couche à onze heures.|আমি এগারোটায় শুতে যাই।
+Q Nous ___ à huit heures.|commençons|commencez|commence
+Q Je ___ lève tôt.|me|se|te
+Q Ils ___ bengali.|parlent|parlons|parlez
+Q Tu ___ la radio ?|écoutes|écoute|écoutez
+D A|À quelle heure tu te lèves ?|তুমি কয়টায় ওঠো?
+D B|Je me lève à cinq heures et demie.|আমি সাড়ে পাঁচটায় উঠি।
+D A|C'est très tôt ! Pourquoi ?|খুব সকাল তো! কেন?
+D B|J'étudie le français avant le travail.|কাজের আগে আমি ফ্রেঞ্চ পড়ি।
+D A|Et le soir, tu es fatigué ?|আর সন্ধ্যায় তুমি ক্লান্ত থাকো?
+D B|Oui, je me couche à dix heures.|হ্যাঁ, আমি দশটায় শুয়ে পড়ি।
+C সে সকালে কী করে?|ফ্রেঞ্চ পড়ে|গান শোনে|কাজে যায় পাঁচটায়
+C কয়টায় শুতে যায়?|দশটায়|এগারোটায়|সাড়ে পাঁচটায়
+P সকাল থেকে রাত পর্যন্ত আপনার একটা দিন সময়সহ বলুন।|আপনার রুটিন ৫ বাক্যে লিখুন।|Je me lève à six heures. Je travaille le matin. À une heure, je mange. L'après-midi, j'étudie. Je me couche à onze heures.|আমি ছয়টায় উঠি। সকালে কাজ করি। একটায় খাই। বিকেলে পড়ি। এগারোটায় শুতে যাই।
+@A1|En ville|শহর ও পথ|পথ জিজ্ঞেস করা, যাতায়াত
+W la rue|রাস্তা
+W la gare|রেলস্টেশন
+W l'hôpital|হাসপাতাল
+W l'école|স্কুল
+W la banque|ব্যাংক
+W le marché|বাজার
+W le magasin|দোকান
+W la mosquée|মসজিদ
+W la pharmacie|ওষুধের দোকান
+W le bus|বাস
+W le train|ট্রেন
+W le métro|মেট্রো
+W la voiture|গাড়ি
+W à pied|হেঁটে
+W à gauche|বাঁ দিকে
+W à droite|ডান দিকে
+W tout droit|সোজা
+W près de|কাছে
+W loin de|দূরে
+W où|কোথায়
+G aller ক্রিয়া (যাওয়া)|je vais, tu vas, il va, nous allons, vous allez, ils vont;;à + le = au: Je vais au marché (বাজারে);;à la gare (স্টেশনে), à l'hôpital (হাসপাতালে), aux magasins (দোকানগুলোতে)
+G যানবাহন|en bus, en train, en voiture = বাসে, ট্রেনে, গাড়িতে;;à pied, à vélo = হেঁটে, সাইকেলে
+S Excusez-moi, où est la gare ?|মাফ করবেন, স্টেশনটা কোথায়?
+S Allez tout droit, puis tournez à gauche.|সোজা যান, তারপর বাঁয়ে ঘুরুন।
+S L'hôpital est près de la banque.|হাসপাতালটা ব্যাংকের কাছে।
+S Je vais au travail en bus.|আমি বাসে কাজে যাই।
+S C'est loin d'ici ?|এখান থেকে কি দূরে?
+S Non, c'est à cinq minutes à pied.|না, হেঁটে পাঁচ মিনিট।
+S Je voudrais un billet pour Lyon.|আমি লিয়নের একটা টিকিট চাই।
+S Il y a une pharmacie dans la rue.|রাস্তায় একটা ওষুধের দোকান আছে।
+Q Je vais ___ marché.|au|à la|aux
+Q Nous ___ à l'école.|allons|allez|vont
+Q Il va au bureau ___ pied.|à|en|au
+Q Elle va ___ gare.|à la|au|à l'
+D A*|Pardon, madame, où est l'hôpital, s'il vous plaît ?|মাফ করবেন, ম্যাডাম, হাসপাতালটা কোথায়?
+D B*|Allez tout droit, puis prenez la deuxième rue à droite.|সোজা যান, তারপর ডানের দ্বিতীয় রাস্তা ধরুন।
+D A*|C'est loin ?|দূরে?
+D B*|Non, c'est à dix minutes à pied, près du marché.|না, হেঁটে দশ মিনিট, বাজারের কাছে।
+D A*|Il y a un bus ?|বাস আছে?
+D B*|Oui, le bus numéro quatre.|হ্যাঁ, চার নম্বর বাস।
+C হাসপাতাল কিসের কাছে?|বাজারের|স্টেশনের|ব্যাংকের
+C কোন বাস যায়?|৪ নম্বর|১০ নম্বর|২ নম্বর
+P আপনার বাসা থেকে বাজার বা মসজিদে যাওয়ার পথ বলে দিন।|একজন বন্ধুকে আপনার বাসায় আসার পথ লিখে দিন।|Prends le bus numéro cinq. Va tout droit, puis tourne à droite. Ma maison est près de la mosquée.|পাঁচ নম্বর বাস নাও। সোজা যাও, তারপর ডানে ঘোরো। আমার বাসা মসজিদের কাছে।
+@A1|Les courses|কেনাকাটা, রং ও পোশাক|দাম জানা, জিনিস বেছে নেওয়া
+W le prix|দাম
+W cher|দামি
+W acheter|কেনা
+W vendre|বিক্রি করা
+W payer|টাকা দেওয়া
+W l'argent|টাকা, অর্থ
+W une chemise|শার্ট
+W un pantalon|প্যান্ট
+W une robe|মেয়েদের পোশাক, ড্রেস
+W des chaussures|জুতা
+W un sac|ব্যাগ
+W la taille|মাপ, সাইজ
+W rouge|লাল
+W bleu|নীল
+W vert|সবুজ
+W noir|কালো
+W blanc|সাদা
+W jaune|হলুদ
+W un kilo|এক কেজি
+W beaucoup|অনেক
+W un peu|একটু
+G বিশেষণের মিল|বিশেষ্য স্ত্রীবাচক হলে e, বহুবচন হলে s: un sac noir, une robe noire, des sacs noirs;;blanc → blanche;;রং বিশেষ্যের পরে বসে: une chemise bleue (নীল শার্ট)
+G এই, ওই|ce sac (এই ব্যাগ), cette robe (এই ড্রেস), ces chaussures (এই জুতা);;পুরুষ শব্দ স্বর দিয়ে শুরু হলে cet: cet ami
+S Combien coûte cette chemise ?|এই শার্টের দাম কত?
+S C'est trop cher pour moi.|এটা আমার জন্য বেশি দামি।
+S Je cherche un pantalon noir.|আমি একটা কালো প্যান্ট খুঁজছি।
+S Quelle est votre taille ?|আপনার মাপ কত?
+S Je peux essayer ?|পরে দেখতে পারি?
+S Un kilo de pommes, s'il vous plaît.|এক কেজি আপেল দিন।
+S Vous payez par carte ?|আপনি কি কার্ডে দেবেন?
+S Je prends les chaussures blanches.|আমি সাদা জুতাটা নেব।
+Q ___ robe est belle.|Cette|Ce|Ces
+Q une chemise ___|blanche|blanc|blancs
+Q Je voudrais ___ chaussures.|ces|ce|cette
+Q Deux ___ de riz.|kilos|kilo|taille
+D A|Bonjour, je peux vous aider ?|শুভ দিন, আপনাকে সাহায্য করতে পারি?
+D B|Oui, je cherche une chemise bleue.|হ্যাঁ, আমি একটা নীল শার্ট খুঁজছি।
+D A|Voici une chemise à trente euros.|এই যে একটা শার্ট, ত্রিশ ইউরো।
+D B|C'est un peu cher. Et cette chemise blanche ?|একটু দামি। আর এই সাদা শার্টটা?
+D A|Elle coûte vingt euros.|ওটার দাম বিশ ইউরো।
+D B|Parfait, je la prends.|দারুণ, এটাই নেব।
+C সে শেষে কোন শার্ট নিল?|সাদা|নীল|কালো
+C দাম কত দিল?|২০ ইউরো|৩০ ইউরো|১২ ইউরো
+P দোকানে একটা পোশাকের দাম, রং ও মাপ জিজ্ঞেস করুন।|আজ কী পরেছেন রংসহ লিখুন।|Aujourd'hui, je porte une chemise blanche, un pantalon noir et des chaussures noires.|আজ আমি সাদা শার্ট, কালো প্যান্ট আর কালো জুতা পরেছি।
+@A1|Chez moi|ঘর ও জিনিসপত্র|বাসার বর্ণনা দেওয়া
+W la maison|বাড়ি
+W un appartement|ফ্ল্যাট
+W la chambre|শোবার ঘর
+W la cuisine|রান্নাঘর
+W la salle de bains|গোসলখানা
+W le salon|বসার ঘর
+W la porte|দরজা
+W la fenêtre|জানালা
+W la table|টেবিল
+W la chaise|চেয়ার
+W le lit|বিছানা
+W la clé|চাবি
+W le téléphone|ফোন
+W l'ordinateur|কম্পিউটার
+W dans|ভেতরে
+W sur|ওপরে
+W sous|নিচে
+W devant|সামনে
+W derrière|পেছনে
+W beau|সুন্দর
+G il y a (আছে)|Il y a une table = একটা টেবিল আছে।;;Il n'y a pas de table = কোনো টেবিল নেই।;;একবচন-বহুবচন দুটোতেই il y a।
+G beau, vieux, petit আগে বসে|রং পরে বসে, কিন্তু petit, grand, beau, bon, vieux, nouveau আগে: une petite chambre;;beau → belle, vieux → vieille, nouveau → nouvelle (স্ত্রীবাচক)
+S J'habite dans un petit appartement.|আমি একটা ছোট ফ্ল্যাটে থাকি।
+S Il y a deux chambres et une cuisine.|দুটো শোবার ঘর আর একটা রান্নাঘর আছে।
+S Le téléphone est sur la table.|ফোনটা টেবিলের ওপর।
+S Les clés sont dans le sac.|চাবিগুলো ব্যাগের ভেতরে।
+S Il n'y a pas de fenêtre ici.|এখানে কোনো জানালা নেই।
+S Le chat est sous le lit.|বিড়ালটা বিছানার নিচে।
+S C'est une belle maison.|এটা একটা সুন্দর বাড়ি।
+S Mon bureau est devant la fenêtre.|আমার ডেস্ক জানালার সামনে।
+Q Il ___ a une chaise.|y|n'|est
+Q une ___ maison|belle|beau|beaux
+Q Il n'y a pas ___ lit.|de|un|le
+Q বইটা টেবিলের নিচে: Le livre est ___ la table.|sous|sur|dans
+D A|Allô ? L'appartement est toujours libre ?|হ্যালো? ফ্ল্যাটটা কি এখনো খালি আছে?
+D B|Oui. Il y a un salon, une chambre et une cuisine.|হ্যাঁ। একটা বসার ঘর, একটা শোবার ঘর আর রান্নাঘর আছে।
+D A|C'est grand ?|বড়?
+D B|Non, c'est petit mais très beau.|না, ছোট, তবে খুব সুন্দর।
+D A|Et quel est le prix ?|আর ভাড়া কত?
+D B|Six cents euros par mois.|মাসে ছয়শ ইউরো।
+C শোবার ঘর কয়টি?|একটি|দুটি|তিনটি
+C ভাড়া কত?|৬০০ ইউরো|৭০০ ইউরো|৬০ ইউরো
+P আপনার ঘরে কী কী আছে আর কোনটা কোথায় বলুন।|আপনার বাসার বর্ণনা ৪-৫ বাক্যে লিখুন।|J'habite dans un petit appartement. Il y a une chambre, un salon et une cuisine. Dans ma chambre, il y a un lit et une table. Mon ordinateur est sur la table.|আমি ছোট একটা ফ্ল্যাটে থাকি। একটা শোবার ঘর, বসার ঘর আর রান্নাঘর আছে। আমার ঘরে একটা বিছানা আর টেবিল আছে। আমার কম্পিউটার টেবিলের ওপর।
+@A1|Mes goûts et mes projets|পছন্দ ও পরিকল্পনা|কী ভালো লাগে, সামনে কী করবেন বলা
+W aimer|ভালোবাসা, পছন্দ করা
+W adorer|খুব পছন্দ করা
+W détester|ঘৃণা করা
+W préférer|বেশি পছন্দ করা
+W vouloir|চাওয়া
+W pouvoir|পারা
+W devoir|করতেই হওয়া
+W lire|পড়া (বই)
+W écrire|লেখা
+W le livre|বই
+W la musique|গান, সংগীত
+W le sport|খেলাধুলা
+W le cinéma|সিনেমা
+W voyager|ভ্রমণ করা
+W les vacances|ছুটি
+W le week-end|সপ্তাহান্ত
+W la mer|সমুদ্র
+W le temps|সময়, আবহাওয়া
+W pourquoi|কেন
+W parce que|কারণ
+G কাছের ভবিষ্যৎ|aller + মূল ক্রিয়া: Je vais voyager = আমি ভ্রমণ করব।;;Nous allons manger = আমরা খাব।;;না-বাক্য: Je ne vais pas travailler = আমি কাজ করব না।
+G চাই, পারি, করতে হবে|je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent;;je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent;;je dois, tu dois, il doit, nous devons, vous devez, ils doivent;;এদের পরে ক্রিয়া মূল রূপে থাকে: Je peux lire.
+S J'aime la musique et le cinéma.|আমি গান আর সিনেমা পছন্দ করি।
+S Je n'aime pas le froid.|আমার ঠান্ডা ভালো লাগে না।
+S Qu'est-ce que vous aimez faire ?|আপনি কী করতে পছন্দ করেন?
+S Ce week-end, je vais voyager.|এই সপ্তাহান্তে আমি ঘুরতে যাব।
+S Je veux apprendre le français.|আমি ফ্রেঞ্চ শিখতে চাই।
+S Vous pouvez répéter, s'il vous plaît ?|আরেকবার বলবেন, দয়া করে?
+S Je dois travailler demain.|কাল আমাকে কাজ করতে হবে।
+S Il fait beau aujourd'hui.|আজ আবহাওয়া সুন্দর।
+Q Je vais ___ demain.|voyager|voyage|voyagez
+Q Vous ___ parler plus lentement ?|pouvez|peut|pouvons
+Q Elle ___ du thé.|veut|veux|veulent
+Q Nous ___ partir.|devons|doit|devez
+D A|Qu'est-ce que tu vas faire ce week-end ?|এই সপ্তাহান্তে তুমি কী করবে?
+D B|Je vais aller à la mer avec ma famille.|পরিবারের সঙ্গে সমুদ্রে যাব।
+D A|Super ! Moi, je dois travailler.|দারুণ! আমাকে তো কাজ করতে হবে।
+D B|Dommage ! Tu aimes nager ?|আহা! তুমি সাঁতার পছন্দ করো?
+D A|Oui, j'adore nager, mais je préfère la montagne.|হ্যাঁ, খুব, তবে পাহাড় আমার বেশি পছন্দ।
+D B|Alors, on va voyager ensemble cet été !|তাহলে এই গ্রীষ্মে একসঙ্গে ঘুরতে যাব!
+C সপ্তাহান্তে কে কাজ করবে?|প্রথমজন|দ্বিতীয়জন|দুজনেই
+C প্রথমজনের বেশি পছন্দ কী?|পাহাড়|সমুদ্র|সিনেমা
+P কী পছন্দ করেন, কী করেন না, আর এই সপ্তাহে কী করবেন বলুন।|আগামী ছুটির পরিকল্পনা ৪-৫ বাক্যে লিখুন।|J'aime voyager. Cet hiver, je vais aller à Cox's Bazar avec mes amis. Nous allons manger du poisson et regarder la mer. Je ne vais pas travailler !|আমি ঘুরতে ভালোবাসি। এই শীতে বন্ধুদের সঙ্গে কক্সবাজার যাব। আমরা মাছ খাব আর সমুদ্র দেখব। কাজ করব না!
